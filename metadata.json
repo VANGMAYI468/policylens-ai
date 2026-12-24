@@ -1,0 +1,6 @@
+{
+  "name": "PolicyLens AI",
+  "description": "AI Company Policy Assistant using RAG with source citations and anti-hallucination guardrails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

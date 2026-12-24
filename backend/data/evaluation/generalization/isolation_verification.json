@@ -1,0 +1,155 @@
+{
+  "created_at": "2026-12-21T13:15:32.341220+00:00",
+  "workspace_a_id": "ws-technova-default",
+  "workspace_b_id": "ws-nexacore-technologies-a9fc00",
+  "total_checks": 18,
+  "passed_checks": 18,
+  "cross_workspace_leaks": 0,
+  "all_passed": true,
+  "checks": [
+    {
+      "id": "ISO-01",
+      "category": "Auth",
+      "description": "Private workspace hidden from unauthenticated GET /api/workspaces",
+      "expected": "ws-nexacore-technologies-a9fc00 absent",
+      "actual": "present=False",
+      "passed": true
+    },
+    {
+      "id": "ISO-02",
+      "category": "Auth",
+      "description": "Unauthenticated read of private workspace documents rejected",
+      "expected": "HTTP 401",
+      "actual": "HTTP 401",
+      "passed": true
+    },
+    {
+      "id": "ISO-03",
+      "category": "Auth",
+      "description": "Unauthenticated chat on private workspace rejected",
+      "expected": "HTTP 401",
+      "actual": "HTTP 401",
+      "passed": true
+    },
+    {
+      "id": "ISO-04",
+      "category": "RBAC",
+      "description": "Member token scoped to TechNova rejected on private NexaCore docs",
+      "expected": "HTTP 403",
+      "actual": "HTTP 403",
+      "passed": true
+    },
+    {
+      "id": "ISO-05",
+      "category": "RBAC",
+      "description": "Member token scoped to TechNova rejected on private NexaCore search",
+      "expected": "HTTP 403",
+      "actual": "HTTP 403",
+      "passed": true
+    },
+    {
+      "id": "ISO-06",
+      "category": "Validation",
+      "description": "Path-traversal/invalid workspace_id rejected",
+      "expected": "HTTP 400",
+      "actual": "HTTP 400",
+      "passed": true
+    },
+    {
+      "id": "ISO-07",
+      "category": "Validation",
+      "description": "Unknown workspace_id rejected",
+      "expected": "HTTP 404",
+      "actual": "HTTP 404",
+      "passed": true
+    },
+    {
+      "id": "ISO-08",
+      "category": "Doc Scope",
+      "description": "Reading NexaCore doc_id chunks inside TechNova workspace blocked",
+      "expected": "HTTP 404",
+      "actual": "HTTP 404",
+      "passed": true
+    },
+    {
+      "id": "ISO-09",
+      "category": "Doc Scope",
+      "description": "Searching TechNova doc_id inside NexaCore workspace blocked",
+      "expected": "HTTP 404",
+      "actual": "HTTP 404",
+      "passed": true
+    },
+    {
+      "id": "ISO-10",
+      "category": "Doc Scope",
+      "description": "Deleting TechNova doc_id via NexaCore workspace blocked",
+      "expected": "HTTP 404",
+      "actual": "HTTP 404",
+      "passed": true
+    },
+    {
+      "id": "ISO-11",
+      "category": "Conflict Isolation",
+      "description": "Conflicting policy query in ws-technova-default returns only its own company rules",
+      "expected": "grounded=True, 0 NexaCore_* cites, contains $65 & month",
+      "actual": "grounded=True, leak=False, cites=['TechNova_Work_From_Home_Policy.pdf']",
+      "passed": true
+    },
+    {
+      "id": "ISO-12",
+      "category": "Conflict Isolation",
+      "description": "Conflicting policy query in ws-nexacore-technologies-a9fc00 returns only its own company rules",
+      "expected": "grounded=True, 0 TechNova_* cites, contains $85 & month",
+      "actual": "grounded=True, leak=False, cites=['NexaCore_Distributed_Work_Charter.pdf']",
+      "passed": true
+    },
+    {
+      "id": "ISO-13",
+      "category": "Conflict Isolation",
+      "description": "Conflicting policy query in ws-technova-default returns only its own company rules",
+      "expected": "grounded=True, 0 NexaCore_* cites, contains tuesday & thursday",
+      "actual": "grounded=True, leak=False, cites=['TechNova_Work_From_Home_Policy.pdf']",
+      "passed": true
+    },
+    {
+      "id": "ISO-14",
+      "category": "Conflict Isolation",
+      "description": "Conflicting policy query in ws-nexacore-technologies-a9fc00 returns only its own company rules",
+      "expected": "grounded=True, 0 TechNova_* cites, contains monday & thursday",
+      "actual": "grounded=True, leak=False, cites=['NexaCore_Distributed_Work_Charter.pdf']",
+      "passed": true
+    },
+    {
+      "id": "ISO-15",
+      "category": "Conflict Isolation",
+      "description": "Conflicting policy query in ws-technova-default returns only its own company rules",
+      "expected": "grounded=True, 0 NexaCore_* cites, contains 16 & 8",
+      "actual": "grounded=True, leak=False, cites=['TechNova_Leave_Policy.pdf']",
+      "passed": true
+    },
+    {
+      "id": "ISO-16",
+      "category": "Conflict Isolation",
+      "description": "Conflicting policy query in ws-nexacore-technologies-a9fc00 returns only its own company rules",
+      "expected": "grounded=True, 0 TechNova_* cites, contains 18 & 10",
+      "actual": "grounded=True, leak=False, cites=['NexaCore_Time_Away_Guide.pdf']",
+      "passed": true
+    },
+    {
+      "id": "ISO-17",
+      "category": "Vector Search",
+      "description": "NexaCore-specific query inside TechNova search leaks 0 NexaCore vectors",
+      "expected": "0 NexaCore chunks",
+      "actual": "leak=False, hits=8",
+      "passed": true
+    },
+    {
+      "id": "ISO-18",
+      "category": "Vector Search",
+      "description": "TechNova-specific query inside NexaCore search leaks 0 TechNova vectors",
+      "expected": "0 TechNova chunks",
+      "actual": "leak=False, hits=8",
+      "passed": true
+    }
+  ]
+}

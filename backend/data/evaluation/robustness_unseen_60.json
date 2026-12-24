@@ -1,0 +1,1757 @@
+{
+  "version": "stage-6a1-unseen-v1",
+  "core_groups": 12,
+  "questions_count": 60,
+  "questions": [
+    {
+      "id": "UNSEEN-01_CANONICAL",
+      "core_id": "UNSEEN-01",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "UNSEEN-01",
+      "variation_type": "canonical",
+      "category": "Unseen:canonical",
+      "question": "What are the Earned Leave year-end carryover ceiling and separation encashment limit?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward max 8 Earned Leave days on Dec 31 and encash max 15 days upon voluntary separation.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "8"
+        ],
+        [
+          "15"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-01_SYNONYM",
+      "core_id": "UNSEEN-01",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "UNSEEN-01",
+      "variation_type": "synonym",
+      "category": "Unseen:synonym",
+      "question": "How much unused annual vacation rolls into January and what maximum PTO balance gets cashed out on departure?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward max 8 Earned Leave days on Dec 31 and encash max 15 days upon voluntary separation.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "8"
+        ],
+        [
+          "15"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-01_INFORMAL",
+      "core_id": "UNSEEN-01",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "UNSEEN-01",
+      "variation_type": "informal",
+      "category": "Unseen:informal",
+      "question": "yo how many pto days survive dec 31 and whats the max paid out when quitting",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward max 8 Earned Leave days on Dec 31 and encash max 15 days upon voluntary separation.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "8"
+        ],
+        [
+          "15"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-01_TYPO",
+      "core_id": "UNSEEN-01",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "UNSEEN-01",
+      "variation_type": "typo",
+      "category": "Unseen:typo",
+      "question": "earnd leav caryfoward max dec 31 and encashmnt cap on resigntion?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward max 8 Earned Leave days on Dec 31 and encash max 15 days upon voluntary separation.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "8"
+        ],
+        [
+          "15"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-01_INDIRECT_SCENARIO",
+      "core_id": "UNSEEN-01",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "UNSEEN-01",
+      "variation_type": "indirect_scenario",
+      "category": "Unseen:indirect_scenario",
+      "question": "Leaving next month with 22 earned leave days banked\u2014how many get paid in my final settlement vs if I stayed past Dec 31?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward max 8 Earned Leave days on Dec 31 and encash max 15 days upon voluntary separation.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "8"
+        ],
+        [
+          "15"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-02_CANONICAL",
+      "core_id": "UNSEEN-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "UNSEEN-02",
+      "variation_type": "canonical",
+      "category": "Unseen:canonical",
+      "question": "How many consecutive sick workdays trigger a doctor's certificate and what is the upload deadline?",
+      "expect_grounded": true,
+      "expected_answer": "Sick absences >= 3 consecutive business days require a physician's medical certificate uploaded within 48 hours of returning.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "48"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-02_SYNONYM",
+      "core_id": "UNSEEN-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "UNSEEN-02",
+      "variation_type": "synonym",
+      "category": "Unseen:synonym",
+      "question": "At what length of illness absence is a fitness-to-return note mandatory and how soon after resuming work must it be filed?",
+      "expect_grounded": true,
+      "expected_answer": "Sick absences >= 3 consecutive business days require a physician's medical certificate uploaded within 48 hours of returning.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "48"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-02_INFORMAL",
+      "core_id": "UNSEEN-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "UNSEEN-02",
+      "variation_type": "informal",
+      "category": "Unseen:informal",
+      "question": "missng work sick a few days in a row\u2014when do they ask for a med cert and how many hrs to upload?",
+      "expect_grounded": true,
+      "expected_answer": "Sick absences >= 3 consecutive business days require a physician's medical certificate uploaded within 48 hours of returning.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "48"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-02_TYPO",
+      "core_id": "UNSEEN-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "UNSEEN-02",
+      "variation_type": "typo",
+      "category": "Unseen:typo",
+      "question": "how mny consctive sik days need medcl note and uplod hrs?",
+      "expect_grounded": true,
+      "expected_answer": "Sick absences >= 3 consecutive business days require a physician's medical certificate uploaded within 48 hours of returning.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "48"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-02_INDIRECT_SCENARIO",
+      "core_id": "UNSEEN-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "UNSEEN-02",
+      "variation_type": "indirect_scenario",
+      "category": "Unseen:indirect_scenario",
+      "question": "Out sick Thu/Fri/Mon with bronchitis and back Tuesday morning\u2014do I upload a physician note and by what hour?",
+      "expect_grounded": true,
+      "expected_answer": "Sick absences >= 3 consecutive business days require a physician's medical certificate uploaded within 48 hours of returning.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "48"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-03_CANONICAL",
+      "core_id": "UNSEEN-03",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "UNSEEN-03",
+      "variation_type": "canonical",
+      "category": "Unseen:canonical",
+      "question": "Which weekday is assigned when a fixed company holiday occurs on Saturday versus Sunday?",
+      "expect_grounded": true,
+      "expected_answer": "Saturday holidays are observed the preceding Friday; Sunday holidays are observed the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "friday"
+        ],
+        [
+          "monday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-03_SYNONYM",
+      "core_id": "UNSEEN-03",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "UNSEEN-03",
+      "variation_type": "synonym",
+      "category": "Unseen:synonym",
+      "question": "How does TechNova shift weekend public holidays onto adjacent weekdays?",
+      "expect_grounded": true,
+      "expected_answer": "Saturday holidays are observed the preceding Friday; Sunday holidays are observed the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "friday"
+        ],
+        [
+          "monday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-03_INFORMAL",
+      "core_id": "UNSEEN-03",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "UNSEEN-03",
+      "variation_type": "informal",
+      "category": "Unseen:informal",
+      "question": "sat/sun holiday\u2014do we take friday off or monday off?",
+      "expect_grounded": true,
+      "expected_answer": "Saturday holidays are observed the preceding Friday; Sunday holidays are observed the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "friday"
+        ],
+        [
+          "monday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-03_TYPO",
+      "core_id": "UNSEEN-03",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "UNSEEN-03",
+      "variation_type": "typo",
+      "category": "Unseen:typo",
+      "question": "satrday or sundy holday observed on whch weekdy?",
+      "expect_grounded": true,
+      "expected_answer": "Saturday holidays are observed the preceding Friday; Sunday holidays are observed the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "friday"
+        ],
+        [
+          "monday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-03_INDIRECT_SCENARIO",
+      "core_id": "UNSEEN-03",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "UNSEEN-03",
+      "variation_type": "indirect_scenario",
+      "category": "Unseen:indirect_scenario",
+      "question": "Next year's holiday lands on Sunday\u2014which weekday do offices close, and what if it fell on Saturday?",
+      "expect_grounded": true,
+      "expected_answer": "Saturday holidays are observed the preceding Friday; Sunday holidays are observed the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "friday"
+        ],
+        [
+          "monday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-04_CANONICAL",
+      "core_id": "UNSEEN-04",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "UNSEEN-04",
+      "variation_type": "canonical",
+      "category": "Unseen:canonical",
+      "question": "What dates cover Winter Wellness Week and when do skeleton-crew compensatory days expire?",
+      "expect_grounded": true,
+      "expected_answer": "Winter Wellness Week runs Dec 26-31; skeleton Cloud Reliability/Customer Support staff earn 1-for-1 comp days usable through March 31.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "26"
+        ],
+        [
+          "31"
+        ],
+        [
+          "march 31"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-04_SYNONYM",
+      "core_id": "UNSEEN-04",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "UNSEEN-04",
+      "variation_type": "synonym",
+      "category": "Unseen:synonym",
+      "question": "When is the year-end shutdown window and by what spring cutoff must support comp days be redeemed?",
+      "expect_grounded": true,
+      "expected_answer": "Winter Wellness Week runs Dec 26-31; skeleton Cloud Reliability/Customer Support staff earn 1-for-1 comp days usable through March 31.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "26"
+        ],
+        [
+          "31"
+        ],
+        [
+          "march 31"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-04_INFORMAL",
+      "core_id": "UNSEEN-04",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "UNSEEN-04",
+      "variation_type": "informal",
+      "category": "Unseen:informal",
+      "question": "december shutdown dates + when do makeup days expire for on-call support?",
+      "expect_grounded": true,
+      "expected_answer": "Winter Wellness Week runs Dec 26-31; skeleton Cloud Reliability/Customer Support staff earn 1-for-1 comp days usable through March 31.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "26"
+        ],
+        [
+          "31"
+        ],
+        [
+          "march 31"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-04_TYPO",
+      "core_id": "UNSEEN-04",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "UNSEEN-04",
+      "variation_type": "typo",
+      "category": "Unseen:typo",
+      "question": "wintr welnes shutdn dats and skeleton comp off expry?",
+      "expect_grounded": true,
+      "expected_answer": "Winter Wellness Week runs Dec 26-31; skeleton Cloud Reliability/Customer Support staff earn 1-for-1 comp days usable through March 31.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "26"
+        ],
+        [
+          "31"
+        ],
+        [
+          "march 31"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-04_INDIRECT_SCENARIO",
+      "core_id": "UNSEEN-04",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "UNSEEN-04",
+      "variation_type": "indirect_scenario",
+      "category": "Unseen:indirect_scenario",
+      "question": "Covering Customer Support during the late-December company break\u2014what dates are shut down and until when can I take my makeup day?",
+      "expect_grounded": true,
+      "expected_answer": "Winter Wellness Week runs Dec 26-31; skeleton Cloud Reliability/Customer Support staff earn 1-for-1 comp days usable through March 31.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "26"
+        ],
+        [
+          "31"
+        ],
+        [
+          "march 31"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-05_CANONICAL",
+      "core_id": "UNSEEN-05",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "UNSEEN-05",
+      "variation_type": "canonical",
+      "category": "Unseen:canonical",
+      "question": "Name the three mandatory anchor office days and the onboarding waiting period for Hybrid 3-2 eligibility.",
+      "expect_grounded": true,
+      "expected_answer": "Hybrid 3-2 mandates Tuesday, Wednesday, and Thursday on-site after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "tuesday"
+        ],
+        [
+          "wednesday"
+        ],
+        [
+          "thursday"
+        ],
+        [
+          "30"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-05_SYNONYM",
+      "core_id": "UNSEEN-05",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "UNSEEN-05",
+      "variation_type": "synonym",
+      "category": "Unseen:synonym",
+      "question": "Which mid-week days must corporate staff attend the office and after how many days can new employees join hybrid work?",
+      "expect_grounded": true,
+      "expected_answer": "Hybrid 3-2 mandates Tuesday, Wednesday, and Thursday on-site after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "tuesday"
+        ],
+        [
+          "wednesday"
+        ],
+        [
+          "thursday"
+        ],
+        [
+          "30"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-05_INFORMAL",
+      "core_id": "UNSEEN-05",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "UNSEEN-05",
+      "variation_type": "informal",
+      "category": "Unseen:informal",
+      "question": "tue wed thu office days mandatory? and how many days after start can newbies wfh?",
+      "expect_grounded": true,
+      "expected_answer": "Hybrid 3-2 mandates Tuesday, Wednesday, and Thursday on-site after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "tuesday"
+        ],
+        [
+          "wednesday"
+        ],
+        [
+          "thursday"
+        ],
+        [
+          "30"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-05_TYPO",
+      "core_id": "UNSEEN-05",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "UNSEEN-05",
+      "variation_type": "typo",
+      "category": "Unseen:typo",
+      "question": "mndtry offc anchr days hybrd 3-2 and new hir waitng days?",
+      "expect_grounded": true,
+      "expected_answer": "Hybrid 3-2 mandates Tuesday, Wednesday, and Thursday on-site after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "tuesday"
+        ],
+        [
+          "wednesday"
+        ],
+        [
+          "thursday"
+        ],
+        [
+          "30"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-05_INDIRECT_SCENARIO",
+      "core_id": "UNSEEN-05",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "UNSEEN-05",
+      "variation_type": "indirect_scenario",
+      "category": "Unseen:indirect_scenario",
+      "question": "Just completed Day 20\u2014how much longer before I qualify for Hybrid 3-2 and which weekdays require office presence?",
+      "expect_grounded": true,
+      "expected_answer": "Hybrid 3-2 mandates Tuesday, Wednesday, and Thursday on-site after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "tuesday"
+        ],
+        [
+          "wednesday"
+        ],
+        [
+          "thursday"
+        ],
+        [
+          "30"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-06_CANONICAL",
+      "core_id": "UNSEEN-06",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "UNSEEN-06",
+      "variation_type": "canonical",
+      "category": "Unseen:canonical",
+      "question": "What maximum reimbursements apply to the one-time home ergonomics setup and monthly internet service?",
+      "expect_grounded": true,
+      "expected_answer": "WFH grants up to $600 one-time ergonomics stipend and $65/month internet reimbursement via Expensify.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "600"
+        ],
+        [
+          "65"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-06_SYNONYM",
+      "core_id": "UNSEEN-06",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "UNSEEN-06",
+      "variation_type": "synonym",
+      "category": "Unseen:synonym",
+      "question": "How much can remote staff claim in Expensify for ergonomic gear and monthly broadband?",
+      "expect_grounded": true,
+      "expected_answer": "WFH grants up to $600 one-time ergonomics stipend and $65/month internet reimbursement via Expensify.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "600"
+        ],
+        [
+          "65"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-06_INFORMAL",
+      "core_id": "UNSEEN-06",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "UNSEEN-06",
+      "variation_type": "informal",
+      "category": "Unseen:informal",
+      "question": "expensify limits for desk gear + monthly wifi?",
+      "expect_grounded": true,
+      "expected_answer": "WFH grants up to $600 one-time ergonomics stipend and $65/month internet reimbursement via Expensify.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "600"
+        ],
+        [
+          "65"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-06_TYPO",
+      "core_id": "UNSEEN-06",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "UNSEEN-06",
+      "variation_type": "typo",
+      "category": "Unseen:typo",
+      "question": "wfh ergonmic stipnd max and intrnt monthly cap?",
+      "expect_grounded": true,
+      "expected_answer": "WFH grants up to $600 one-time ergonomics stipend and $65/month internet reimbursement via Expensify.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "600"
+        ],
+        [
+          "65"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-06_INDIRECT_SCENARIO",
+      "core_id": "UNSEEN-06",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "UNSEEN-06",
+      "variation_type": "indirect_scenario",
+      "category": "Unseen:indirect_scenario",
+      "question": "Bought a monitor arm and paying $80/month for broadband\u2014how much does TechNova cover for desk setup and monthly ISP?",
+      "expect_grounded": true,
+      "expected_answer": "WFH grants up to $600 one-time ergonomics stipend and $65/month internet reimbursement via Expensify.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "600"
+        ],
+        [
+          "65"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-07_CANONICAL",
+      "core_id": "UNSEEN-07",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "UNSEEN-07",
+      "variation_type": "canonical",
+      "category": "Unseen:canonical",
+      "question": "What is the due date for new-hire compliance modules and the day automated manager escalation triggers?",
+      "expect_grounded": true,
+      "expected_answer": "Mandatory compliance training (4 modules) is due within 14 days; non-completion by Day 21 escalates to manager and pauses travel/upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "14"
+        ],
+        [
+          "21"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-07_SYNONYM",
+      "core_id": "UNSEEN-07",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "UNSEEN-07",
+      "variation_type": "synonym",
+      "category": "Unseen:synonym",
+      "question": "How many days do joiners get to complete Learning Hub courses before overdue escalation on what day?",
+      "expect_grounded": true,
+      "expected_answer": "Mandatory compliance training (4 modules) is due within 14 days; non-completion by Day 21 escalates to manager and pauses travel/upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "14"
+        ],
+        [
+          "21"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-07_INFORMAL",
+      "core_id": "UNSEEN-07",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "UNSEEN-07",
+      "variation_type": "informal",
+      "category": "Unseen:informal",
+      "question": "learning hub compliance courses deadline and when does my boss get pinged if late?",
+      "expect_grounded": true,
+      "expected_answer": "Mandatory compliance training (4 modules) is due within 14 days; non-completion by Day 21 escalates to manager and pauses travel/upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "14"
+        ],
+        [
+          "21"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-07_TYPO",
+      "core_id": "UNSEEN-07",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "UNSEEN-07",
+      "variation_type": "typo",
+      "category": "Unseen:typo",
+      "question": "complnc moduls due day and mangr escaltn day?",
+      "expect_grounded": true,
+      "expected_answer": "Mandatory compliance training (4 modules) is due within 14 days; non-completion by Day 21 escalates to manager and pauses travel/upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "14"
+        ],
+        [
+          "21"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-07_INDIRECT_SCENARIO",
+      "core_id": "UNSEEN-07",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "UNSEEN-07",
+      "variation_type": "indirect_scenario",
+      "category": "Unseen:indirect_scenario",
+      "question": "At Day 18 with one compliance video unfinished\u2014was the initial deadline missed and when does manager escalation trigger?",
+      "expect_grounded": true,
+      "expected_answer": "Mandatory compliance training (4 modules) is due within 14 days; non-completion by Day 21 escalates to manager and pauses travel/upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "14"
+        ],
+        [
+          "21"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-08_CANONICAL",
+      "core_id": "UNSEEN-08",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "UNSEEN-08",
+      "variation_type": "canonical",
+      "category": "Unseen:canonical",
+      "question": "How many days or weeks of notice apply during the 90-day probation period?",
+      "expect_grounded": true,
+      "expected_answer": "Notice period during the 90-day probation period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 weeks",
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-08_SYNONYM",
+      "core_id": "UNSEEN-08",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "UNSEEN-08",
+      "variation_type": "synonym",
+      "category": "Unseen:synonym",
+      "question": "What termination or resignation notice length governs employees still within their initial 90 days?",
+      "expect_grounded": true,
+      "expected_answer": "Notice period during the 90-day probation period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 weeks",
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-08_INFORMAL",
+      "core_id": "UNSEEN-08",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "UNSEEN-08",
+      "variation_type": "informal",
+      "category": "Unseen:informal",
+      "question": "still in 90-day probation\u2014is notice 2 weeks?",
+      "expect_grounded": true,
+      "expected_answer": "Notice period during the 90-day probation period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 weeks",
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-08_TYPO",
+      "core_id": "UNSEEN-08",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "UNSEEN-08",
+      "variation_type": "typo",
+      "category": "Unseen:typo",
+      "question": "probatn notice perid wks or days?",
+      "expect_grounded": true,
+      "expected_answer": "Notice period during the 90-day probation period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 weeks",
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-08_INDIRECT_SCENARIO",
+      "core_id": "UNSEEN-08",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "UNSEEN-08",
+      "variation_type": "indirect_scenario",
+      "category": "Unseen:indirect_scenario",
+      "question": "Only on Day 35 of employment and considering leaving\u2014what notice period applies before probation confirmation?",
+      "expect_grounded": true,
+      "expected_answer": "Notice period during the 90-day probation period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 weeks",
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-09_CANONICAL",
+      "core_id": "UNSEEN-09",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "UNSEEN-09",
+      "variation_type": "canonical",
+      "category": "Unseen:canonical",
+      "question": "What reporting deadlines govern a lost or stolen work laptop/YubiKey and a travel theft police report?",
+      "expect_grounded": true,
+      "expected_answer": "Lost/stolen laptop or YubiKey must be reported within 2 hours to IT & InfoSec, with a police report within 24 hours for travel theft.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2"
+        ],
+        [
+          "24"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-09_SYNONYM",
+      "core_id": "UNSEEN-09",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "UNSEEN-09",
+      "variation_type": "synonym",
+      "category": "Unseen:synonym",
+      "question": "Within how many hours must stolen hardware be escalated to InfoSec and reported to local police while traveling?",
+      "expect_grounded": true,
+      "expected_answer": "Lost/stolen laptop or YubiKey must be reported within 2 hours to IT & InfoSec, with a police report within 24 hours for travel theft.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2"
+        ],
+        [
+          "24"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-09_INFORMAL",
+      "core_id": "UNSEEN-09",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "UNSEEN-09",
+      "variation_type": "informal",
+      "category": "Unseen:informal",
+      "question": "lost my yubikey and laptop at the hotel\u2014how quick do i tell infosec and cops?",
+      "expect_grounded": true,
+      "expected_answer": "Lost/stolen laptop or YubiKey must be reported within 2 hours to IT & InfoSec, with a police report within 24 hours for travel theft.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2"
+        ],
+        [
+          "24"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-09_TYPO",
+      "core_id": "UNSEEN-09",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "UNSEEN-09",
+      "variation_type": "typo",
+      "category": "Unseen:typo",
+      "question": "stoln lapotp yubky infsec hrs and polce rpt hrs?",
+      "expect_grounded": true,
+      "expected_answer": "Lost/stolen laptop or YubiKey must be reported within 2 hours to IT & InfoSec, with a police report within 24 hours for travel theft.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2"
+        ],
+        [
+          "24"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-09_INDIRECT_SCENARIO",
+      "core_id": "UNSEEN-09",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "UNSEEN-09",
+      "variation_type": "indirect_scenario",
+      "category": "Unseen:indirect_scenario",
+      "question": "Work MacBook vanished from a train station while traveling\u2014how many hours to alert IT Security and submit a police report?",
+      "expect_grounded": true,
+      "expected_answer": "Lost/stolen laptop or YubiKey must be reported within 2 hours to IT & InfoSec, with a police report within 24 hours for travel theft.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2"
+        ],
+        [
+          "24"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-10_CANONICAL",
+      "core_id": "UNSEEN-10",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "UNSEEN-10",
+      "variation_type": "canonical",
+      "category": "Unseen:canonical",
+      "question": "Specify the FedEx kit lead time, post-separation shipping deadline, and recovery limit for remote hardware returns.",
+      "expect_grounded": true,
+      "expected_answer": "Remote exiting staff receive a prepaid FedEx kit 5 business days before final day, must ship within 3 business days, and max limit is 14 days.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ],
+        [
+          "3"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-10_SYNONYM",
+      "core_id": "UNSEEN-10",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "UNSEEN-10",
+      "variation_type": "synonym",
+      "category": "Unseen:synonym",
+      "question": "How early is the insured return mailer sent to remote leavers, how many business days to ship, and when does recovery action start?",
+      "expect_grounded": true,
+      "expected_answer": "Remote exiting staff receive a prepaid FedEx kit 5 business days before final day, must ship within 3 business days, and max limit is 14 days.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ],
+        [
+          "3"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-10_INFORMAL",
+      "core_id": "UNSEEN-10",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "UNSEEN-10",
+      "variation_type": "informal",
+      "category": "Unseen:informal",
+      "question": "quitting remote\u2014when does fedex kit arrive, how soon to mail back laptop, and max days before recovery?",
+      "expect_grounded": true,
+      "expected_answer": "Remote exiting staff receive a prepaid FedEx kit 5 business days before final day, must ship within 3 business days, and max limit is 14 days.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ],
+        [
+          "3"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-10_TYPO",
+      "core_id": "UNSEEN-10",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "UNSEEN-10",
+      "variation_type": "typo",
+      "category": "Unseen:typo",
+      "question": "offbordng fedx kit lead dys shipng windw and recovry days?",
+      "expect_grounded": true,
+      "expected_answer": "Remote exiting staff receive a prepaid FedEx kit 5 business days before final day, must ship within 3 business days, and max limit is 14 days.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ],
+        [
+          "3"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-10_INDIRECT_SCENARIO",
+      "core_id": "UNSEEN-10",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "UNSEEN-10",
+      "variation_type": "indirect_scenario",
+      "category": "Unseen:indirect_scenario",
+      "question": "Remote analyst resigning next Friday\u2014when should the FedEx box arrive, how fast after Friday must they drop it off, and when is the hard 14-day recovery cutoff?",
+      "expect_grounded": true,
+      "expected_answer": "Remote exiting staff receive a prepaid FedEx kit 5 business days before final day, must ship within 3 business days, and max limit is 14 days.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ],
+        [
+          "3"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-11_CANONICAL",
+      "core_id": "UNSEEN-11",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "UNSEEN-11",
+      "variation_type": "canonical",
+      "category": "Unseen:canonical",
+      "question": "What are the late-arrival grace minutes, advance notice threshold, and 30-day tardiness coaching limit?",
+      "expect_grounded": true,
+      "expected_answer": "Morning grace period is 15 minutes; delays require 30-minute manager notice; >3 unexcused lates in 30 days triggers coaching.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "15"
+        ],
+        [
+          "30"
+        ],
+        [
+          "3"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-11_SYNONYM",
+      "core_id": "UNSEEN-11",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "UNSEEN-11",
+      "variation_type": "synonym",
+      "category": "Unseen:synonym",
+      "question": "How many minutes grace period apply to 9 AM shifts, how early must delays be messaged, and how many lates trigger coaching?",
+      "expect_grounded": true,
+      "expected_answer": "Morning grace period is 15 minutes; delays require 30-minute manager notice; >3 unexcused lates in 30 days triggers coaching.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "15"
+        ],
+        [
+          "30"
+        ],
+        [
+          "3"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-11_INFORMAL",
+      "core_id": "UNSEEN-11",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "UNSEEN-11",
+      "variation_type": "informal",
+      "category": "Unseen:informal",
+      "question": "running late to 9am standup\u2014how many mins leeway, when to message boss, and how many lates till coaching?",
+      "expect_grounded": true,
+      "expected_answer": "Morning grace period is 15 minutes; delays require 30-minute manager notice; >3 unexcused lates in 30 days triggers coaching.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "15"
+        ],
+        [
+          "30"
+        ],
+        [
+          "3"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-11_TYPO",
+      "core_id": "UNSEEN-11",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "UNSEEN-11",
+      "variation_type": "typo",
+      "category": "Unseen:typo",
+      "question": "lat arvl grce mins advnc notice and coachng limit in 30 dys?",
+      "expect_grounded": true,
+      "expected_answer": "Morning grace period is 15 minutes; delays require 30-minute manager notice; >3 unexcused lates in 30 days triggers coaching.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "15"
+        ],
+        [
+          "30"
+        ],
+        [
+          "3"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-11_INDIRECT_SCENARIO",
+      "core_id": "UNSEEN-11",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "UNSEEN-11",
+      "variation_type": "indirect_scenario",
+      "category": "Unseen:indirect_scenario",
+      "question": "Subway stalled so I'll hit my 9 AM stand-up at 9:22\u2014did I pass the grace window, how early should I ping Slack, and how many strikes in 30 days trigger a check-in?",
+      "expect_grounded": true,
+      "expected_answer": "Morning grace period is 15 minutes; delays require 30-minute manager notice; >3 unexcused lates in 30 days triggers coaching.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "15"
+        ],
+        [
+          "30"
+        ],
+        [
+          "3"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-12_CANONICAL",
+      "core_id": "UNSEEN-12",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "UNSEEN-12",
+      "variation_type": "canonical",
+      "category": "Unseen:canonical",
+      "question": "How many consecutive No-Call / No-Show workdays constitute job abandonment and what is the disciplinary outcome?",
+      "expect_grounded": true,
+      "expected_answer": "Three (3) consecutive business days of No-Call / No-Show without emergency incapacity equals voluntary job abandonment and possible immediate termination.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "abandonment",
+          "termination"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-12_SYNONYM",
+      "core_id": "UNSEEN-12",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "UNSEEN-12",
+      "variation_type": "synonym",
+      "category": "Unseen:synonym",
+      "question": "At what count of back-to-back unexcused silent absences does TechNova classify the behavior as voluntary job abandonment?",
+      "expect_grounded": true,
+      "expected_answer": "Three (3) consecutive business days of No-Call / No-Show without emergency incapacity equals voluntary job abandonment and possible immediate termination.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "abandonment",
+          "termination"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-12_INFORMAL",
+      "core_id": "UNSEEN-12",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "UNSEEN-12",
+      "variation_type": "informal",
+      "category": "Unseen:informal",
+      "question": "how many days no-call no-show before its job abandonment / fired?",
+      "expect_grounded": true,
+      "expected_answer": "Three (3) consecutive business days of No-Call / No-Show without emergency incapacity equals voluntary job abandonment and possible immediate termination.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "abandonment",
+          "termination"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-12_TYPO",
+      "core_id": "UNSEEN-12",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "UNSEEN-12",
+      "variation_type": "typo",
+      "category": "Unseen:typo",
+      "question": "consctve no cal no shw days job abndnmnt termntn?",
+      "expect_grounded": true,
+      "expected_answer": "Three (3) consecutive business days of No-Call / No-Show without emergency incapacity equals voluntary job abandonment and possible immediate termination.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "abandonment",
+          "termination"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "UNSEEN-12_INDIRECT_SCENARIO",
+      "core_id": "UNSEEN-12",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "UNSEEN-12",
+      "variation_type": "indirect_scenario",
+      "category": "Unseen:indirect_scenario",
+      "question": "Employee vanished Mon, Tue, and Wed with zero messages to their manager\u2014what policy classification applies now?",
+      "expect_grounded": true,
+      "expected_answer": "Three (3) consecutive business days of No-Call / No-Show without emergency incapacity equals voluntary job abandonment and possible immediate termination.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "abandonment",
+          "termination"
+        ]
+      ],
+      "forbidden_phrases": []
+    }
+  ]
+}

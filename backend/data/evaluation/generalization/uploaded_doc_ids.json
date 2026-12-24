@@ -1,0 +1,66 @@
+{
+  "uploaded_at": "2026-12-19T11:51:40.684827+00:00",
+  "auth_mode": "authenticated POST /api/documents/upload (FastAPI TestClient with ephemeral in-memory passcode)",
+  "before_health": {
+    "documents": 7,
+    "chunks": 33,
+    "vectors": 33
+  },
+  "after_health": {
+    "documents": 12,
+    "chunks": 54,
+    "vectors": 54
+  },
+  "unauth_status": 401,
+  "duplicate_status": 409,
+  "documents": [
+    {
+      "doc_id": "aecfdb46-d332-4888-8353-e499282cc465",
+      "document_name": "NexaCore_Calendar_And_Observances.pdf",
+      "page_count": 2,
+      "chunk_count": 4,
+      "file_size_bytes": 4816,
+      "http_status": 201
+    },
+    {
+      "doc_id": "e511403c-bfc3-4a16-8f47-c34844b72117",
+      "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+      "page_count": 2,
+      "chunk_count": 4,
+      "file_size_bytes": 4715,
+      "http_status": 201
+    },
+    {
+      "doc_id": "2d90ab3c-a634-4cff-909b-350f7f348690",
+      "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+      "page_count": 2,
+      "chunk_count": 4,
+      "file_size_bytes": 4573,
+      "http_status": 201
+    },
+    {
+      "doc_id": "8f92733f-b8e2-4c0f-8438-a44b8b3de8c1",
+      "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+      "page_count": 2,
+      "chunk_count": 4,
+      "file_size_bytes": 4831,
+      "http_status": 201
+    },
+    {
+      "doc_id": "7cdc4f26-9fe2-41d7-bcb3-a4a7e15ec9e0",
+      "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+      "page_count": 2,
+      "chunk_count": 4,
+      "file_size_bytes": 4546,
+      "http_status": 201
+    },
+    {
+      "doc_id": "186bb226-c9d6-4176-8c18-90c31a919992",
+      "document_name": "NexaCore_Time_Away_Guide.pdf",
+      "page_count": 2,
+      "chunk_count": 5,
+      "file_size_bytes": 5256,
+      "http_status": 201
+    }
+  ]
+}

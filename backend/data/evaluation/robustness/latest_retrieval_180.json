@@ -1,0 +1,94 @@
+{
+  "run_id": "rob180_5142e649",
+  "label": "180-Question Retrieval Robustness Sweep (Zero LLM Cost)",
+  "created_at": "2026-12-19T11:34:08.904189Z",
+  "mode": "retrieval_only",
+  "is_live_llm": false,
+  "model": "chroma-minilm-retrieval",
+  "top_k": 8,
+  "relevance_threshold": 0.42,
+  "dataset_name": "robustness_dataset_180.json",
+  "summary": {
+    "retrieval_total": 180,
+    "retrieval_accuracy_180": 1.0,
+    "retrieval_false_refusals_180": 0,
+    "live_total": 0,
+    "answer_correctness_rate": 0.0,
+    "paraphrase_consistency_rate": 0.0,
+    "mean_group_agreement_rate": 0.0,
+    "live_retrieval_accuracy_rate": 1.0,
+    "citation_accuracy_rate": 0.0,
+    "false_refusal_count": 0,
+    "false_refusal_rate": 0.0,
+    "hallucination_count": 0,
+    "hallucination_rate": 0.0,
+    "avg_response_time_ms": 0.0
+  },
+  "by_variation": [
+    {
+      "variation_type": "canonical",
+      "total": 30,
+      "retrieval_hits": 30,
+      "retrieval_hit_rate": 1.0,
+      "threshold_admitted": 30,
+      "false_refusals": 0,
+      "avg_top1_similarity": 0.6563,
+      "min_top1_similarity": 0.428
+    },
+    {
+      "variation_type": "synonym",
+      "total": 30,
+      "retrieval_hits": 30,
+      "retrieval_hit_rate": 1.0,
+      "threshold_admitted": 30,
+      "false_refusals": 0,
+      "avg_top1_similarity": 0.5811,
+      "min_top1_similarity": 0.4233
+    },
+    {
+      "variation_type": "informal",
+      "total": 30,
+      "retrieval_hits": 30,
+      "retrieval_hit_rate": 1.0,
+      "threshold_admitted": 30,
+      "false_refusals": 0,
+      "avg_top1_similarity": 0.5937,
+      "min_top1_similarity": 0.4346
+    },
+    {
+      "variation_type": "typo",
+      "total": 30,
+      "retrieval_hits": 30,
+      "retrieval_hit_rate": 1.0,
+      "threshold_admitted": 30,
+      "false_refusals": 0,
+      "avg_top1_similarity": 0.5952,
+      "min_top1_similarity": 0.4285
+    },
+    {
+      "variation_type": "incomplete",
+      "total": 30,
+      "retrieval_hits": 30,
+      "retrieval_hit_rate": 1.0,
+      "threshold_admitted": 30,
+      "false_refusals": 0,
+      "avg_top1_similarity": 0.5782,
+      "min_top1_similarity": 0.4232
+    },
+    {
+      "variation_type": "indirect_scenario",
+      "total": 30,
+      "retrieval_hits": 30,
+      "retrieval_hit_rate": 1.0,
+      "threshold_admitted": 30,
+      "false_refusals": 0,
+      "avg_top1_similarity": 0.5463,
+      "min_top1_similarity": 0.4285
+    }
+  ],
+  "retrieval_180_failures": [],
+  "group_consistency": [],
+  "live_results": [],
+  "edge_cases": null,
+  "root_cause_notes": []
+}

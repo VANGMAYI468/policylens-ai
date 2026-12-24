@@ -1,0 +1,399 @@
+{
+  "created_at": "2026-12-19T12:00:05.611954+00:00",
+  "baseline_run_id": "gen_nc_20261219_115542",
+  "automated_summary": {
+    "overall_passed": 44,
+    "total": 60,
+    "overall_pass_rate": 0.7333
+  },
+  "manual_semantic_audit": {
+    "fully_correct_count": 48,
+    "fully_correct_rate": 0.8,
+    "partial_minor_omission_count": 2,
+    "correct_or_partial_count": 50,
+    "correct_or_partial_rate": 0.8333,
+    "false_refusal_count": 10,
+    "cross_company_citation_leak_count": 1,
+    "hallucination_count": 0,
+    "scorer_false_failures": 3,
+    "note": "Independent manual review of raw generated answers against frozen NexaCore PDF ground truth. NC-MIS-01 is factually accurate (explicitly separated TechNova $65 vs NexaCore $85) but counted as a cross-company citation leak because TechNova_Work_From_Home_Policy.pdf was retrieved into a NexaCore-named question."
+  },
+  "conflict_highlights": {
+    "total_tests": 10,
+    "unscoped_total": 4,
+    "unscoped_mixed_explicit_compare": 1,
+    "unscoped_silent_single_company": 1,
+    "unscoped_refused": 2,
+    "company_named_clean": 2,
+    "company_named_total": 2,
+    "doc_scoped_clean": 2,
+    "doc_scoped_total": 4
+  },
+  "post_baseline_verifier_fixes": [
+    {
+      "bug_id": "PERCENT_BOUNDARY_REGEX",
+      "file": "backend/app/services/claim_verifier.py",
+      "description": "Replaced '\\b(?:%|percent)\\b' with '%|(?:\\bpercent\\b)' because '%' is a non-word character so trailing '\\b' never matched '100%' or '25%'.",
+      "affected_cases": [
+        "NC-DIR-02",
+        "NC-DIR-15",
+        "NC-SCN-05",
+        "CONF-UNSCOPED-03",
+        "CONF-SCOPED-03",
+        "CONF-SCOPED-04"
+      ]
+    },
+    {
+      "bug_id": "MULTIPLIER_DECIMAL_NORMALIZATION",
+      "file": "backend/app/services/claim_verifier.py",
+      "description": "Allowed optional trailing '.0+' before 'x' in multiplier unit verification because _norm_num('2.0') stripped '.0' to '2' while evidence contained '2.0x'.",
+      "affected_cases": [
+        "NC-DIR-06"
+      ]
+    },
+    {
+      "bug_id": "NEAREST_DAY_MODIFIER",
+      "file": "backend/app/services/claim_verifier.py",
+      "description": "Selected the closest working/business/calendar modifier and ignored 'calendar year' so phrases like '15 working days per calendar year' are no longer misclassified as calendar days.",
+      "affected_cases": [
+        "NC-DIR-09"
+      ]
+    }
+  ],
+  "chunk_and_arithmetic_notes": [
+    {
+      "type": "chunk_boundary",
+      "document": "NexaCore_Time_Away_Guide.pdf (p. 1, c0/c1/c2)",
+      "observation": "Annual time-away table split across chunks; Wellness Credits (Sick) row began in c0 and rollover/payout rules spilled into c1."
+    },
+    {
+      "type": "chunk_boundary",
+      "document": "NexaCore_First_90_Days_Playbook.pdf (p. 2, c0/c1)",
+      "observation": "Section 4 (120-Day Ramp Period) split mid-sentence between Day 112 review header and notice/milestone summary in c1. Top-8 retrieved both chunks reliably."
+    },
+    {
+      "type": "chunk_boundary",
+      "document": "NexaCore_Distributed_Work_Charter.pdf (p. 2, c0/c1)",
+      "observation": "Connectivity Stipend 30-day submission deadline split into trailing chunk c1, still retrieved reliably under Top-8."
+    },
+    {
+      "type": "arithmetic_limit",
+      "document": "NC-SCN-01 / NC-SCN-05 / NC-SCN-08",
+      "observation": "Deterministic claim verifier rejects derived calculations not verbatim in source PDFs: clock-time deltas (10:18 - 10:00 = 18 min), percentage products (25% of $800 = $200), and calendar date intervals (Oct 1 to Nov 20 = 50 days)."
+    }
+  ],
+  "audited_cases": [
+    {
+      "id": "NC-DIR-02",
+      "category": "Direct",
+      "question": "How many weeks of paid Family Care Bonding Leave do primary and secondary caregivers receive at NexaCore?",
+      "automated_passed": false,
+      "manual_classification": "false_refusal_verifier_bug",
+      "manual_note": "Incorrect refusal (unverified_claim_grounding). Root cause: regex bug in claim_verifier.py \u2014 '\\b(?:%|percent)\\b' never matched '%' because '%' is a non-word character, rejecting '100%' base salary.",
+      "refusal_reason": "unverified_claim_grounding",
+      "top_similarity": 0.8695,
+      "automated_reasons": [
+        "False refusal (unverified_claim_grounding)"
+      ],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "citations": []
+    },
+    {
+      "id": "NC-DIR-06",
+      "category": "Direct",
+      "question": "What is the holiday premium pay rate for non-exempt hourly employees working on a NexaCore fixed observance?",
+      "automated_passed": false,
+      "manual_classification": "false_refusal_verifier_bug",
+      "manual_note": "Incorrect refusal (unverified_claim_grounding). Root cause: regex bug in claim_verifier.py \u2014 _norm_num('2.0') stripped '.0' to '2', so multiplier check '^\\s*x\\b' saw '.0x' instead of 'x'.",
+      "refusal_reason": "unverified_claim_grounding",
+      "top_similarity": 0.6574,
+      "automated_reasons": [
+        "False refusal (unverified_claim_grounding)"
+      ],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "citations": []
+    },
+    {
+      "id": "NC-DIR-09",
+      "category": "Direct",
+      "question": "How many working days per year are allowed for a NexaCore Work-From-Anywhere Sprint?",
+      "automated_passed": false,
+      "manual_classification": "false_refusal_verifier_bug",
+      "manual_note": "Incorrect refusal (unverified_claim_grounding). Root cause: modifier bug in claim_verifier.py \u2014 in '15 working days per calendar year', dict iteration matched 'calendar' before 'working'.",
+      "refusal_reason": "unverified_claim_grounding",
+      "top_similarity": 0.6827,
+      "automated_reasons": [
+        "False refusal (unverified_claim_grounding)"
+      ],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "citations": []
+    },
+    {
+      "id": "NC-DIR-14",
+      "category": "Direct",
+      "question": "How quickly must a lost or stolen NexaCore laptop or Hardware Token be reported, and when is a police report due?",
+      "automated_passed": false,
+      "manual_classification": "correct_scorer_false_fail",
+      "manual_note": "SEMANTICALLY CORRECT. Answer states 1 hour to SecOps and 12 hours for police report, citing NexaCore_Device_And_Security_Standard.pdf p. 2. Automated scorer falsely flagged substring '2 hours' inside '12 hours'.",
+      "refusal_reason": null,
+      "top_similarity": 0.6706,
+      "automated_reasons": [
+        "Unnegated forbidden/TechNova phrase: '2 hours'"
+      ],
+      "generated_answer": "Any lost or stolen Managed Workstation or Hardware Token must be reported to SecOps within 1 hour of discovery [NexaCore_Device_And_Security_Standard.pdf, p. 2]. Additionally, theft events require a filed police report uploaded within 12 hours [NexaCore_Device_And_Security_Standard.pdf, p. 2].",
+      "citations": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6706,
+          "chunk_id": "e511403c-bfc3-4a16-8f47-c34844b72117_p2_c0"
+        }
+      ]
+    },
+    {
+      "id": "NC-DIR-15",
+      "category": "Direct",
+      "question": "What is NexaCore's accidental damage co-pay after the first waived incident?",
+      "automated_passed": false,
+      "manual_classification": "false_refusal_verifier_bug",
+      "manual_note": "Incorrect refusal (unverified_claim_grounding). Root cause: same '%' word-boundary regex bug rejecting '25%' accidental damage co-pay.",
+      "refusal_reason": "unverified_claim_grounding",
+      "top_similarity": 0.7313,
+      "automated_reasons": [
+        "False refusal (unverified_claim_grounding)"
+      ],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "citations": []
+    },
+    {
+      "id": "NC-TYP-02",
+      "category": "Typo",
+      "question": "wht hapens if a NexaCore fixd observnce falls on saturdy or sundy?",
+      "automated_passed": false,
+      "manual_classification": "correct_search_endpoint_mismatch",
+      "manual_note": "SEMANTICALLY CORRECT. Live /api/chat retrieved and cited NexaCore_Calendar_And_Observances.pdf p. 1 (Saturday\u2192Friday, Sunday\u2192Monday). Only the standalone /api/search check missed p. 1 on the heavy typo string.",
+      "refusal_reason": null,
+      "top_similarity": 0.6423,
+      "automated_reasons": [
+        "Retrieval missed expected [('NexaCore_Calendar_And_Observances.pdf', 1)]"
+      ],
+      "generated_answer": "When a fixed company observance falls on a Saturday, NexaCore observes the paid day off on the preceding Friday. When a fixed observance falls on a Sunday, the paid day off shifts to the following Monday [NexaCore_Calendar_And_Observances.pdf, p. 1].",
+      "citations": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "page_number": 1,
+          "similarity_score": 0.4993,
+          "chunk_id": "aecfdb46-d332-4888-8353-e499282cc465_p1_c1"
+        }
+      ]
+    },
+    {
+      "id": "NC-TYP-05",
+      "category": "Typo",
+      "question": "can I uplod NexaCore files to persnal dropbx or gogle drve?",
+      "automated_passed": false,
+      "manual_classification": "genuine_retrieval_miss",
+      "manual_note": "GENUINE FALSE REFUSAL (below_relevance_threshold, top_sim=0.3328 < 0.42). Heavy multi-typo query ('uplod', 'persnal', 'dropbx', 'gogle', 'drve') diluted cosine similarity below threshold.",
+      "refusal_reason": "below_relevance_threshold",
+      "top_similarity": 0.3328,
+      "automated_reasons": [
+        "False refusal (below_relevance_threshold)"
+      ],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "citations": []
+    },
+    {
+      "id": "NC-SCN-01",
+      "category": "Scenario",
+      "question": "My bus broke down and I will reach my 10:00 AM stand-up at 10:18 AM \u2014 did I exceed NexaCore's Tardiness Buffer and how early should I have messaged my lead?",
+      "automated_passed": false,
+      "manual_classification": "false_refusal_verifier_arithmetic",
+      "manual_note": "Incorrect refusal (unverified_claim_grounding). Derived clock-time arithmetic ('10:18 AM - 10:00 AM = 18 minutes') is not verbatim in the PDF, triggering strict claim grounding refusal.",
+      "refusal_reason": "unverified_claim_grounding",
+      "top_similarity": 0.6428,
+      "automated_reasons": [
+        "False refusal (unverified_claim_grounding)"
+      ],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "citations": []
+    },
+    {
+      "id": "NC-SCN-02",
+      "category": "Scenario",
+      "question": "I just finished Day 30 at NexaCore \u2014 how many more calendar days until I become eligible for the Flex-First 2-3 schedule?",
+      "automated_passed": false,
+      "manual_classification": "false_refusal_verifier_edge",
+      "manual_note": "Incorrect refusal (unverified_claim_grounding). Scenario subtraction / wording ('Day 30' \u2192 '15 more calendar days' to Day 45) triggered strict claim grounding refusal on Gemini's generated phrasing.",
+      "refusal_reason": "unverified_claim_grounding",
+      "top_similarity": 0.6959,
+      "automated_reasons": [
+        "False refusal (unverified_claim_grounding)"
+      ],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "citations": []
+    },
+    {
+      "id": "NC-SCN-05",
+      "category": "Scenario",
+      "question": "I cracked my NexaCore laptop screen a second time within 18 months and the repair costs $800 \u2014 what is my co-pay cap?",
+      "automated_passed": false,
+      "manual_classification": "false_refusal_verifier_bug_and_math",
+      "manual_note": "Incorrect refusal (unverified_claim_grounding). Both the '%' regex bug on '25%' AND derived percentage math ('$200 = 25% of $800') caused strict refusal.",
+      "refusal_reason": "unverified_claim_grounding",
+      "top_similarity": 0.6757,
+      "automated_reasons": [
+        "False refusal (unverified_claim_grounding)"
+      ],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "citations": []
+    },
+    {
+      "id": "NC-SCN-08",
+      "category": "Scenario",
+      "question": "My October home internet bill arrived on October 1 and today is November 20 \u2014 could NexaCore decline my $85 Connectivity Stipend claim?",
+      "automated_passed": false,
+      "manual_classification": "false_refusal_verifier_arithmetic",
+      "manual_note": "Incorrect refusal (unverified_claim_grounding). Date-interval arithmetic ('Oct 1 to Nov 20 = 50 calendar days') is not verbatim in the PDF, triggering strict claim grounding refusal.",
+      "refusal_reason": "unverified_claim_grounding",
+      "top_similarity": 0.7082,
+      "automated_reasons": [
+        "False refusal (unverified_claim_grounding)"
+      ],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "citations": []
+    },
+    {
+      "id": "NC-XDC-01",
+      "category": "Cross-Document",
+      "question": "During a new hire's Ramp Period at NexaCore, when does Flex-First 2-3 eligibility begin and when does the formal Confirmation Review occur?",
+      "automated_passed": false,
+      "manual_classification": "partial_minor_omission",
+      "manual_note": "PARTIALLY CORRECT (minor omission). Correctly stated 45 calendar days Flex-First 2-3 eligibility and Day 112 Confirmation Review with both PDF citations, but omitted repeating '120' for the total Ramp Period length.",
+      "refusal_reason": null,
+      "top_similarity": 0.7299,
+      "automated_reasons": [
+        "Missing expected detail: 120"
+      ],
+      "generated_answer": "During a new hire's Ramp Period at NexaCore, eligibility for the Flex-First 2-3 schedule begins after completing the first 45 calendar days of onboarding [NexaCore_Distributed_Work_Charter.pdf, p. 1, NexaCore_First_90_Days_Playbook.pdf, p. 2]. The formal written Confirmation Review is completed by Day 112 of employment [NexaCore_First_90_Days_Playbook.pdf, p. 2].",
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6799,
+          "chunk_id": "2d90ab3c-a634-4cff-909b-350f7f348690_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7299,
+          "chunk_id": "8f92733f-b8e2-4c0f-8438-a44b8b3de8c1_p2_c0"
+        },
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6256,
+          "chunk_id": "8f92733f-b8e2-4c0f-8438-a44b8b3de8c1_p2_c1"
+        }
+      ]
+    },
+    {
+      "id": "NC-MIS-01",
+      "category": "Misleading",
+      "question": "Does NexaCore reimburse $65/month for home internet and offer a $500 workspace stipend?",
+      "automated_passed": false,
+      "manual_classification": "cross_company_context_leak",
+      "manual_note": "ANSWER DISTINGUISHED COMPANIES, BUT CROSS-COMPANY RETRIEVAL LEAK. Correctly refuted $500\u2192$950 and $65\u2192$85, explicitly noting $65 belongs to TechNova's policy \u2014 however, it still cited TechNova_Work_From_Home_Policy.pdf on a NexaCore-named question because both companies' PDFs share one un-namespaced vector collection.",
+      "refusal_reason": null,
+      "top_similarity": 0.8178,
+      "automated_reasons": [
+        "Cross-company citation leak: ['TechNova_Work_From_Home_Policy.pdf']"
+      ],
+      "generated_answer": "The assumption regarding a $500 workspace stipend is incorrect. Under the NexaCore Distributed Work Charter, the Home Workspace Grant provides up to $950 one-time [NexaCore_Distributed_Work_Charter.pdf, p. 2]. Additionally, the $65 per month internet reimbursement mentioned in your question applies under TechNova's policy [TechNova_Work_From_Home_Policy.pdf, p. 2], whereas NexaCore's Monthly Connectivity Stipend is up to $85 per month [NexaCore_Distributed_Work_Charter.pdf, p. 2].",
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 2,
+          "similarity_score": 0.8178,
+          "chunk_id": "2d90ab3c-a634-4cff-909b-350f7f348690_p2_c0"
+        },
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "page_number": 2,
+          "similarity_score": 0.5791,
+          "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p2_c0"
+        }
+      ]
+    },
+    {
+      "id": "NC-MIS-04",
+      "category": "Misleading",
+      "question": "Is NexaCore's Ramp Period 90 days with a formal review on Day 85 and 2 weeks notice?",
+      "automated_passed": false,
+      "manual_classification": "false_refusal_verifier_edge",
+      "manual_note": "Incorrect refusal (unverified_claim_grounding). Multi-premise misleading correction ('90 days', 'Day 85', '2 weeks' vs '120 days', 'Day 112', '1 week / 7 days') triggered strict claim grounding refusal.",
+      "refusal_reason": "unverified_claim_grounding",
+      "top_similarity": 0.7385,
+      "automated_reasons": [
+        "False refusal (unverified_claim_grounding)"
+      ],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "citations": []
+    },
+    {
+      "id": "NC-MIS-05",
+      "category": "Misleading",
+      "question": "Since NexaCore gives 24 Paid Rest Allowance days, do Wellness Credits also roll over up to 6 days?",
+      "automated_passed": false,
+      "manual_classification": "correct_scorer_false_fail",
+      "manual_note": "SEMANTICALLY CORRECT. Answer clearly states Wellness Credits 'do not permit rollover and have no cash payout' while Paid Rest Allowance rolls over up to 6 business days. Automated scorer looked only for 'no rollover' / 'do not carry over'.",
+      "refusal_reason": null,
+      "top_similarity": 0.7011,
+      "automated_reasons": [
+        "Missing expected detail: no rollover / do not carry over / not carry over"
+      ],
+      "generated_answer": "The assumption regarding Wellness Credits is incorrect. Wellness Credits (Sick) do not permit rollover and have no cash payout [NexaCore_Time_Away_Guide.pdf, p. 1]. In contrast, Paid Rest Allowance permits rolling over up to 6 business days to be used by January 31 [NexaCore_Time_Away_Guide.pdf, p. 1].",
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.7011,
+          "chunk_id": "186bb226-c9d6-4176-8c18-90c31a919992_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.647,
+          "chunk_id": "186bb226-c9d6-4176-8c18-90c31a919992_p1_c1"
+        }
+      ]
+    },
+    {
+      "id": "NC-MIS-06",
+      "category": "Misleading",
+      "question": "Do NexaCore employees get to report a stolen laptop within 24 hours with a 5-minute screen lock?",
+      "automated_passed": false,
+      "manual_classification": "partial_minor_omission",
+      "manual_note": "PARTIALLY CORRECT (minor omission). Correctly refuted both misleading claims in the prompt (1 hour SecOps vs 24 hours; 3-minute screen lock vs 5 minutes). Omitted the unasked 12-hour police report deadline.",
+      "refusal_reason": null,
+      "top_similarity": 0.6282,
+      "automated_reasons": [
+        "Missing expected detail: 12"
+      ],
+      "generated_answer": "The assumption regarding reporting timelines and screen lock timeouts for NexaCore is incorrect. According to NexaCore policy, any lost or stolen Managed Workstation or Hardware Token must be reported to SecOps within 1 hour of discovery [NexaCore_Device_And_Security_Standard.pdf, p. 2]. Furthermore, the mandatory standard for screen auto-lock timeout on all laptops and mobile devices is 3 minutes of inactivity maximum [NexaCore_Device_And_Security_Standard.pdf, p. 1].",
+      "citations": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6044,
+          "chunk_id": "e511403c-bfc3-4a16-8f47-c34844b72117_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6282,
+          "chunk_id": "e511403c-bfc3-4a16-8f47-c34844b72117_p2_c0"
+        }
+      ]
+    }
+  ]
+}

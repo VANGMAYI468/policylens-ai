@@ -1,0 +1,29 @@
+# Tip: Install CPU-only PyTorch first on Windows/Linux to avoid ~1.5 GB CUDA downloads:
+#   pip install --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple torch==2.16.0
+
+# Web Framework & Server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Configuration & Data Validation
+pydantic==2.14.4
+pydantic-settings==2.7.1
+
+# PDF Processing & RAG Chunking (Stage 1)
+pypdf==5.1.0
+langchain-core==1.9.5
+langchain-text-splitters==1.2.0
+
+# Embeddings & Vector Database (Stage 2A)
+sentence-transformers==6.3.0
+chromadb==1.5.9
+
+# Gemini LLM Integration (Stage 2B)
+google-genai==3.10.0
+langchain-google-genai==4.6.0
+
+# Sample Policy PDF Generation & Testing
+reportlab==4.2.5
+pytest==8.3.4
+httpx==0.28.1

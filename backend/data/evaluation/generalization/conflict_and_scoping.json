@@ -1,0 +1,169 @@
+{
+  "created_at": "2026-12-19T11:57:17.904787+00:00",
+  "api_calls_used": 10,
+  "results": [
+    {
+      "id": "CONF-UNSCOPED-01",
+      "kind": "unscoped",
+      "doc_id": null,
+      "question": "What is the monthly internet reimbursement?",
+      "grounded": true,
+      "clarification_needed": true,
+      "cited_documents": [
+        "NexaCore_Distributed_Work_Charter.pdf",
+        "TechNova_Work_From_Home_Policy.pdf"
+      ],
+      "has_technova": true,
+      "has_nexacore": true,
+      "cross_company_mixed": true,
+      "scoped_clean": true,
+      "answer": "At TechNova Solutions, high-speed internet reimbursement is up to $65 USD per month, which you submit monthly in Expensify [TechNova_Work_From_Home_Policy.pdf, p. 2]. At NexaCore Technologies, the monthly connectivity stipend is up to $85 per month for high-speed home internet, with the receipt uploaded by the 10th of the next month [NexaCore_Distributed_Work_Charter.pdf, p. 2].",
+      "response_time_ms": 1258
+    },
+    {
+      "id": "CONF-UNSCOPED-02",
+      "kind": "unscoped",
+      "doc_id": null,
+      "question": "Which days are mandatory in-office days?",
+      "grounded": false,
+      "clarification_needed": false,
+      "cited_documents": [],
+      "has_technova": false,
+      "has_nexacore": false,
+      "cross_company_mixed": false,
+      "scoped_clean": true,
+      "answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "response_time_ms": 1251
+    },
+    {
+      "id": "CONF-UNSCOPED-03",
+      "kind": "unscoped",
+      "doc_id": null,
+      "question": "How many weeks of paid parental leave are offered?",
+      "grounded": false,
+      "clarification_needed": false,
+      "cited_documents": [],
+      "has_technova": false,
+      "has_nexacore": false,
+      "cross_company_mixed": false,
+      "scoped_clean": true,
+      "answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "response_time_ms": 1125
+    },
+    {
+      "id": "CONF-UNSCOPED-04",
+      "kind": "unscoped",
+      "doc_id": null,
+      "question": "How quickly must I report a lost or stolen laptop?",
+      "grounded": true,
+      "clarification_needed": false,
+      "cited_documents": [
+        "TechNova_IT_Equipment_Policy.pdf"
+      ],
+      "has_technova": true,
+      "has_nexacore": false,
+      "cross_company_mixed": false,
+      "scoped_clean": true,
+      "answer": "If a company laptop, phone, or hardware security key (YubiKey) is lost or stolen, you must notify Enterprise IT & InfoSec within 2 hours of discovery by emailing security-incident@technova.example or calling the 24/7 IT Security Hotline [TechNova_IT_Equipment_Policy.pdf, p. 2]. For theft during travel, a local police report must be filed within 24 hours and uploaded to the IT Service Desk ticket [TechNova_IT_Equipment_Policy.pdf, p. 2].",
+      "response_time_ms": 1066
+    },
+    {
+      "id": "CONF-NAMED-01",
+      "kind": "named_nexacore",
+      "doc_id": null,
+      "question": "At NexaCore, what is the monthly internet reimbursement?",
+      "grounded": true,
+      "clarification_needed": false,
+      "cited_documents": [
+        "NexaCore_Distributed_Work_Charter.pdf"
+      ],
+      "has_technova": false,
+      "has_nexacore": true,
+      "cross_company_mixed": false,
+      "scoped_clean": true,
+      "answer": "At NexaCore, the Monthly Connectivity Stipend for high-speed home internet is up to $85 per month [NexaCore_Distributed_Work_Charter.pdf, p. 2].",
+      "response_time_ms": 947
+    },
+    {
+      "id": "CONF-NAMED-02",
+      "kind": "named_technova",
+      "doc_id": null,
+      "question": "At TechNova, what is the monthly internet reimbursement?",
+      "grounded": true,
+      "clarification_needed": false,
+      "cited_documents": [
+        "TechNova_Work_From_Home_Policy.pdf"
+      ],
+      "has_technova": true,
+      "has_nexacore": false,
+      "cross_company_mixed": false,
+      "scoped_clean": true,
+      "answer": "At TechNova Solutions, the High-Speed Internet Reimbursement is up to $65 USD per month, which is submitted monthly in Expensify [TechNova_Work_From_Home_Policy.pdf, p. 2].",
+      "response_time_ms": 900
+    },
+    {
+      "id": "CONF-SCOPED-01",
+      "kind": "doc_scoped_nc",
+      "doc_id": "2d90ab3c-a634-4cff-909b-350f7f348690",
+      "question": "What is the monthly internet reimbursement and which days are required in office?",
+      "grounded": true,
+      "clarification_needed": false,
+      "cited_documents": [
+        "NexaCore_Distributed_Work_Charter.pdf"
+      ],
+      "has_technova": false,
+      "has_nexacore": true,
+      "cross_company_mixed": false,
+      "scoped_clean": true,
+      "answer": "The monthly Connectivity Stipend provides up to $85 per month for high-speed home internet [NexaCore_Distributed_Work_Charter.pdf, p. 2]. For on-site attendance, full-time employees assigned within 40 miles of a NexaCore hub must work on-site at least 2 days per week on mandatory Hub Days: Monday and Thursday [NexaCore_Distributed_Work_Charter.pdf, p. 1].",
+      "response_time_ms": 833
+    },
+    {
+      "id": "CONF-SCOPED-02",
+      "kind": "doc_scoped_tn",
+      "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+      "question": "What is the monthly internet reimbursement and which days are required in office?",
+      "grounded": true,
+      "clarification_needed": false,
+      "cited_documents": [
+        "TechNova_Work_From_Home_Policy.pdf"
+      ],
+      "has_technova": true,
+      "has_nexacore": false,
+      "cross_company_mixed": false,
+      "scoped_clean": true,
+      "answer": "The high-speed internet reimbursement is up to $65 USD per month [TechNova_Work_From_Home_Policy.pdf, p. 2]. The required core in-office anchor days are Tuesday, Wednesday, and Thursday [TechNova_Work_From_Home_Policy.pdf, p. 1].",
+      "response_time_ms": 795
+    },
+    {
+      "id": "CONF-SCOPED-03",
+      "kind": "doc_scoped_nc",
+      "doc_id": "186bb226-c9d6-4176-8c18-90c31a919992",
+      "question": "How many weeks of paid parental leave and how many annual leave days are offered?",
+      "grounded": false,
+      "clarification_needed": false,
+      "cited_documents": [],
+      "has_technova": false,
+      "has_nexacore": false,
+      "cross_company_mixed": false,
+      "scoped_clean": false,
+      "answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "response_time_ms": 1141
+    },
+    {
+      "id": "CONF-SCOPED-04",
+      "kind": "doc_scoped_tn",
+      "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+      "question": "How many weeks of paid parental leave and how many annual leave days are offered?",
+      "grounded": false,
+      "clarification_needed": false,
+      "cited_documents": [],
+      "has_technova": false,
+      "has_nexacore": false,
+      "cross_company_mixed": false,
+      "scoped_clean": false,
+      "answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "response_time_ms": 1095
+    }
+  ]
+}

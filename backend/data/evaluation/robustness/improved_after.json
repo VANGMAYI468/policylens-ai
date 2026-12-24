@@ -1,0 +1,3083 @@
+{
+  "run_id": "rob_improved_725039",
+  "label": "Stage 6A.2 Hardened Grounding & Escaping",
+  "created_at": "2026-12-19T11:38:17.334457Z",
+  "mode": "live_gemini",
+  "is_live_llm": true,
+  "model": "gemini-3.5-flash-lite",
+  "top_k": 8,
+  "relevance_threshold": 0.42,
+  "dataset_name": "robustness_dataset_180.json (60q live + 12 edge)",
+  "summary": {
+    "retrieval_total": 180,
+    "retrieval_accuracy_180": 1.0,
+    "retrieval_false_refusals_180": 0,
+    "live_total": 60,
+    "answer_correctness_rate": 0.9667,
+    "paraphrase_consistency_rate": 0.9,
+    "mean_group_agreement_rate": 0.9667,
+    "live_retrieval_accuracy_rate": 1.0,
+    "citation_accuracy_rate": 0.9833,
+    "false_refusal_count": 1,
+    "false_refusal_rate": 0.0167,
+    "hallucination_count": 0,
+    "hallucination_rate": 0.0,
+    "avg_response_time_ms": 1342.6
+  },
+  "by_variation": [
+    {
+      "variation_type": "canonical",
+      "total": 30,
+      "retrieval_hits": 30,
+      "retrieval_hit_rate": 1.0,
+      "threshold_admitted": 30,
+      "false_refusals": 0,
+      "avg_top1_similarity": 0.6563,
+      "min_top1_similarity": 0.428
+    },
+    {
+      "variation_type": "synonym",
+      "total": 30,
+      "retrieval_hits": 30,
+      "retrieval_hit_rate": 1.0,
+      "threshold_admitted": 30,
+      "false_refusals": 0,
+      "avg_top1_similarity": 0.5811,
+      "min_top1_similarity": 0.4233
+    },
+    {
+      "variation_type": "informal",
+      "total": 30,
+      "retrieval_hits": 30,
+      "retrieval_hit_rate": 1.0,
+      "threshold_admitted": 30,
+      "false_refusals": 0,
+      "avg_top1_similarity": 0.5937,
+      "min_top1_similarity": 0.4346
+    },
+    {
+      "variation_type": "typo",
+      "total": 30,
+      "retrieval_hits": 30,
+      "retrieval_hit_rate": 1.0,
+      "threshold_admitted": 30,
+      "false_refusals": 0,
+      "avg_top1_similarity": 0.5952,
+      "min_top1_similarity": 0.4285
+    },
+    {
+      "variation_type": "incomplete",
+      "total": 30,
+      "retrieval_hits": 30,
+      "retrieval_hit_rate": 1.0,
+      "threshold_admitted": 30,
+      "false_refusals": 0,
+      "avg_top1_similarity": 0.5782,
+      "min_top1_similarity": 0.4232
+    },
+    {
+      "variation_type": "indirect_scenario",
+      "total": 30,
+      "retrieval_hits": 30,
+      "retrieval_hit_rate": 1.0,
+      "threshold_admitted": 30,
+      "false_refusals": 0,
+      "avg_top1_similarity": 0.5463,
+      "min_top1_similarity": 0.4285
+    }
+  ],
+  "retrieval_180_failures": [],
+  "group_consistency": [
+    {
+      "core_id": "CORE-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Year-end carry-forward & resignation payout cap",
+      "variations_tested": 6,
+      "variations_passed": 6,
+      "grounded_count": 6,
+      "consistency_rate": 1.0,
+      "consistent_all_variations": true
+    },
+    {
+      "core_id": "CORE-03",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Sick leave medical certificate requirement",
+      "variations_tested": 6,
+      "variations_passed": 6,
+      "grounded_count": 6,
+      "consistency_rate": 1.0,
+      "consistent_all_variations": true
+    },
+    {
+      "core_id": "CORE-07",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Weekend holiday observance rule",
+      "variations_tested": 6,
+      "variations_passed": 6,
+      "grounded_count": 6,
+      "consistency_rate": 1.0,
+      "consistent_all_variations": true
+    },
+    {
+      "core_id": "CORE-08",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Floating holiday hire-date proration & notice",
+      "variations_tested": 6,
+      "variations_passed": 6,
+      "grounded_count": 6,
+      "consistency_rate": 1.0,
+      "consistent_all_variations": true
+    },
+    {
+      "core_id": "CORE-11",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Hybrid 3-2 anchor days & WFH eligibility",
+      "variations_tested": 6,
+      "variations_passed": 6,
+      "grounded_count": 6,
+      "consistency_rate": 1.0,
+      "consistent_all_variations": true
+    },
+    {
+      "core_id": "CORE-12",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Home office stipend & monthly internet reimbursement",
+      "variations_tested": 6,
+      "variations_passed": 6,
+      "grounded_count": 6,
+      "consistency_rate": 1.0,
+      "consistent_all_variations": true
+    },
+    {
+      "core_id": "CORE-17",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Mandatory compliance training deadline & escalation",
+      "variations_tested": 6,
+      "variations_passed": 4,
+      "grounded_count": 5,
+      "consistency_rate": 0.6667,
+      "consistent_all_variations": false
+    },
+    {
+      "core_id": "CORE-19",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Probation notice period",
+      "variations_tested": 6,
+      "variations_passed": 6,
+      "grounded_count": 6,
+      "consistency_rate": 1.0,
+      "consistent_all_variations": true
+    },
+    {
+      "core_id": "CORE-22",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Lost or stolen laptop / YubiKey reporting window",
+      "variations_tested": 6,
+      "variations_passed": 6,
+      "grounded_count": 6,
+      "consistency_rate": 1.0,
+      "consistent_all_variations": true
+    },
+    {
+      "core_id": "CORE-27",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Morning grace period & late arrival rule",
+      "variations_tested": 6,
+      "variations_passed": 6,
+      "grounded_count": 6,
+      "consistency_rate": 1.0,
+      "consistent_all_variations": true
+    }
+  ],
+  "live_results": [
+    {
+      "id": "CORE-02_CANONICAL",
+      "core_id": "CORE-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "variation_type": "canonical",
+      "question": "How many unused Earned Leave days can be carried forward at year-end and how many are paid out upon resignation?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward up to 8 unused Earned Leave days on December 31 (excess expires), and up to 15 unused days are encashed upon voluntary resignation in good standing.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Employees may carry forward a maximum of 8 unused Earned Leave days into the following year [TechNova_Leave_Policy.pdf, p. 1]. Upon voluntary resignation or separation in good standing, accrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement based on base daily salary [TechNova_Leave_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.8457,
+      "response_time_ms": 2211,
+      "citations": [
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p1_c2",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "year on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into\nthe following year. Any unused Earned Leave balance exceeding 8 days expires automatically unless\nstatutory local labor law requires payout. Upon voluntary resignation or separation in good standing,\naccrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement\nbased on base daily salary.",
+          "similarity_score": 0.8457
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-02_SYNONYM",
+      "core_id": "CORE-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "variation_type": "synonym",
+      "question": "What is the rollover limit for annual PTO on December 31 and the maximum vacation encashment cap when leaving the company?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward up to 8 unused Earned Leave days on December 31 (excess expires), and up to 15 unused days are encashed upon voluntary resignation in good standing.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "At the end of each calendar year on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into the following year [TechNova_Leave_Policy.pdf, p. 1]. Upon voluntary resignation or separation in good standing, accrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement based on base daily salary [TechNova_Leave_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.666,
+      "response_time_ms": 1072,
+      "citations": [
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p1_c1",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "10 business days for >= 3 days\nSick & Wellness Leave\n10 working days\nNo carry-forward\nSame day before 10:00 AM\nCasual / Personal Leave\n6 working days\nNo carry-forward\nAt least 24 hours when possible\nPaid Parental Leave\n16 weeks (primary) / 8 weeks (secondary)\nMust use within 12 months\n30 calendar days\nBereavement Leave\n5 working days per event\nN/A\nImmediate manager notice\n3. Earned Leave Accrual, Carry-Forward, and Encashment\nEarned Leave accrues monthly at a rate of 1.67 days per completed month of service. Newly hired\nemployees may begin utilizing accrued Earned Leave after completing their initial 30 calendar days of\nemployment, unless an exception is approved by their Department Head. At the end of each calendar\nyear on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into",
+          "similarity_score": 0.666
+        },
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p1_c2",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "year on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into\nthe following year. Any unused Earned Leave balance exceeding 8 days expires automatically unless\nstatutory local labor law requires payout. Upon voluntary resignation or separation in good standing,\naccrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement\nbased on base daily salary.",
+          "similarity_score": 0.6558
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-02_INFORMAL",
+      "core_id": "CORE-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "variation_type": "informal",
+      "question": "if I leave TechNova or go into next year, how many PTO days roll over vs get cashed out?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward up to 8 unused Earned Leave days on December 31 (excess expires), and up to 15 unused days are encashed upon voluntary resignation in good standing.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "For Earned / Annual Leave, employees may carry forward a maximum of 8 unused days into the following year, and any balance exceeding 8 days expires automatically unless statutory local labor law requires payout [TechNova_Leave_Policy.pdf, p. 1]. Upon voluntary resignation or separation in good standing, accrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement based on base daily salary [TechNova_Leave_Policy.pdf, p. 1]. Sick & Wellness Leave, Casual / Personal Leave, and Floating Holidays do not carry over and are not eligible for cash payout upon separation [TechNova_Leave_Policy.pdf, p. 1, TechNova_Leave_Policy.pdf, p. 2, TechNova_Holiday_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.7064,
+      "response_time_ms": 1574,
+      "citations": [
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p1_c1",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "10 business days for >= 3 days\nSick & Wellness Leave\n10 working days\nNo carry-forward\nSame day before 10:00 AM\nCasual / Personal Leave\n6 working days\nNo carry-forward\nAt least 24 hours when possible\nPaid Parental Leave\n16 weeks (primary) / 8 weeks (secondary)\nMust use within 12 months\n30 calendar days\nBereavement Leave\n5 working days per event\nN/A\nImmediate manager notice\n3. Earned Leave Accrual, Carry-Forward, and Encashment\nEarned Leave accrues monthly at a rate of 1.67 days per completed month of service. Newly hired\nemployees may begin utilizing accrued Earned Leave after completing their initial 30 calendar days of\nemployment, unless an exception is approved by their Department Head. At the end of each calendar\nyear on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into",
+          "similarity_score": 0.6773
+        },
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p1_c2",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "year on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into\nthe following year. Any unused Earned Leave balance exceeding 8 days expires automatically unless\nstatutory local labor law requires payout. Upon voluntary resignation or separation in good standing,\naccrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement\nbased on base daily salary.",
+          "similarity_score": 0.7064
+        },
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p2_c0",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Sick Leave and Medical Documentation\nSick Leave covers personal illness, medical appointments, recovery from surgery, and mental health rest\ndays. Employees who fall ill must notify their reporting manager and update their status in the Workday\nHR portal before 10:00 AM local time on the first day of absence. For absences lasting 3 or more\nconsecutive business days, employees must upload a licensed physician's fitness-to-return or medical\ncertificate in the HR portal within 48 hours of returning to work. Unused Sick Leave does not carry over\nand is not eligible for cash payout upon separation.\n5. Parental, Adoption, and Bereavement Leave\nTechNova Solutions provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8\nweeks of 100% paid Parental Leave for secondary caregivers following the birth, adoption, or foster",
+          "similarity_score": 0.4504
+        },
+        {
+          "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p2_c0",
+          "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Floating Holidays (2 Days Per Year)\nIn addition to the 10 fixed holidays, every regular full-time employee receives 2 paid Floating Holidays\nper calendar year. Floating Holidays may be used for cultural festivals, religious observances (such as\nDiwali, Eid, Lunar New Year, or Yom Kippur), birthdays, or personal milestones.\n\u007f Employees hired on or before June 30 receive both (2) Floating Holidays in their joining year.\n\u007f Employees hired between July 1 and October 31 receive one (1) Floating Holiday in their joining\nyear.\n\u007f Employees hired on or after November 1 become eligible for Floating Holidays on January 1 of the\nnext year.\n\u007f Floating Holidays must be requested at least 5 business days in advance and expire on December\n31 with no carry-forward or cash payout.\n5. Year-End Winter Wellness Shutdown",
+          "similarity_score": 0.3982
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-02_TYPO",
+      "core_id": "CORE-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "variation_type": "typo",
+      "question": "how mny unused vacaton days cary over dec 31 and max payout when resining?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward up to 8 unused Earned Leave days on December 31 (excess expires), and up to 15 unused days are encashed upon voluntary resignation in good standing.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "At the end of each calendar year on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into the following year [TechNova_Leave_Policy.pdf, p. 1]. Upon voluntary resignation or separation in good standing, accrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement based on base daily salary [TechNova_Leave_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5192,
+      "response_time_ms": 1492,
+      "citations": [
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p1_c2",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "year on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into\nthe following year. Any unused Earned Leave balance exceeding 8 days expires automatically unless\nstatutory local labor law requires payout. Upon voluntary resignation or separation in good standing,\naccrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement\nbased on base daily salary.",
+          "similarity_score": 0.5192
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-02_INCOMPLETE",
+      "core_id": "CORE-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "variation_type": "incomplete",
+      "question": "earned leave rollover limit and resignation cash out cap",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward up to 8 unused Earned Leave days on December 31 (excess expires), and up to 15 unused days are encashed upon voluntary resignation in good standing.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Employees may carry forward a maximum of 8 unused Earned Leave days into the following year [TechNova_Leave_Policy.pdf, p. 1]. Upon voluntary resignation or separation in good standing, accrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement [TechNova_Leave_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5919,
+      "response_time_ms": 998,
+      "citations": [
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p1_c2",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "year on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into\nthe following year. Any unused Earned Leave balance exceeding 8 days expires automatically unless\nstatutory local labor law requires payout. Upon voluntary resignation or separation in good standing,\naccrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement\nbased on base daily salary.",
+          "similarity_score": 0.5919
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-02_INDIRECT_SCENARIO",
+      "core_id": "CORE-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "variation_type": "indirect_scenario",
+      "question": "I have 18 unused annual vacation days saved up\u2014how many move into January if I stay, and how many get paid in my final paycheck if I quit?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward up to 8 unused Earned Leave days on December 31 (excess expires), and up to 15 unused days are encashed upon voluntary resignation in good standing.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "At the end of each calendar year on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into the following year, and any balance exceeding 8 days expires automatically unless statutory local labor law requires payout [TechNova_Leave_Policy.pdf, p. 1]. Upon voluntary resignation or separation in good standing, accrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement based on base daily salary [TechNova_Leave_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5783,
+      "response_time_ms": 1105,
+      "citations": [
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p1_c2",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "year on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into\nthe following year. Any unused Earned Leave balance exceeding 8 days expires automatically unless\nstatutory local labor law requires payout. Upon voluntary resignation or separation in good standing,\naccrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement\nbased on base daily salary.",
+          "similarity_score": 0.5783
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-03_CANONICAL",
+      "core_id": "CORE-03",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "variation_type": "canonical",
+      "question": "When is a doctor's medical certificate required for Sick Leave and how soon after returning must it be uploaded?",
+      "expect_grounded": true,
+      "expected_answer": "A licensed physician's medical certificate is required for sick absences of 3 or more consecutive business days and must be uploaded in the HR portal within 48 hours of returning to work.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For absences lasting 3 or more consecutive business days, employees must upload a licensed physician's fitness-to-return or medical certificate in the HR portal within 48 hours of returning to work [TechNova_Leave_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6177,
+      "response_time_ms": 1014,
+      "citations": [
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p2_c0",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Sick Leave and Medical Documentation\nSick Leave covers personal illness, medical appointments, recovery from surgery, and mental health rest\ndays. Employees who fall ill must notify their reporting manager and update their status in the Workday\nHR portal before 10:00 AM local time on the first day of absence. For absences lasting 3 or more\nconsecutive business days, employees must upload a licensed physician's fitness-to-return or medical\ncertificate in the HR portal within 48 hours of returning to work. Unused Sick Leave does not carry over\nand is not eligible for cash payout upon separation.\n5. Parental, Adoption, and Bereavement Leave\nTechNova Solutions provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8\nweeks of 100% paid Parental Leave for secondary caregivers following the birth, adoption, or foster",
+          "similarity_score": 0.6177
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-03_SYNONYM",
+      "core_id": "CORE-03",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "variation_type": "synonym",
+      "question": "After how many consecutive sick days must an employee submit physician documentation, and what is the upload deadline?",
+      "expect_grounded": true,
+      "expected_answer": "A licensed physician's medical certificate is required for sick absences of 3 or more consecutive business days and must be uploaded in the HR portal within 48 hours of returning to work.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For absences lasting 3 or more consecutive business days, employees must upload a licensed physician's fitness-to-return or medical certificate in the HR portal within 48 hours of returning to work [TechNova_Leave_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5837,
+      "response_time_ms": 1203,
+      "citations": [
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p2_c0",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Sick Leave and Medical Documentation\nSick Leave covers personal illness, medical appointments, recovery from surgery, and mental health rest\ndays. Employees who fall ill must notify their reporting manager and update their status in the Workday\nHR portal before 10:00 AM local time on the first day of absence. For absences lasting 3 or more\nconsecutive business days, employees must upload a licensed physician's fitness-to-return or medical\ncertificate in the HR portal within 48 hours of returning to work. Unused Sick Leave does not carry over\nand is not eligible for cash payout upon separation.\n5. Parental, Adoption, and Bereavement Leave\nTechNova Solutions provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8\nweeks of 100% paid Parental Leave for secondary caregivers following the birth, adoption, or foster",
+          "similarity_score": 0.5837
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-03_INFORMAL",
+      "core_id": "CORE-03",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "variation_type": "informal",
+      "question": "when do i actually need to send in a doctors note after taking sick days and how long do i have?",
+      "expect_grounded": true,
+      "expected_answer": "A licensed physician's medical certificate is required for sick absences of 3 or more consecutive business days and must be uploaded in the HR portal within 48 hours of returning to work.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For absences lasting 3 or more consecutive business days, employees must upload a licensed physician's fitness-to-return or medical certificate in the HR portal within 48 hours of returning to work [TechNova_Leave_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5392,
+      "response_time_ms": 1072,
+      "citations": [
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p2_c0",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Sick Leave and Medical Documentation\nSick Leave covers personal illness, medical appointments, recovery from surgery, and mental health rest\ndays. Employees who fall ill must notify their reporting manager and update their status in the Workday\nHR portal before 10:00 AM local time on the first day of absence. For absences lasting 3 or more\nconsecutive business days, employees must upload a licensed physician's fitness-to-return or medical\ncertificate in the HR portal within 48 hours of returning to work. Unused Sick Leave does not carry over\nand is not eligible for cash payout upon separation.\n5. Parental, Adoption, and Bereavement Leave\nTechNova Solutions provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8\nweeks of 100% paid Parental Leave for secondary caregivers following the birth, adoption, or foster",
+          "similarity_score": 0.5392
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-03_TYPO",
+      "core_id": "CORE-03",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "variation_type": "typo",
+      "question": "wen is doctrs medcal cert needed for sik leav and upload dedline?",
+      "expect_grounded": true,
+      "expected_answer": "A licensed physician's medical certificate is required for sick absences of 3 or more consecutive business days and must be uploaded in the HR portal within 48 hours of returning to work.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For absences lasting 3 or more consecutive business days, employees must upload a licensed physician's fitness-to-return or medical certificate in the HR portal within 48 hours of returning to work [TechNova_Leave_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.4285,
+      "response_time_ms": 1566,
+      "citations": [
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p2_c0",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Sick Leave and Medical Documentation\nSick Leave covers personal illness, medical appointments, recovery from surgery, and mental health rest\ndays. Employees who fall ill must notify their reporting manager and update their status in the Workday\nHR portal before 10:00 AM local time on the first day of absence. For absences lasting 3 or more\nconsecutive business days, employees must upload a licensed physician's fitness-to-return or medical\ncertificate in the HR portal within 48 hours of returning to work. Unused Sick Leave does not carry over\nand is not eligible for cash payout upon separation.\n5. Parental, Adoption, and Bereavement Leave\nTechNova Solutions provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8\nweeks of 100% paid Parental Leave for secondary caregivers following the birth, adoption, or foster",
+          "similarity_score": 0.3701
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-03_INCOMPLETE",
+      "core_id": "CORE-03",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "variation_type": "incomplete",
+      "question": "sick leave doctors note consecutive days upload deadline",
+      "expect_grounded": true,
+      "expected_answer": "A licensed physician's medical certificate is required for sick absences of 3 or more consecutive business days and must be uploaded in the HR portal within 48 hours of returning to work.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For absences lasting 3 or more consecutive business days, employees must upload a licensed physician's fitness-to-return or medical certificate in the HR portal within 48 hours of returning to work [TechNova_Leave_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5788,
+      "response_time_ms": 938,
+      "citations": [
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p2_c0",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Sick Leave and Medical Documentation\nSick Leave covers personal illness, medical appointments, recovery from surgery, and mental health rest\ndays. Employees who fall ill must notify their reporting manager and update their status in the Workday\nHR portal before 10:00 AM local time on the first day of absence. For absences lasting 3 or more\nconsecutive business days, employees must upload a licensed physician's fitness-to-return or medical\ncertificate in the HR portal within 48 hours of returning to work. Unused Sick Leave does not carry over\nand is not eligible for cash payout upon separation.\n5. Parental, Adoption, and Bereavement Leave\nTechNova Solutions provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8\nweeks of 100% paid Parental Leave for secondary caregivers following the birth, adoption, or foster",
+          "similarity_score": 0.5788
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-03_INDIRECT_SCENARIO",
+      "core_id": "CORE-03",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "variation_type": "indirect_scenario",
+      "question": "I caught the flu and missed Monday through Wednesday\u2014do I have to get a note from my doctor and when do I upload it to Workday?",
+      "expect_grounded": true,
+      "expected_answer": "A licensed physician's medical certificate is required for sick absences of 3 or more consecutive business days and must be uploaded in the HR portal within 48 hours of returning to work.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For absences lasting 3 or more consecutive business days, you must upload a licensed physician's fitness-to-return or medical certificate in the HR portal within 48 hours of returning to work [TechNova_Leave_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.4285,
+      "response_time_ms": 1027,
+      "citations": [
+        {
+          "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p2_c0",
+          "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Sick Leave and Medical Documentation\nSick Leave covers personal illness, medical appointments, recovery from surgery, and mental health rest\ndays. Employees who fall ill must notify their reporting manager and update their status in the Workday\nHR portal before 10:00 AM local time on the first day of absence. For absences lasting 3 or more\nconsecutive business days, employees must upload a licensed physician's fitness-to-return or medical\ncertificate in the HR portal within 48 hours of returning to work. Unused Sick Leave does not carry over\nand is not eligible for cash payout upon separation.\n5. Parental, Adoption, and Bereavement Leave\nTechNova Solutions provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8\nweeks of 100% paid Parental Leave for secondary caregivers following the birth, adoption, or foster",
+          "similarity_score": 0.4285
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-07_CANONICAL",
+      "core_id": "CORE-07",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "variation_type": "canonical",
+      "question": "What happens when a fixed company holiday falls on a Saturday or Sunday?",
+      "expect_grounded": true,
+      "expected_answer": "Company holidays falling on Saturday are observed on the preceding Friday, and holidays falling on Sunday are observed on the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Whenever a fixed company holiday falls on a Saturday, TechNova Solutions observes the holiday on the preceding Friday. Whenever a fixed company holiday falls on a Sunday, TechNova Solutions observes the holiday on the following Monday [TechNova_Holiday_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.7573,
+      "response_time_ms": 1002,
+      "citations": [
+        {
+          "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p1_c1",
+          "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "Memorial Day\nMay 25, 2026\nMonday\nFixed Company Holiday\nJuneteenth National Independence Day\nJune 19, 2026\nFriday\nFixed Company Holiday\nIndependence Day (Observed)\nJuly 3, 2026\nFriday\nFixed (Saturday Observed Friday)\nLabor Day\nSeptember 7, 2026\nMonday\nFixed Company Holiday\nThanksgiving Day\nNovember 26, 2026\nThursday\nFixed Company Holiday\nDay After Thanksgiving\nNovember 27, 2026\nFriday\nFixed Company Holiday\nChristmas Day\nDecember 25, 2026\nFriday\nFixed Company Holiday\n3. Weekend Holiday Observance Rule\nWhenever a fixed company holiday falls on a Saturday, TechNova Solutions observes the holiday on the\npreceding Friday. Whenever a fixed company holiday falls on a Sunday, TechNova Solutions observes\nthe holiday on the following Monday. For example, because July 4, 2026 falls on a Saturday, offices will\nbe closed on Friday, July 3, 2026.",
+          "similarity_score": 0.7573
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-07_SYNONYM",
+      "core_id": "CORE-07",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "variation_type": "synonym",
+      "question": "How are weekend statutory holidays shifted onto weekdays under TechNova's observance policy?",
+      "expect_grounded": true,
+      "expected_answer": "Company holidays falling on Saturday are observed on the preceding Friday, and holidays falling on Sunday are observed on the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Whenever a fixed company holiday falls on a Saturday, TechNova Solutions observes the holiday on the preceding Friday. Whenever a fixed company holiday falls on a Sunday, TechNova Solutions observes the holiday on the following Monday [TechNova_Holiday_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.7179,
+      "response_time_ms": 905,
+      "citations": [
+        {
+          "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p1_c1",
+          "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "Memorial Day\nMay 25, 2026\nMonday\nFixed Company Holiday\nJuneteenth National Independence Day\nJune 19, 2026\nFriday\nFixed Company Holiday\nIndependence Day (Observed)\nJuly 3, 2026\nFriday\nFixed (Saturday Observed Friday)\nLabor Day\nSeptember 7, 2026\nMonday\nFixed Company Holiday\nThanksgiving Day\nNovember 26, 2026\nThursday\nFixed Company Holiday\nDay After Thanksgiving\nNovember 27, 2026\nFriday\nFixed Company Holiday\nChristmas Day\nDecember 25, 2026\nFriday\nFixed Company Holiday\n3. Weekend Holiday Observance Rule\nWhenever a fixed company holiday falls on a Saturday, TechNova Solutions observes the holiday on the\npreceding Friday. Whenever a fixed company holiday falls on a Sunday, TechNova Solutions observes\nthe holiday on the following Monday. For example, because July 4, 2026 falls on a Saturday, offices will\nbe closed on Friday, July 3, 2026.",
+          "similarity_score": 0.7179
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-07_INFORMAL",
+      "core_id": "CORE-07",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "variation_type": "informal",
+      "question": "if a company holiday lands on the weekend do we get friday or monday off?",
+      "expect_grounded": true,
+      "expected_answer": "Company holidays falling on Saturday are observed on the preceding Friday, and holidays falling on Sunday are observed on the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Whenever a fixed company holiday falls on a Saturday, TechNova Solutions observes the holiday on the preceding Friday. Whenever a fixed company holiday falls on a Sunday, TechNova Solutions observes the holiday on the following Monday [TechNova_Holiday_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6587,
+      "response_time_ms": 1049,
+      "citations": [
+        {
+          "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p1_c1",
+          "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "Memorial Day\nMay 25, 2026\nMonday\nFixed Company Holiday\nJuneteenth National Independence Day\nJune 19, 2026\nFriday\nFixed Company Holiday\nIndependence Day (Observed)\nJuly 3, 2026\nFriday\nFixed (Saturday Observed Friday)\nLabor Day\nSeptember 7, 2026\nMonday\nFixed Company Holiday\nThanksgiving Day\nNovember 26, 2026\nThursday\nFixed Company Holiday\nDay After Thanksgiving\nNovember 27, 2026\nFriday\nFixed Company Holiday\nChristmas Day\nDecember 25, 2026\nFriday\nFixed Company Holiday\n3. Weekend Holiday Observance Rule\nWhenever a fixed company holiday falls on a Saturday, TechNova Solutions observes the holiday on the\npreceding Friday. Whenever a fixed company holiday falls on a Sunday, TechNova Solutions observes\nthe holiday on the following Monday. For example, because July 4, 2026 falls on a Saturday, offices will\nbe closed on Friday, July 3, 2026.",
+          "similarity_score": 0.6587
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-07_TYPO",
+      "core_id": "CORE-07",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "variation_type": "typo",
+      "question": "wht hapens if compny holday falls on saturdy or sundy?",
+      "expect_grounded": true,
+      "expected_answer": "Company holidays falling on Saturday are observed on the preceding Friday, and holidays falling on Sunday are observed on the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Whenever a fixed company holiday falls on a Saturday, TechNova Solutions observes the holiday on the preceding Friday. Whenever a fixed company holiday falls on a Sunday, TechNova Solutions observes the holiday on the following Monday [TechNova_Holiday_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.7458,
+      "response_time_ms": 979,
+      "citations": [
+        {
+          "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p1_c1",
+          "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "Memorial Day\nMay 25, 2026\nMonday\nFixed Company Holiday\nJuneteenth National Independence Day\nJune 19, 2026\nFriday\nFixed Company Holiday\nIndependence Day (Observed)\nJuly 3, 2026\nFriday\nFixed (Saturday Observed Friday)\nLabor Day\nSeptember 7, 2026\nMonday\nFixed Company Holiday\nThanksgiving Day\nNovember 26, 2026\nThursday\nFixed Company Holiday\nDay After Thanksgiving\nNovember 27, 2026\nFriday\nFixed Company Holiday\nChristmas Day\nDecember 25, 2026\nFriday\nFixed Company Holiday\n3. Weekend Holiday Observance Rule\nWhenever a fixed company holiday falls on a Saturday, TechNova Solutions observes the holiday on the\npreceding Friday. Whenever a fixed company holiday falls on a Sunday, TechNova Solutions observes\nthe holiday on the following Monday. For example, because July 4, 2026 falls on a Saturday, offices will\nbe closed on Friday, July 3, 2026.",
+          "similarity_score": 0.7458
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-07_INCOMPLETE",
+      "core_id": "CORE-07",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "variation_type": "incomplete",
+      "question": "holiday falls on Saturday or Sunday observed day",
+      "expect_grounded": true,
+      "expected_answer": "Company holidays falling on Saturday are observed on the preceding Friday, and holidays falling on Sunday are observed on the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Whenever a fixed company holiday falls on a Saturday, TechNova Solutions observes the holiday on the preceding Friday [TechNova_Holiday_Policy.pdf, p. 1]. Whenever a fixed company holiday falls on a Sunday, TechNova Solutions observes the holiday on the following Monday [TechNova_Holiday_Policy.pdf, p. 1]. For example, because July 4, 2026 falls on a Saturday, offices will be closed on Friday, July 3, 2026 [TechNova_Holiday_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6242,
+      "response_time_ms": 2784,
+      "citations": [
+        {
+          "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p1_c1",
+          "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "Memorial Day\nMay 25, 2026\nMonday\nFixed Company Holiday\nJuneteenth National Independence Day\nJune 19, 2026\nFriday\nFixed Company Holiday\nIndependence Day (Observed)\nJuly 3, 2026\nFriday\nFixed (Saturday Observed Friday)\nLabor Day\nSeptember 7, 2026\nMonday\nFixed Company Holiday\nThanksgiving Day\nNovember 26, 2026\nThursday\nFixed Company Holiday\nDay After Thanksgiving\nNovember 27, 2026\nFriday\nFixed Company Holiday\nChristmas Day\nDecember 25, 2026\nFriday\nFixed Company Holiday\n3. Weekend Holiday Observance Rule\nWhenever a fixed company holiday falls on a Saturday, TechNova Solutions observes the holiday on the\npreceding Friday. Whenever a fixed company holiday falls on a Sunday, TechNova Solutions observes\nthe holiday on the following Monday. For example, because July 4, 2026 falls on a Saturday, offices will\nbe closed on Friday, July 3, 2026.",
+          "similarity_score": 0.6242
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-07_INDIRECT_SCENARIO",
+      "core_id": "CORE-07",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "variation_type": "indirect_scenario",
+      "question": "Since July 4, 2026 is a Saturday, do we get a day off in lieu, and what would happen if a holiday landed on a Sunday?",
+      "expect_grounded": true,
+      "expected_answer": "Company holidays falling on Saturday are observed on the preceding Friday, and holidays falling on Sunday are observed on the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Yes, whenever a fixed company holiday falls on a Saturday, TechNova Solutions observes the holiday on the preceding Friday. For example, because July 4, 2026 falls on a Saturday, offices will be closed on Friday, July 3, 2026 [TechNova_Holiday_Policy.pdf, p. 1]. Whenever a fixed company holiday falls on a Sunday, TechNova Solutions observes the holiday on the following Monday [TechNova_Holiday_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6481,
+      "response_time_ms": 1143,
+      "citations": [
+        {
+          "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p1_c1",
+          "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "Memorial Day\nMay 25, 2026\nMonday\nFixed Company Holiday\nJuneteenth National Independence Day\nJune 19, 2026\nFriday\nFixed Company Holiday\nIndependence Day (Observed)\nJuly 3, 2026\nFriday\nFixed (Saturday Observed Friday)\nLabor Day\nSeptember 7, 2026\nMonday\nFixed Company Holiday\nThanksgiving Day\nNovember 26, 2026\nThursday\nFixed Company Holiday\nDay After Thanksgiving\nNovember 27, 2026\nFriday\nFixed Company Holiday\nChristmas Day\nDecember 25, 2026\nFriday\nFixed Company Holiday\n3. Weekend Holiday Observance Rule\nWhenever a fixed company holiday falls on a Saturday, TechNova Solutions observes the holiday on the\npreceding Friday. Whenever a fixed company holiday falls on a Sunday, TechNova Solutions observes\nthe holiday on the following Monday. For example, because July 4, 2026 falls on a Saturday, offices will\nbe closed on Friday, July 3, 2026.",
+          "similarity_score": 0.6481
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-08_CANONICAL",
+      "core_id": "CORE-08",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "variation_type": "canonical",
+      "question": "How are Floating Holidays prorated for mid-year new hires and how far in advance must they be requested?",
+      "expect_grounded": true,
+      "expected_answer": "Employees hired on/before June 30 get 2 Floating Holidays, those hired July 1\u2013October 31 get 1, and November 1+ hires wait until January 1; requests require 5 business days notice.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Floating Holidays are prorated for mid-year new hires as follows: employees hired on or before June 30 receive both (2) Floating Holidays in their joining year, employees hired between July 1 and October 31 receive one (1) Floating Holiday in their joining year, and employees hired on or after November 1 become eligible for Floating Holidays on January 1 of the next year [TechNova_Holiday_Policy.pdf, p. 2]. Floating Holidays must be requested at least 5 business days in advance [TechNova_Holiday_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.7624,
+      "response_time_ms": 1101,
+      "citations": [
+        {
+          "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p2_c0",
+          "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Floating Holidays (2 Days Per Year)\nIn addition to the 10 fixed holidays, every regular full-time employee receives 2 paid Floating Holidays\nper calendar year. Floating Holidays may be used for cultural festivals, religious observances (such as\nDiwali, Eid, Lunar New Year, or Yom Kippur), birthdays, or personal milestones.\n\u007f Employees hired on or before June 30 receive both (2) Floating Holidays in their joining year.\n\u007f Employees hired between July 1 and October 31 receive one (1) Floating Holiday in their joining\nyear.\n\u007f Employees hired on or after November 1 become eligible for Floating Holidays on January 1 of the\nnext year.\n\u007f Floating Holidays must be requested at least 5 business days in advance and expire on December\n31 with no carry-forward or cash payout.\n5. Year-End Winter Wellness Shutdown",
+          "similarity_score": 0.7624
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-08_SYNONYM",
+      "core_id": "CORE-08",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "variation_type": "synonym",
+      "question": "What is the joining-date eligibility rule for flexible holidays and the advance request notice requirement?",
+      "expect_grounded": true,
+      "expected_answer": "Employees hired on/before June 30 get 2 Floating Holidays, those hired July 1\u2013October 31 get 1, and November 1+ hires wait until January 1; requests require 5 business days notice.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For Floating Holidays, employees hired on or before June 30 receive both (2) Floating Holidays in their joining year, employees hired between July 1 and October 31 receive one (1) Floating Holiday in their joining year, and employees hired on or after November 1 become eligible for Floating Holidays on January 1 of the next year [TechNova_Holiday_Policy.pdf, p. 2]. Floating Holidays must be requested at least 5 business days in advance [TechNova_Holiday_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.4854,
+      "response_time_ms": 1011,
+      "citations": [
+        {
+          "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p2_c0",
+          "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Floating Holidays (2 Days Per Year)\nIn addition to the 10 fixed holidays, every regular full-time employee receives 2 paid Floating Holidays\nper calendar year. Floating Holidays may be used for cultural festivals, religious observances (such as\nDiwali, Eid, Lunar New Year, or Yom Kippur), birthdays, or personal milestones.\n\u007f Employees hired on or before June 30 receive both (2) Floating Holidays in their joining year.\n\u007f Employees hired between July 1 and October 31 receive one (1) Floating Holiday in their joining\nyear.\n\u007f Employees hired on or after November 1 become eligible for Floating Holidays on January 1 of the\nnext year.\n\u007f Floating Holidays must be requested at least 5 business days in advance and expire on December\n31 with no carry-forward or cash payout.\n5. Year-End Winter Wellness Shutdown",
+          "similarity_score": 0.4854
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-08_INFORMAL",
+      "core_id": "CORE-08",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "variation_type": "informal",
+      "question": "if someone joins partway through the year how many floating holidays do they get and when do they have to ask for it?",
+      "expect_grounded": true,
+      "expected_answer": "Employees hired on/before June 30 get 2 Floating Holidays, those hired July 1\u2013October 31 get 1, and November 1+ hires wait until January 1; requests require 5 business days notice.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For employees joining partway through the year, the number of floating holidays depends on their joining date: employees hired on or before June 30 receive both (2) Floating Holidays in their joining year, employees hired between July 1 and October 31 receive one (1) Floating Holiday in their joining year, and employees hired on or after November 1 become eligible for Floating Holidays on January 1 of the next year [TechNova_Holiday_Policy.pdf, p. 2]. Floating Holidays must be requested at least 5 business days in advance [TechNova_Holiday_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.7161,
+      "response_time_ms": 1185,
+      "citations": [
+        {
+          "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p2_c0",
+          "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Floating Holidays (2 Days Per Year)\nIn addition to the 10 fixed holidays, every regular full-time employee receives 2 paid Floating Holidays\nper calendar year. Floating Holidays may be used for cultural festivals, religious observances (such as\nDiwali, Eid, Lunar New Year, or Yom Kippur), birthdays, or personal milestones.\n\u007f Employees hired on or before June 30 receive both (2) Floating Holidays in their joining year.\n\u007f Employees hired between July 1 and October 31 receive one (1) Floating Holiday in their joining\nyear.\n\u007f Employees hired on or after November 1 become eligible for Floating Holidays on January 1 of the\nnext year.\n\u007f Floating Holidays must be requested at least 5 business days in advance and expire on December\n31 with no carry-forward or cash payout.\n5. Year-End Winter Wellness Shutdown",
+          "similarity_score": 0.7161
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-08_TYPO",
+      "core_id": "CORE-08",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "variation_type": "typo",
+      "question": "flotng holday proratn new hires and advanc notice reqd?",
+      "expect_grounded": true,
+      "expected_answer": "Employees hired on/before June 30 get 2 Floating Holidays, those hired July 1\u2013October 31 get 1, and November 1+ hires wait until January 1; requests require 5 business days notice.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For floating holidays, employees hired on or before June 30 receive both (2) Floating Holidays in their joining year, employees hired between July 1 and October 31 receive one (1) Floating Holiday in their joining year, and employees hired on or after November 1 become eligible for Floating Holidays on January 1 of the next year [TechNova_Holiday_Policy.pdf, p. 2]. Floating Holidays must be requested at least 5 business days in advance [TechNova_Holiday_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5525,
+      "response_time_ms": 1081,
+      "citations": [
+        {
+          "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p2_c0",
+          "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Floating Holidays (2 Days Per Year)\nIn addition to the 10 fixed holidays, every regular full-time employee receives 2 paid Floating Holidays\nper calendar year. Floating Holidays may be used for cultural festivals, religious observances (such as\nDiwali, Eid, Lunar New Year, or Yom Kippur), birthdays, or personal milestones.\n\u007f Employees hired on or before June 30 receive both (2) Floating Holidays in their joining year.\n\u007f Employees hired between July 1 and October 31 receive one (1) Floating Holiday in their joining\nyear.\n\u007f Employees hired on or after November 1 become eligible for Floating Holidays on January 1 of the\nnext year.\n\u007f Floating Holidays must be requested at least 5 business days in advance and expire on December\n31 with no carry-forward or cash payout.\n5. Year-End Winter Wellness Shutdown",
+          "similarity_score": 0.5525
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-08_INCOMPLETE",
+      "core_id": "CORE-08",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "variation_type": "incomplete",
+      "question": "floating holiday hire date proration notice days",
+      "expect_grounded": true,
+      "expected_answer": "Employees hired on/before June 30 get 2 Floating Holidays, those hired July 1\u2013October 31 get 1, and November 1+ hires wait until January 1; requests require 5 business days notice.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Floating Holidays are allocated based on your hiring date during the calendar year [TechNova_Holiday_Policy.pdf, p. 2]: Employees hired on or before June 30 receive 2 Floating Holidays in their joining year [TechNova_Holiday_Policy.pdf, p. 2]. Employees hired between July 1 and October 31 receive 1 Floating Holiday in their joining year [TechNova_Holiday_Policy.pdf, p. 2]. Employees hired on or after November 1 become eligible for Floating Holidays on January 1 of the next year [TechNova_Holiday_Policy.pdf, p. 2]. Additionally, Floating Holidays must be requested at least 5 business days in advance [TechNova_Holiday_Policy.pdf, p. 2]. Regarding notice periods, the notice period during the 90-day probation period is 2 weeks (14 calendar days) for either party [TechNova_Onboarding_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5951,
+      "response_time_ms": 1677,
+      "citations": [
+        {
+          "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p2_c0",
+          "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Floating Holidays (2 Days Per Year)\nIn addition to the 10 fixed holidays, every regular full-time employee receives 2 paid Floating Holidays\nper calendar year. Floating Holidays may be used for cultural festivals, religious observances (such as\nDiwali, Eid, Lunar New Year, or Yom Kippur), birthdays, or personal milestones.\n\u007f Employees hired on or before June 30 receive both (2) Floating Holidays in their joining year.\n\u007f Employees hired between July 1 and October 31 receive one (1) Floating Holiday in their joining\nyear.\n\u007f Employees hired on or after November 1 become eligible for Floating Holidays on January 1 of the\nnext year.\n\u007f Floating Holidays must be requested at least 5 business days in advance and expire on December\n31 with no carry-forward or cash payout.\n5. Year-End Winter Wellness Shutdown",
+          "similarity_score": 0.5855
+        },
+        {
+          "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c1",
+          "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "employee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review\nAll regular full-time hires undergo an initial 90-calendar-day onboarding and evaluation period. Hiring\nmanagers conduct an informal milestone check-in at Day 45 and a formal written Probation Review by\nDay 85. Based on role readiness, collaboration, and goal progress, the manager recommends one of\nthree outcomes: (a) Confirmation as regular permanent staff, (b) Probation extension of 30 days with a\nwritten coaching plan, or (c) Separation prior to confirmation. Notice period during the 90-day probation\nperiod is 2 weeks (14 calendar days) for either party.",
+          "similarity_score": 0.5951
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-08_INDIRECT_SCENARIO",
+      "core_id": "CORE-08",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "variation_type": "indirect_scenario",
+      "question": "I joined TechNova on August 15\u2014do I get 1 or 2 floating holidays this year, and how many days ahead do I request one?",
+      "expect_grounded": true,
+      "expected_answer": "Employees hired on/before June 30 get 2 Floating Holidays, those hired July 1\u2013October 31 get 1, and November 1+ hires wait until January 1; requests require 5 business days notice.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Employees hired between July 1 and October 31 receive one (1) Floating Holiday in their joining year [TechNova_Holiday_Policy.pdf, p. 2]. Floating Holidays must be requested at least 5 business days in advance [TechNova_Holiday_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6547,
+      "response_time_ms": 999,
+      "citations": [
+        {
+          "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p2_c0",
+          "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Floating Holidays (2 Days Per Year)\nIn addition to the 10 fixed holidays, every regular full-time employee receives 2 paid Floating Holidays\nper calendar year. Floating Holidays may be used for cultural festivals, religious observances (such as\nDiwali, Eid, Lunar New Year, or Yom Kippur), birthdays, or personal milestones.\n\u007f Employees hired on or before June 30 receive both (2) Floating Holidays in their joining year.\n\u007f Employees hired between July 1 and October 31 receive one (1) Floating Holiday in their joining\nyear.\n\u007f Employees hired on or after November 1 become eligible for Floating Holidays on January 1 of the\nnext year.\n\u007f Floating Holidays must be requested at least 5 business days in advance and expire on December\n31 with no carry-forward or cash payout.\n5. Year-End Winter Wellness Shutdown",
+          "similarity_score": 0.6203
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-11_CANONICAL",
+      "core_id": "CORE-11",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "variation_type": "canonical",
+      "question": "Which days are mandatory in-office anchor days under the Hybrid 3-2 model and when are new hires eligible?",
+      "expect_grounded": true,
+      "expected_answer": "Under the Hybrid 3-2 model, employees work on-site at least 3 days per week with Tuesday, Wednesday, and Thursday as mandatory anchor days, after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Under TechNova Solutions' Hybrid 3-2 model, Tuesday, Wednesday, and Thursday are designated core in-office anchor days [TechNova_Work_From_Home_Policy.pdf, p. 1]. All full-time employees in good performance standing are eligible for the Hybrid 3-2 schedule after completing their first 30 days of onboarding [TechNova_Work_From_Home_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6178,
+      "response_time_ms": 1110,
+      "citations": [
+        {
+          "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p1_c0",
+          "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "TECHNOVA SOLUTIONS INC. \u007f CORPORATE POLICY MANUAL\nWork From Home (WFH) & Hybrid Work Policy\nPolicy ID: TN-HR-003 | Effective Date: February 1, 2026 | Owner: People & Workplace Ops | Applies To: All\nCorporate & Engineering Staff\n1. Hybrid Work Model (3-2 Schedule)\nTechNova Solutions operates on a structured Hybrid 3-2 model designed to balance deep individual\nfocus with in-person collaboration. Eligible employees work on-site at their assigned TechNova office at\nleast 3 days per week (Tuesday, Wednesday, and Thursday are designated core in-office anchor days)\nand may work from home up to 2 days per week (typically Monday and Friday).\n2. Eligibility and Fully Remote Exceptions\nAll full-time employees in good performance standing are eligible for the Hybrid 3-2 schedule after\ncompleting their first 30 days of onboarding. Fully remote roles are granted only when explicitly stated in",
+          "similarity_score": 0.6178
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-11_SYNONYM",
+      "core_id": "CORE-11",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "variation_type": "synonym",
+      "question": "What are the required on-site weekdays for hybrid employees and after how many days of tenure does remote work start?",
+      "expect_grounded": true,
+      "expected_answer": "Under the Hybrid 3-2 model, employees work on-site at least 3 days per week with Tuesday, Wednesday, and Thursday as mandatory anchor days, after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Eligible employees work on-site at their assigned TechNova office at least 3 days per week, with Tuesday, Wednesday, and Thursday designated as core in-office anchor days [TechNova_Work_From_Home_Policy.pdf, p. 1]. Full-time employees in good performance standing are eligible for the Hybrid 3-2 schedule after completing their first 30 days of onboarding [TechNova_Work_From_Home_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6776,
+      "response_time_ms": 1134,
+      "citations": [
+        {
+          "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p1_c0",
+          "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "TECHNOVA SOLUTIONS INC. \u007f CORPORATE POLICY MANUAL\nWork From Home (WFH) & Hybrid Work Policy\nPolicy ID: TN-HR-003 | Effective Date: February 1, 2026 | Owner: People & Workplace Ops | Applies To: All\nCorporate & Engineering Staff\n1. Hybrid Work Model (3-2 Schedule)\nTechNova Solutions operates on a structured Hybrid 3-2 model designed to balance deep individual\nfocus with in-person collaboration. Eligible employees work on-site at their assigned TechNova office at\nleast 3 days per week (Tuesday, Wednesday, and Thursday are designated core in-office anchor days)\nand may work from home up to 2 days per week (typically Monday and Friday).\n2. Eligibility and Fully Remote Exceptions\nAll full-time employees in good performance standing are eligible for the Hybrid 3-2 schedule after\ncompleting their first 30 days of onboarding. Fully remote roles are granted only when explicitly stated in",
+          "similarity_score": 0.6776
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-11_INFORMAL",
+      "core_id": "CORE-11",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "variation_type": "informal",
+      "question": "which days do we actually have to come into the office and can brand new hires wfh right away?",
+      "expect_grounded": true,
+      "expected_answer": "Under the Hybrid 3-2 model, employees work on-site at least 3 days per week with Tuesday, Wednesday, and Thursday as mandatory anchor days, after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "TechNova operates on a Hybrid 3-2 model where eligible employees work on-site at least 3 days per week, with Tuesday, Wednesday, and Thursday designated as core in-office anchor days [TechNova_Work_From_Home_Policy.pdf, p. 1]. Brand new hires are eligible for the Hybrid 3-2 schedule after completing their first 30 days of onboarding [TechNova_Work_From_Home_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.55,
+      "response_time_ms": 1004,
+      "citations": [
+        {
+          "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p1_c0",
+          "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "TECHNOVA SOLUTIONS INC. \u007f CORPORATE POLICY MANUAL\nWork From Home (WFH) & Hybrid Work Policy\nPolicy ID: TN-HR-003 | Effective Date: February 1, 2026 | Owner: People & Workplace Ops | Applies To: All\nCorporate & Engineering Staff\n1. Hybrid Work Model (3-2 Schedule)\nTechNova Solutions operates on a structured Hybrid 3-2 model designed to balance deep individual\nfocus with in-person collaboration. Eligible employees work on-site at their assigned TechNova office at\nleast 3 days per week (Tuesday, Wednesday, and Thursday are designated core in-office anchor days)\nand may work from home up to 2 days per week (typically Monday and Friday).\n2. Eligibility and Fully Remote Exceptions\nAll full-time employees in good performance standing are eligible for the Hybrid 3-2 schedule after\ncompleting their first 30 days of onboarding. Fully remote roles are granted only when explicitly stated in",
+          "similarity_score": 0.55
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-11_TYPO",
+      "core_id": "CORE-11",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "variation_type": "typo",
+      "question": "whch days r mandtry in ofice anchr days and wen r new hires elgible?",
+      "expect_grounded": true,
+      "expected_answer": "Under the Hybrid 3-2 model, employees work on-site at least 3 days per week with Tuesday, Wednesday, and Thursday as mandatory anchor days, after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Tuesday, Wednesday, and Thursday are designated core in-office anchor days [TechNova_Work_From_Home_Policy.pdf, p. 1]. All full-time employees in good performance standing are eligible for the Hybrid 3-2 schedule after completing their first 30 days of onboarding [TechNova_Work_From_Home_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5027,
+      "response_time_ms": 1114,
+      "citations": [
+        {
+          "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p1_c0",
+          "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "TECHNOVA SOLUTIONS INC. \u007f CORPORATE POLICY MANUAL\nWork From Home (WFH) & Hybrid Work Policy\nPolicy ID: TN-HR-003 | Effective Date: February 1, 2026 | Owner: People & Workplace Ops | Applies To: All\nCorporate & Engineering Staff\n1. Hybrid Work Model (3-2 Schedule)\nTechNova Solutions operates on a structured Hybrid 3-2 model designed to balance deep individual\nfocus with in-person collaboration. Eligible employees work on-site at their assigned TechNova office at\nleast 3 days per week (Tuesday, Wednesday, and Thursday are designated core in-office anchor days)\nand may work from home up to 2 days per week (typically Monday and Friday).\n2. Eligibility and Fully Remote Exceptions\nAll full-time employees in good performance standing are eligible for the Hybrid 3-2 schedule after\ncompleting their first 30 days of onboarding. Fully remote roles are granted only when explicitly stated in",
+          "similarity_score": 0.4411
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-11_INCOMPLETE",
+      "core_id": "CORE-11",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "variation_type": "incomplete",
+      "question": "hybrid 3-2 anchor days new hire eligibility",
+      "expect_grounded": true,
+      "expected_answer": "Under the Hybrid 3-2 model, employees work on-site at least 3 days per week with Tuesday, Wednesday, and Thursday as mandatory anchor days, after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Under the Hybrid Work Model (3-2 Schedule), eligible employees work on-site at their assigned TechNova office at least 3 days per week, with Tuesday, Wednesday, and Thursday designated as core in-office anchor days [TechNova_Work_From_Home_Policy.pdf, p. 1]. All full-time employees in good performance standing are eligible for the Hybrid 3-2 schedule after completing their first 30 days of onboarding [TechNova_Work_From_Home_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5641,
+      "response_time_ms": 1051,
+      "citations": [
+        {
+          "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p1_c0",
+          "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "TECHNOVA SOLUTIONS INC. \u007f CORPORATE POLICY MANUAL\nWork From Home (WFH) & Hybrid Work Policy\nPolicy ID: TN-HR-003 | Effective Date: February 1, 2026 | Owner: People & Workplace Ops | Applies To: All\nCorporate & Engineering Staff\n1. Hybrid Work Model (3-2 Schedule)\nTechNova Solutions operates on a structured Hybrid 3-2 model designed to balance deep individual\nfocus with in-person collaboration. Eligible employees work on-site at their assigned TechNova office at\nleast 3 days per week (Tuesday, Wednesday, and Thursday are designated core in-office anchor days)\nand may work from home up to 2 days per week (typically Monday and Friday).\n2. Eligibility and Fully Remote Exceptions\nAll full-time employees in good performance standing are eligible for the Hybrid 3-2 schedule after\ncompleting their first 30 days of onboarding. Fully remote roles are granted only when explicitly stated in",
+          "similarity_score": 0.5641
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-11_INDIRECT_SCENARIO",
+      "core_id": "CORE-11",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "variation_type": "indirect_scenario",
+      "question": "I joined two weeks ago and want to work from home on Mondays and Fridays\u2014can I start right now and which days must I be at the office?",
+      "expect_grounded": true,
+      "expected_answer": "Under the Hybrid 3-2 model, employees work on-site at least 3 days per week with Tuesday, Wednesday, and Thursday as mandatory anchor days, after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "All full-time employees in good performance standing are eligible for the Hybrid 3-2 schedule after completing their first 30 days of onboarding [TechNova_Work_From_Home_Policy.pdf, p. 1]. Because you joined two weeks ago, you must complete your first 30 days of onboarding before becoming eligible to start working from home [TechNova_Work_From_Home_Policy.pdf, p. 1]. Under the Hybrid 3-2 schedule, eligible employees work on-site at least 3 days per week, with Tuesday, Wednesday, and Thursday designated as core in-office anchor days [TechNova_Work_From_Home_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.498,
+      "response_time_ms": 1116,
+      "citations": [
+        {
+          "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p1_c0",
+          "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "TECHNOVA SOLUTIONS INC. \u007f CORPORATE POLICY MANUAL\nWork From Home (WFH) & Hybrid Work Policy\nPolicy ID: TN-HR-003 | Effective Date: February 1, 2026 | Owner: People & Workplace Ops | Applies To: All\nCorporate & Engineering Staff\n1. Hybrid Work Model (3-2 Schedule)\nTechNova Solutions operates on a structured Hybrid 3-2 model designed to balance deep individual\nfocus with in-person collaboration. Eligible employees work on-site at their assigned TechNova office at\nleast 3 days per week (Tuesday, Wednesday, and Thursday are designated core in-office anchor days)\nand may work from home up to 2 days per week (typically Monday and Friday).\n2. Eligibility and Fully Remote Exceptions\nAll full-time employees in good performance standing are eligible for the Hybrid 3-2 schedule after\ncompleting their first 30 days of onboarding. Fully remote roles are granted only when explicitly stated in",
+          "similarity_score": 0.498
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-12_CANONICAL",
+      "core_id": "CORE-12",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "variation_type": "canonical",
+      "question": "What are the dollar limits for the Home Office Ergonomics Stipend and monthly High-Speed Internet Reimbursement?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova reimburses up to $600 one-time for home office ergonomics (after 30 days) and up to $65 per month for high-speed internet via Expensify (plus $350 chair refresh every 3 years).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The Home Office Ergonomics Stipend provides up to $600 USD as a one-time payment upon completing 30 days [TechNova_Work_From_Home_Policy.pdf, p. 2]. The High-Speed Internet Reimbursement covers up to $65 USD per month [TechNova_Work_From_Home_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.7569,
+      "response_time_ms": 1025,
+      "citations": [
+        {
+          "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p2_c0",
+          "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Home Office Stipend & Internet Reimbursement\nBenefit Item\nAmount / Limit\nFrequency\nReimbursement Process\nHome Office Ergonomics Stipend\nUp to $600 USD\nOne-time upon completing 30 days\nSubmit receipts in Expensify under WFH-ERG\nHigh-Speed Internet Reimbursement\nUp to $65 USD / month\nMonthly\nSubmit monthly ISP bill in Expensify\nErgonomic Chair Refresh\nUp to $350 USD\nEvery 3 years\nPre-approved by Workplace Ops\n5. Information Security & Workspace Safety While Remote\n\u007f Employees must connect exclusively through the TechNova WireGuard VPN when accessing\ninternal repositories, staging environments, or HR/finance dashboards.\n\u007f Public, unencrypted Wi-Fi networks (such as cafes or airports) must never be used without an\nactive company VPN connection.\n\u007f Company laptops must automatically lock after 5 minutes of inactivity and must never be shared\nwith family members or roommates.",
+          "similarity_score": 0.7569
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-12_SYNONYM",
+      "core_id": "CORE-12",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "variation_type": "synonym",
+      "question": "How much can employees expense for setting up a home desk and for recurring monthly Wi-Fi bills?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova reimburses up to $600 one-time for home office ergonomics (after 30 days) and up to $65 per month for high-speed internet via Expensify (plus $350 chair refresh every 3 years).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Employees are eligible for a Home Office Ergonomics Stipend of up to $600 USD (one-time upon completing 30 days, submitted in Expensify under WFH-ERG) [TechNova_Work_From_Home_Policy.pdf, p. 2]. For recurring monthly Wi-Fi bills, employees can receive High-Speed Internet Reimbursement of up to $65 USD per month (monthly, submitted as the ISP bill in Expensify) [TechNova_Work_From_Home_Policy.pdf, p. 2]. Additionally, an Ergonomic Chair Refresh of up to $350 USD is available every 3 years, which requires pre-approval by Workplace Ops [TechNova_Work_From_Home_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6257,
+      "response_time_ms": 1113,
+      "citations": [
+        {
+          "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p2_c0",
+          "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Home Office Stipend & Internet Reimbursement\nBenefit Item\nAmount / Limit\nFrequency\nReimbursement Process\nHome Office Ergonomics Stipend\nUp to $600 USD\nOne-time upon completing 30 days\nSubmit receipts in Expensify under WFH-ERG\nHigh-Speed Internet Reimbursement\nUp to $65 USD / month\nMonthly\nSubmit monthly ISP bill in Expensify\nErgonomic Chair Refresh\nUp to $350 USD\nEvery 3 years\nPre-approved by Workplace Ops\n5. Information Security & Workspace Safety While Remote\n\u007f Employees must connect exclusively through the TechNova WireGuard VPN when accessing\ninternal repositories, staging environments, or HR/finance dashboards.\n\u007f Public, unencrypted Wi-Fi networks (such as cafes or airports) must never be used without an\nactive company VPN connection.\n\u007f Company laptops must automatically lock after 5 minutes of inactivity and must never be shared\nwith family members or roommates.",
+          "similarity_score": 0.6257
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-12_INFORMAL",
+      "core_id": "CORE-12",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "variation_type": "informal",
+      "question": "how much cash do we get for desk setup and monthly internet bill?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova reimburses up to $600 one-time for home office ergonomics (after 30 days) and up to $65 per month for high-speed internet via Expensify (plus $350 chair refresh every 3 years).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For desk setup, you receive a Home Office Ergonomics Stipend of up to $600 USD as a one-time payment upon completing 30 days [TechNova_Work_From_Home_Policy.pdf, p. 2]. You are also eligible for an Ergonomic Chair Refresh of up to $350 USD every 3 years, which requires pre-approval by Workplace Ops [TechNova_Work_From_Home_Policy.pdf, p. 2]. For your monthly internet bill, you receive High-Speed Internet Reimbursement of up to $65 USD per month [TechNova_Work_From_Home_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5975,
+      "response_time_ms": 2533,
+      "citations": [
+        {
+          "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p2_c0",
+          "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Home Office Stipend & Internet Reimbursement\nBenefit Item\nAmount / Limit\nFrequency\nReimbursement Process\nHome Office Ergonomics Stipend\nUp to $600 USD\nOne-time upon completing 30 days\nSubmit receipts in Expensify under WFH-ERG\nHigh-Speed Internet Reimbursement\nUp to $65 USD / month\nMonthly\nSubmit monthly ISP bill in Expensify\nErgonomic Chair Refresh\nUp to $350 USD\nEvery 3 years\nPre-approved by Workplace Ops\n5. Information Security & Workspace Safety While Remote\n\u007f Employees must connect exclusively through the TechNova WireGuard VPN when accessing\ninternal repositories, staging environments, or HR/finance dashboards.\n\u007f Public, unencrypted Wi-Fi networks (such as cafes or airports) must never be used without an\nactive company VPN connection.\n\u007f Company laptops must automatically lock after 5 minutes of inactivity and must never be shared\nwith family members or roommates.",
+          "similarity_score": 0.5975
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-12_TYPO",
+      "core_id": "CORE-12",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "variation_type": "typo",
+      "question": "hom ofice ergonomcs stipnd amnt and mnthly intrnet reimbursmnt?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova reimburses up to $600 one-time for home office ergonomics (after 30 days) and up to $65 per month for high-speed internet via Expensify (plus $350 chair refresh every 3 years).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The Home Office Ergonomics Stipend provides up to $600 USD as a one-time payment upon completing 30 days [TechNova_Work_From_Home_Policy.pdf, p. 2]. High-Speed Internet Reimbursement provides up to $65 USD per month, submitted monthly as an ISP bill in Expensify [TechNova_Work_From_Home_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6743,
+      "response_time_ms": 1496,
+      "citations": [
+        {
+          "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p2_c0",
+          "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Home Office Stipend & Internet Reimbursement\nBenefit Item\nAmount / Limit\nFrequency\nReimbursement Process\nHome Office Ergonomics Stipend\nUp to $600 USD\nOne-time upon completing 30 days\nSubmit receipts in Expensify under WFH-ERG\nHigh-Speed Internet Reimbursement\nUp to $65 USD / month\nMonthly\nSubmit monthly ISP bill in Expensify\nErgonomic Chair Refresh\nUp to $350 USD\nEvery 3 years\nPre-approved by Workplace Ops\n5. Information Security & Workspace Safety While Remote\n\u007f Employees must connect exclusively through the TechNova WireGuard VPN when accessing\ninternal repositories, staging environments, or HR/finance dashboards.\n\u007f Public, unencrypted Wi-Fi networks (such as cafes or airports) must never be used without an\nactive company VPN connection.\n\u007f Company laptops must automatically lock after 5 minutes of inactivity and must never be shared\nwith family members or roommates.",
+          "similarity_score": 0.6743
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-12_INCOMPLETE",
+      "core_id": "CORE-12",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "variation_type": "incomplete",
+      "question": "home office stipend and monthly internet amount",
+      "expect_grounded": true,
+      "expected_answer": "TechNova reimburses up to $600 one-time for home office ergonomics (after 30 days) and up to $65 per month for high-speed internet via Expensify (plus $350 chair refresh every 3 years).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The Home Office Ergonomics Stipend is up to $600 USD as a one-time payment upon completing 30 days [TechNova_Work_From_Home_Policy.pdf, p. 2]. The High-Speed Internet Reimbursement is up to $65 USD per month, submitted monthly in Expensify [TechNova_Work_From_Home_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5857,
+      "response_time_ms": 2508,
+      "citations": [
+        {
+          "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p2_c0",
+          "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Home Office Stipend & Internet Reimbursement\nBenefit Item\nAmount / Limit\nFrequency\nReimbursement Process\nHome Office Ergonomics Stipend\nUp to $600 USD\nOne-time upon completing 30 days\nSubmit receipts in Expensify under WFH-ERG\nHigh-Speed Internet Reimbursement\nUp to $65 USD / month\nMonthly\nSubmit monthly ISP bill in Expensify\nErgonomic Chair Refresh\nUp to $350 USD\nEvery 3 years\nPre-approved by Workplace Ops\n5. Information Security & Workspace Safety While Remote\n\u007f Employees must connect exclusively through the TechNova WireGuard VPN when accessing\ninternal repositories, staging environments, or HR/finance dashboards.\n\u007f Public, unencrypted Wi-Fi networks (such as cafes or airports) must never be used without an\nactive company VPN connection.\n\u007f Company laptops must automatically lock after 5 minutes of inactivity and must never be shared\nwith family members or roommates.",
+          "similarity_score": 0.5857
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-12_INDIRECT_SCENARIO",
+      "core_id": "CORE-12",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "variation_type": "indirect_scenario",
+      "question": "I want to buy a standing desk and submit my monthly fiber Wi-Fi invoice in Expensify\u2014what are the maximum dollar caps?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova reimburses up to $600 one-time for home office ergonomics (after 30 days) and up to $65 per month for high-speed internet via Expensify (plus $350 chair refresh every 3 years).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The maximum cap for the Home Office Ergonomics Stipend (such as for a standing desk) is up to $600 USD, which is available as a one-time reimbursement upon completing 30 days and submitted in Expensify under WFH-ERG [TechNova_Work_From_Home_Policy.pdf, p. 2]. The maximum cap for High-Speed Internet Reimbursement is up to $65 USD per month, submitted monthly by providing your ISP bill in Expensify [TechNova_Work_From_Home_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.4526,
+      "response_time_ms": 1601,
+      "citations": [
+        {
+          "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p2_c0",
+          "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Home Office Stipend & Internet Reimbursement\nBenefit Item\nAmount / Limit\nFrequency\nReimbursement Process\nHome Office Ergonomics Stipend\nUp to $600 USD\nOne-time upon completing 30 days\nSubmit receipts in Expensify under WFH-ERG\nHigh-Speed Internet Reimbursement\nUp to $65 USD / month\nMonthly\nSubmit monthly ISP bill in Expensify\nErgonomic Chair Refresh\nUp to $350 USD\nEvery 3 years\nPre-approved by Workplace Ops\n5. Information Security & Workspace Safety While Remote\n\u007f Employees must connect exclusively through the TechNova WireGuard VPN when accessing\ninternal repositories, staging environments, or HR/finance dashboards.\n\u007f Public, unencrypted Wi-Fi networks (such as cafes or airports) must never be used without an\nactive company VPN connection.\n\u007f Company laptops must automatically lock after 5 minutes of inactivity and must never be shared\nwith family members or roommates.",
+          "similarity_score": 0.4526
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-17_CANONICAL",
+      "core_id": "CORE-17",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "variation_type": "canonical",
+      "question": "Within how many days must new hires finish mandatory compliance training and when does overdue escalation occur?",
+      "expect_grounded": true,
+      "expected_answer": "New hires must complete 4 mandatory compliance modules within 14 calendar days of their start date; missing the 21-day mark escalates to their manager and pauses travel/equipment upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "New hires must complete all four mandatory modules inside TechNova Learning Hub within 14 calendar days of their start date [TechNova_Onboarding_Policy.pdf, p. 2]. Failure to complete mandatory training within 21 days triggers an automated escalation to the employee's manager and pauses eligibility for discretionary travel or equipment upgrades [TechNova_Onboarding_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6598,
+      "response_time_ms": 1111,
+      "citations": [
+        {
+          "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c0",
+          "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Mandatory Compliance Training (Due Within 14 Days)\nAll new employees must complete four mandatory modules inside TechNova Learning Hub within 14\ncalendar days of their start date:\n\u007f Information Security & Phishing Awareness (45 mins) \u2014 covers password hygiene, VPN rules, and\nincident reporting.\n\u007f Code of Conduct & Anti-Harassment Training (60 mins) \u2014 covers respectful workplace standards\nand reporting channels.\n\u007f Data Privacy & SOC 2 / GDPR Fundamentals (30 mins) \u2014 mandatory for handling customer or\nemployee data.\n\u007f Workplace Health, Safety & Ergonomics (20 mins) \u2014 covers office evacuation and home\nworkstation posture.\nFailure to complete mandatory training within 21 days triggers an automated escalation to the\nemployee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review",
+          "similarity_score": 0.6598
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-17_SYNONYM",
+      "core_id": "CORE-17",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "variation_type": "synonym",
+      "question": "What is the completion deadline for required onboarding compliance courses and the threshold day for manager escalation?",
+      "expect_grounded": true,
+      "expected_answer": "New hires must complete 4 mandatory compliance modules within 14 calendar days of their start date; missing the 21-day mark escalates to their manager and pauses travel/equipment upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "All new employees must complete the four mandatory compliance modules within 14 calendar days of their start date [TechNova_Onboarding_Policy.pdf, p. 2]. Failure to complete mandatory training within 21 days triggers an automated escalation to the employee's manager and pauses eligibility for discretionary travel or equipment upgrades [TechNova_Onboarding_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.588,
+      "response_time_ms": 998,
+      "citations": [
+        {
+          "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c0",
+          "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Mandatory Compliance Training (Due Within 14 Days)\nAll new employees must complete four mandatory modules inside TechNova Learning Hub within 14\ncalendar days of their start date:\n\u007f Information Security & Phishing Awareness (45 mins) \u2014 covers password hygiene, VPN rules, and\nincident reporting.\n\u007f Code of Conduct & Anti-Harassment Training (60 mins) \u2014 covers respectful workplace standards\nand reporting channels.\n\u007f Data Privacy & SOC 2 / GDPR Fundamentals (30 mins) \u2014 mandatory for handling customer or\nemployee data.\n\u007f Workplace Health, Safety & Ergonomics (20 mins) \u2014 covers office evacuation and home\nworkstation posture.\nFailure to complete mandatory training within 21 days triggers an automated escalation to the\nemployee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review",
+          "similarity_score": 0.588
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-17_INFORMAL",
+      "core_id": "CORE-17",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "variation_type": "informal",
+      "question": "how fast do new hires have to finish those compliance modules and what happens if you blow past the deadline?",
+      "expect_grounded": true,
+      "expected_answer": "New hires must complete 4 mandatory compliance modules within 14 calendar days of their start date; missing the 21-day mark escalates to their manager and pauses travel/equipment upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "New hires must complete all four mandatory compliance modules within 14 calendar days of their start date [TechNova_Onboarding_Policy.pdf, p. 2]. Failure to complete them within 21 days triggers an automated escalation to the employee's manager and pauses eligibility for discretionary travel or equipment upgrades [TechNova_Onboarding_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5553,
+      "response_time_ms": 992,
+      "citations": [
+        {
+          "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c0",
+          "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Mandatory Compliance Training (Due Within 14 Days)\nAll new employees must complete four mandatory modules inside TechNova Learning Hub within 14\ncalendar days of their start date:\n\u007f Information Security & Phishing Awareness (45 mins) \u2014 covers password hygiene, VPN rules, and\nincident reporting.\n\u007f Code of Conduct & Anti-Harassment Training (60 mins) \u2014 covers respectful workplace standards\nand reporting channels.\n\u007f Data Privacy & SOC 2 / GDPR Fundamentals (30 mins) \u2014 mandatory for handling customer or\nemployee data.\n\u007f Workplace Health, Safety & Ergonomics (20 mins) \u2014 covers office evacuation and home\nworkstation posture.\nFailure to complete mandatory training within 21 days triggers an automated escalation to the\nemployee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review",
+          "similarity_score": 0.5553
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-17_TYPO",
+      "core_id": "CORE-17",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "variation_type": "typo",
+      "question": "mandtry complance trainng due days and escalatn day?",
+      "expect_grounded": true,
+      "expected_answer": "New hires must complete 4 mandatory compliance modules within 14 calendar days of their start date; missing the 21-day mark escalates to their manager and pauses travel/equipment upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "All new employees must complete four mandatory compliance training modules within 14 calendar days of their start date [TechNova_Onboarding_Policy.pdf, p. 2]. Failure to complete mandatory training within 21 days triggers an automated escalation to the employee's manager and pauses eligibility for discretionary travel or equipment upgrades [TechNova_Onboarding_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6607,
+      "response_time_ms": 1082,
+      "citations": [
+        {
+          "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c0",
+          "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Mandatory Compliance Training (Due Within 14 Days)\nAll new employees must complete four mandatory modules inside TechNova Learning Hub within 14\ncalendar days of their start date:\n\u007f Information Security & Phishing Awareness (45 mins) \u2014 covers password hygiene, VPN rules, and\nincident reporting.\n\u007f Code of Conduct & Anti-Harassment Training (60 mins) \u2014 covers respectful workplace standards\nand reporting channels.\n\u007f Data Privacy & SOC 2 / GDPR Fundamentals (30 mins) \u2014 mandatory for handling customer or\nemployee data.\n\u007f Workplace Health, Safety & Ergonomics (20 mins) \u2014 covers office evacuation and home\nworkstation posture.\nFailure to complete mandatory training within 21 days triggers an automated escalation to the\nemployee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review",
+          "similarity_score": 0.6607
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-17_INCOMPLETE",
+      "core_id": "CORE-17",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "variation_type": "incomplete",
+      "question": "mandatory compliance training deadline escalation days",
+      "expect_grounded": true,
+      "expected_answer": "New hires must complete 4 mandatory compliance modules within 14 calendar days of their start date; missing the 21-day mark escalates to their manager and pauses travel/equipment upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Failure to complete mandatory training within 21 days triggers an automated escalation to the employee's manager and pauses eligibility for discretionary travel or equipment upgrades [TechNova_Onboarding_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6624,
+      "response_time_ms": 923,
+      "citations": [
+        {
+          "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c0",
+          "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "4. Mandatory Compliance Training (Due Within 14 Days)\nAll new employees must complete four mandatory modules inside TechNova Learning Hub within 14\ncalendar days of their start date:\n\u007f Information Security & Phishing Awareness (45 mins) \u2014 covers password hygiene, VPN rules, and\nincident reporting.\n\u007f Code of Conduct & Anti-Harassment Training (60 mins) \u2014 covers respectful workplace standards\nand reporting channels.\n\u007f Data Privacy & SOC 2 / GDPR Fundamentals (30 mins) \u2014 mandatory for handling customer or\nemployee data.\n\u007f Workplace Health, Safety & Ergonomics (20 mins) \u2014 covers office evacuation and home\nworkstation posture.\nFailure to complete mandatory training within 21 days triggers an automated escalation to the\nemployee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review",
+          "similarity_score": 0.6624
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": false,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": false,
+      "failure_reasons": [
+        "Missing expected policy detail: 14"
+      ]
+    },
+    {
+      "id": "CORE-17_INDIRECT_SCENARIO",
+      "core_id": "CORE-17",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "variation_type": "indirect_scenario",
+      "question": "I started 16 days ago and haven't finished my SOC 2 and Phishing courses yet\u2014was the due date already passed and on what day does it notify my manager?",
+      "expect_grounded": true,
+      "expected_answer": "New hires must complete 4 mandatory compliance modules within 14 calendar days of their start date; missing the 21-day mark escalates to their manager and pauses travel/equipment upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "grounded": false,
+      "refusal_reason": "unverified_claim_grounding",
+      "top_similarity": 0.4762,
+      "response_time_ms": 1039,
+      "citations": [],
+      "retrieval_passed": true,
+      "citation_passed": false,
+      "answer_passed": false,
+      "hallucination_free": true,
+      "false_refusal": true,
+      "overall_passed": false,
+      "failure_reasons": [
+        "False refusal (unverified_claim_grounding)"
+      ]
+    },
+    {
+      "id": "CORE-19_CANONICAL",
+      "core_id": "CORE-19",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "variation_type": "canonical",
+      "question": "What is the notice period during the 90-day probationary period?",
+      "expect_grounded": true,
+      "expected_answer": "During the 90-day probationary period, the notice period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The notice period during the 90-day probation period is 2 weeks (14 calendar days) for either party [TechNova_Onboarding_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.7139,
+      "response_time_ms": 1031,
+      "citations": [
+        {
+          "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c1",
+          "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "employee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review\nAll regular full-time hires undergo an initial 90-calendar-day onboarding and evaluation period. Hiring\nmanagers conduct an informal milestone check-in at Day 45 and a formal written Probation Review by\nDay 85. Based on role readiness, collaboration, and goal progress, the manager recommends one of\nthree outcomes: (a) Confirmation as regular permanent staff, (b) Probation extension of 30 days with a\nwritten coaching plan, or (c) Separation prior to confirmation. Notice period during the 90-day probation\nperiod is 2 weeks (14 calendar days) for either party.",
+          "similarity_score": 0.7139
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-19_SYNONYM",
+      "core_id": "CORE-19",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "variation_type": "synonym",
+      "question": "How much advance notice must be given by either employer or employee while still on probation?",
+      "expect_grounded": true,
+      "expected_answer": "During the 90-day probationary period, the notice period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The notice period during the 90-day probation period is 2 weeks (14 calendar days) for either party [TechNova_Onboarding_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6247,
+      "response_time_ms": 950,
+      "citations": [
+        {
+          "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c1",
+          "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "employee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review\nAll regular full-time hires undergo an initial 90-calendar-day onboarding and evaluation period. Hiring\nmanagers conduct an informal milestone check-in at Day 45 and a formal written Probation Review by\nDay 85. Based on role readiness, collaboration, and goal progress, the manager recommends one of\nthree outcomes: (a) Confirmation as regular permanent staff, (b) Probation extension of 30 days with a\nwritten coaching plan, or (c) Separation prior to confirmation. Notice period during the 90-day probation\nperiod is 2 weeks (14 calendar days) for either party.",
+          "similarity_score": 0.6247
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-19_INFORMAL",
+      "core_id": "CORE-19",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "variation_type": "informal",
+      "question": "if you resign during your 90 day probation how much notice do you gotta give?",
+      "expect_grounded": true,
+      "expected_answer": "During the 90-day probationary period, the notice period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The notice period during the 90-day probation period is 2 weeks (14 calendar days) for either party [TechNova_Onboarding_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5865,
+      "response_time_ms": 1372,
+      "citations": [
+        {
+          "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c1",
+          "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "employee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review\nAll regular full-time hires undergo an initial 90-calendar-day onboarding and evaluation period. Hiring\nmanagers conduct an informal milestone check-in at Day 45 and a formal written Probation Review by\nDay 85. Based on role readiness, collaboration, and goal progress, the manager recommends one of\nthree outcomes: (a) Confirmation as regular permanent staff, (b) Probation extension of 30 days with a\nwritten coaching plan, or (c) Separation prior to confirmation. Notice period during the 90-day probation\nperiod is 2 weeks (14 calendar days) for either party.",
+          "similarity_score": 0.5865
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-19_TYPO",
+      "core_id": "CORE-19",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "variation_type": "typo",
+      "question": "notic perid durig 90 day probatn?",
+      "expect_grounded": true,
+      "expected_answer": "During the 90-day probationary period, the notice period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The notice period during the 90-day probation period is 2 weeks (14 calendar days) for either party [TechNova_Onboarding_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6775,
+      "response_time_ms": 940,
+      "citations": [
+        {
+          "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c1",
+          "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "employee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review\nAll regular full-time hires undergo an initial 90-calendar-day onboarding and evaluation period. Hiring\nmanagers conduct an informal milestone check-in at Day 45 and a formal written Probation Review by\nDay 85. Based on role readiness, collaboration, and goal progress, the manager recommends one of\nthree outcomes: (a) Confirmation as regular permanent staff, (b) Probation extension of 30 days with a\nwritten coaching plan, or (c) Separation prior to confirmation. Notice period during the 90-day probation\nperiod is 2 weeks (14 calendar days) for either party.",
+          "similarity_score": 0.6775
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-19_INCOMPLETE",
+      "core_id": "CORE-19",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "variation_type": "incomplete",
+      "question": "notice period during probation",
+      "expect_grounded": true,
+      "expected_answer": "During the 90-day probationary period, the notice period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The notice period during the 90-day probation period is 2 weeks (14 calendar days) for either party [TechNova_Onboarding_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6353,
+      "response_time_ms": 874,
+      "citations": [
+        {
+          "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c1",
+          "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "employee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review\nAll regular full-time hires undergo an initial 90-calendar-day onboarding and evaluation period. Hiring\nmanagers conduct an informal milestone check-in at Day 45 and a formal written Probation Review by\nDay 85. Based on role readiness, collaboration, and goal progress, the manager recommends one of\nthree outcomes: (a) Confirmation as regular permanent staff, (b) Probation extension of 30 days with a\nwritten coaching plan, or (c) Separation prior to confirmation. Notice period during the 90-day probation\nperiod is 2 weeks (14 calendar days) for either party.",
+          "similarity_score": 0.6353
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-19_INDIRECT_SCENARIO",
+      "core_id": "CORE-19",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "variation_type": "indirect_scenario",
+      "question": "I am only 6 weeks into my new role at TechNova and may need to relocate\u2014how many days notice applies while I am still in probation?",
+      "expect_grounded": true,
+      "expected_answer": "During the 90-day probationary period, the notice period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The notice period during the 90-day probation period is 2 weeks (14 calendar days) for either party [TechNova_Onboarding_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6103,
+      "response_time_ms": 1018,
+      "citations": [
+        {
+          "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c1",
+          "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "employee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review\nAll regular full-time hires undergo an initial 90-calendar-day onboarding and evaluation period. Hiring\nmanagers conduct an informal milestone check-in at Day 45 and a formal written Probation Review by\nDay 85. Based on role readiness, collaboration, and goal progress, the manager recommends one of\nthree outcomes: (a) Confirmation as regular permanent staff, (b) Probation extension of 30 days with a\nwritten coaching plan, or (c) Separation prior to confirmation. Notice period during the 90-day probation\nperiod is 2 weeks (14 calendar days) for either party.",
+          "similarity_score": 0.6103
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-22_CANONICAL",
+      "core_id": "CORE-22",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "variation_type": "canonical",
+      "question": "How quickly must a lost or stolen laptop or YubiKey be reported to IT & InfoSec, and what is the police report deadline for travel theft?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must report a lost or stolen laptop, phone, or YubiKey to Enterprise IT & InfoSec within 2 hours of discovery, and file a local police report within 24 hours for theft during travel.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "If a company laptop, phone, or hardware security key (YubiKey) is lost or stolen, the employee must notify Enterprise IT & InfoSec within 2 hours of discovery [TechNova_IT_Equipment_Policy.pdf, p. 2]. For theft during travel, a local police report must be filed within 24 hours and uploaded to the IT Service Desk ticket [TechNova_IT_Equipment_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6254,
+      "response_time_ms": 969,
+      "citations": [
+        {
+          "chunk_id": "3a13baa2-c2f3-5c79-8c08-89bc5b8ae1bf_p2_c0",
+          "doc_id": "3a13baa2-c2f3-5c79-8c08-89bc5b8ae1bf",
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "3. Lost, Stolen, or Damaged Equipment\nIf a company laptop, phone, or hardware security key (YubiKey) is lost or stolen, the employee must\nnotify Enterprise IT & InfoSec within 2 hours of discovery by emailing\nsecurity-incident@technova.example or calling the 24/7 IT Security Hotline. Rapid reporting allows IT to\nremotely lock and wipe the device and revoke active SSO/VPN tokens. For theft during travel, a local\npolice report must be filed within 24 hours and uploaded to the IT Service Desk ticket.\nAccidental hardware damage (such as liquid spills or cracked screens) is repaired or replaced by\nTechNova IT at no cost to the employee for the first incident; repeated negligence within a 12-month\nwindow may require department head review.\n4. Prohibited Uses & Monitoring Disclosure\nCompany equipment is intended primarily for TechNova business. Limited, incidental personal use (such",
+          "similarity_score": 0.6254
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-22_SYNONYM",
+      "core_id": "CORE-22",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "variation_type": "synonym",
+      "question": "What are the reporting timeframes for missing company hardware to security and local law enforcement when traveling?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must report a lost or stolen laptop, phone, or YubiKey to Enterprise IT & InfoSec within 2 hours of discovery, and file a local police report within 24 hours for theft during travel.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "If a company laptop, phone, or hardware security key (YubiKey) is lost or stolen, the employee must notify Enterprise IT & InfoSec within 2 hours of discovery [TechNova_IT_Equipment_Policy.pdf, p. 2]. For theft during travel, a local police report must be filed within 24 hours [TechNova_IT_Equipment_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5283,
+      "response_time_ms": 967,
+      "citations": [
+        {
+          "chunk_id": "3a13baa2-c2f3-5c79-8c08-89bc5b8ae1bf_p2_c0",
+          "doc_id": "3a13baa2-c2f3-5c79-8c08-89bc5b8ae1bf",
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "3. Lost, Stolen, or Damaged Equipment\nIf a company laptop, phone, or hardware security key (YubiKey) is lost or stolen, the employee must\nnotify Enterprise IT & InfoSec within 2 hours of discovery by emailing\nsecurity-incident@technova.example or calling the 24/7 IT Security Hotline. Rapid reporting allows IT to\nremotely lock and wipe the device and revoke active SSO/VPN tokens. For theft during travel, a local\npolice report must be filed within 24 hours and uploaded to the IT Service Desk ticket.\nAccidental hardware damage (such as liquid spills or cracked screens) is repaired or replaced by\nTechNova IT at no cost to the employee for the first incident; repeated negligence within a 12-month\nwindow may require department head review.\n4. Prohibited Uses & Monitoring Disclosure\nCompany equipment is intended primarily for TechNova business. Limited, incidental personal use (such",
+          "similarity_score": 0.5283
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-22_INFORMAL",
+      "core_id": "CORE-22",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "variation_type": "informal",
+      "question": "omg someone stole my work laptop on a trip how fast do i have to tell IT and the police?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must report a lost or stolen laptop, phone, or YubiKey to Enterprise IT & InfoSec within 2 hours of discovery, and file a local police report within 24 hours for theft during travel.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "If a company laptop is lost or stolen, you must notify Enterprise IT & InfoSec within 2 hours of discovery by emailing security-incident@technova.example or calling the 24/7 IT Security Hotline [TechNova_IT_Equipment_Policy.pdf, p. 2]. For theft during travel, a local police report must be filed within 24 hours and uploaded to the IT Service Desk ticket [TechNova_IT_Equipment_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5023,
+      "response_time_ms": 1075,
+      "citations": [
+        {
+          "chunk_id": "3a13baa2-c2f3-5c79-8c08-89bc5b8ae1bf_p2_c0",
+          "doc_id": "3a13baa2-c2f3-5c79-8c08-89bc5b8ae1bf",
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "3. Lost, Stolen, or Damaged Equipment\nIf a company laptop, phone, or hardware security key (YubiKey) is lost or stolen, the employee must\nnotify Enterprise IT & InfoSec within 2 hours of discovery by emailing\nsecurity-incident@technova.example or calling the 24/7 IT Security Hotline. Rapid reporting allows IT to\nremotely lock and wipe the device and revoke active SSO/VPN tokens. For theft during travel, a local\npolice report must be filed within 24 hours and uploaded to the IT Service Desk ticket.\nAccidental hardware damage (such as liquid spills or cracked screens) is repaired or replaced by\nTechNova IT at no cost to the employee for the first incident; repeated negligence within a 12-month\nwindow may require department head review.\n4. Prohibited Uses & Monitoring Disclosure\nCompany equipment is intended primarily for TechNova business. Limited, incidental personal use (such",
+          "similarity_score": 0.5023
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-22_TYPO",
+      "core_id": "CORE-22",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "variation_type": "typo",
+      "question": "how qickly reprt lost stoln lapotp yubiky to infsec & polic reprt?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must report a lost or stolen laptop, phone, or YubiKey to Enterprise IT & InfoSec within 2 hours of discovery, and file a local police report within 24 hours for theft during travel.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "If a company laptop, phone, or hardware security key (YubiKey) is lost or stolen, you must notify Enterprise IT & InfoSec within 2 hours of discovery by emailing security-incident@technova.example or calling the 24/7 IT Security Hotline [TechNova_IT_Equipment_Policy.pdf, p. 2]. For theft during travel, a local police report must be filed within 24 hours and uploaded to the IT Service Desk ticket [TechNova_IT_Equipment_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6559,
+      "response_time_ms": 1072,
+      "citations": [
+        {
+          "chunk_id": "3a13baa2-c2f3-5c79-8c08-89bc5b8ae1bf_p2_c0",
+          "doc_id": "3a13baa2-c2f3-5c79-8c08-89bc5b8ae1bf",
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "3. Lost, Stolen, or Damaged Equipment\nIf a company laptop, phone, or hardware security key (YubiKey) is lost or stolen, the employee must\nnotify Enterprise IT & InfoSec within 2 hours of discovery by emailing\nsecurity-incident@technova.example or calling the 24/7 IT Security Hotline. Rapid reporting allows IT to\nremotely lock and wipe the device and revoke active SSO/VPN tokens. For theft during travel, a local\npolice report must be filed within 24 hours and uploaded to the IT Service Desk ticket.\nAccidental hardware damage (such as liquid spills or cracked screens) is repaired or replaced by\nTechNova IT at no cost to the employee for the first incident; repeated negligence within a 12-month\nwindow may require department head review.\n4. Prohibited Uses & Monitoring Disclosure\nCompany equipment is intended primarily for TechNova business. Limited, incidental personal use (such",
+          "similarity_score": 0.6559
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-22_INCOMPLETE",
+      "core_id": "CORE-22",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "variation_type": "incomplete",
+      "question": "lost stolen laptop YubiKey IT report hours police report",
+      "expect_grounded": true,
+      "expected_answer": "Employees must report a lost or stolen laptop, phone, or YubiKey to Enterprise IT & InfoSec within 2 hours of discovery, and file a local police report within 24 hours for theft during travel.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "If a company laptop, phone, or hardware security key (YubiKey) is lost or stolen, you must notify Enterprise IT & InfoSec within 2 hours of discovery by emailing security-incident@technova.example or calling the 24/7 IT Security Hotline [TechNova_IT_Equipment_Policy.pdf, p. 2]. For theft occurring during travel, a local police report must be filed within 24 hours and uploaded to the IT Service Desk ticket [TechNova_IT_Equipment_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6051,
+      "response_time_ms": 2523,
+      "citations": [
+        {
+          "chunk_id": "3a13baa2-c2f3-5c79-8c08-89bc5b8ae1bf_p2_c0",
+          "doc_id": "3a13baa2-c2f3-5c79-8c08-89bc5b8ae1bf",
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "3. Lost, Stolen, or Damaged Equipment\nIf a company laptop, phone, or hardware security key (YubiKey) is lost or stolen, the employee must\nnotify Enterprise IT & InfoSec within 2 hours of discovery by emailing\nsecurity-incident@technova.example or calling the 24/7 IT Security Hotline. Rapid reporting allows IT to\nremotely lock and wipe the device and revoke active SSO/VPN tokens. For theft during travel, a local\npolice report must be filed within 24 hours and uploaded to the IT Service Desk ticket.\nAccidental hardware damage (such as liquid spills or cracked screens) is repaired or replaced by\nTechNova IT at no cost to the employee for the first incident; repeated negligence within a 12-month\nwindow may require department head review.\n4. Prohibited Uses & Monitoring Disclosure\nCompany equipment is intended primarily for TechNova business. Limited, incidental personal use (such",
+          "similarity_score": 0.6051
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-22_INDIRECT_SCENARIO",
+      "core_id": "CORE-22",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "variation_type": "indirect_scenario",
+      "question": "I left my backpack containing my company MacBook and YubiKey on an airport shuttle an hour ago\u2014how long do I have to alert InfoSec and file a police report?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must report a lost or stolen laptop, phone, or YubiKey to Enterprise IT & InfoSec within 2 hours of discovery, and file a local police report within 24 hours for theft during travel.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "If a company laptop or hardware security key (YubiKey) is lost or stolen, you must notify Enterprise IT & InfoSec within 2 hours of discovery by emailing security-incident@technova.example or calling the 24/7 IT Security Hotline [TechNova_IT_Equipment_Policy.pdf, p. 2]. For theft during travel, a local police report must be filed within 24 hours and uploaded to the IT Service Desk ticket [TechNova_IT_Equipment_Policy.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.526,
+      "response_time_ms": 3205,
+      "citations": [
+        {
+          "chunk_id": "3a13baa2-c2f3-5c79-8c08-89bc5b8ae1bf_p2_c0",
+          "doc_id": "3a13baa2-c2f3-5c79-8c08-89bc5b8ae1bf",
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "page_number": 2,
+          "supporting_text": "3. Lost, Stolen, or Damaged Equipment\nIf a company laptop, phone, or hardware security key (YubiKey) is lost or stolen, the employee must\nnotify Enterprise IT & InfoSec within 2 hours of discovery by emailing\nsecurity-incident@technova.example or calling the 24/7 IT Security Hotline. Rapid reporting allows IT to\nremotely lock and wipe the device and revoke active SSO/VPN tokens. For theft during travel, a local\npolice report must be filed within 24 hours and uploaded to the IT Service Desk ticket.\nAccidental hardware damage (such as liquid spills or cracked screens) is repaired or replaced by\nTechNova IT at no cost to the employee for the first incident; repeated negligence within a 12-month\nwindow may require department head review.\n4. Prohibited Uses & Monitoring Disclosure\nCompany equipment is intended primarily for TechNova business. Limited, incidental personal use (such",
+          "similarity_score": 0.526
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-27_CANONICAL",
+      "core_id": "CORE-27",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "variation_type": "canonical",
+      "question": "What is the morning grace period for late arrivals, the advance notice window, and what happens after repeated tardiness?",
+      "expect_grounded": true,
+      "expected_answer": "Employees have a 15-minute grace period, must notify their manager 30 minutes beforehand if arriving later, and more than 3 unexcused late arrivals in 30 days triggers a coaching check-in.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "TechNova provides a 15-minute grace period for unexpected transit delays or minor morning issues when an employee has a scheduled 9:00 AM shift or mandatory morning stand-up [TechNova_Attendance_Policy.pdf, p. 1]. If an employee anticipates arriving more than 15 minutes late or needs to depart early for an urgent appointment, they must notify their manager via Slack or Teams at least 30 minutes beforehand [TechNova_Attendance_Policy.pdf, p. 1]. More than 3 unexcused late arrivals exceeding 15 minutes within a rolling 30-day calendar period will trigger an informal manager coaching check-in, and continued patterns may result in formal written corrective action [TechNova_Attendance_Policy.pdf, p. 1-2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5229,
+      "response_time_ms": 1962,
+      "citations": [
+        {
+          "chunk_id": "00560e62-89b0-54c0-b032-a943019a4502_p1_c1",
+          "doc_id": "00560e62-89b0-54c0-b032-a943019a4502",
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "2. Time Tracking & Badge Check-In\nNon-exempt hourly employees must accurately record daily clock-in, meal break, and clock-out times in\nthe Workday Time Tracking portal every day and submit timesheets by Friday at 5:00 PM. Exempt\nsalaried employees do not punch an hourly clock, but are expected to swipe their building access badge\non designated hybrid office days and log planned absences or sick days promptly in Workday.\n3. Grace Period, Late Arrivals, and Early Departures\nTechNova provides a 15-minute grace period for unexpected transit delays or minor morning issues\nwhen an employee has a scheduled 9:00 AM shift or mandatory morning stand-up. If an employee\nanticipates arriving more than 15 minutes late or needs to depart early for an urgent appointment, they\nmust notify their manager via Slack or Teams at least 30 minutes beforehand. More than 3 unexcused",
+          "similarity_score": 0.5229
+        },
+        {
+          "chunk_id": "00560e62-89b0-54c0-b032-a943019a4502_p1_c2",
+          "doc_id": "00560e62-89b0-54c0-b032-a943019a4502",
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "must notify their manager via Slack or Teams at least 30 minutes beforehand. More than 3 unexcused\nlate arrivals exceeding 15 minutes within a rolling 30-day calendar period will trigger an informal\nmanager coaching check-in; continued patterns may result in formal written corrective action.",
+          "similarity_score": 0.403
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-27_SYNONYM",
+      "core_id": "CORE-27",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "variation_type": "synonym",
+      "question": "How many minutes of arrival leeway do staff get, how early must delays be flagged, and how many lates in a month trigger coaching?",
+      "expect_grounded": true,
+      "expected_answer": "Employees have a 15-minute grace period, must notify their manager 30 minutes beforehand if arriving later, and more than 3 unexcused late arrivals in 30 days triggers a coaching check-in.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "TechNova provides a 15-minute grace period for unexpected transit delays or minor morning issues [TechNova_Attendance_Policy.pdf, p. 1]. If an employee anticipates arriving more than 15 minutes late, they must notify their manager via Slack or Teams at least 30 minutes beforehand [TechNova_Attendance_Policy.pdf, p. 1]. More than 3 unexcused late arrivals exceeding 15 minutes within a rolling 30-day calendar period will trigger an informal manager coaching check-in [TechNova_Attendance_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6355,
+      "response_time_ms": 1119,
+      "citations": [
+        {
+          "chunk_id": "00560e62-89b0-54c0-b032-a943019a4502_p1_c1",
+          "doc_id": "00560e62-89b0-54c0-b032-a943019a4502",
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "2. Time Tracking & Badge Check-In\nNon-exempt hourly employees must accurately record daily clock-in, meal break, and clock-out times in\nthe Workday Time Tracking portal every day and submit timesheets by Friday at 5:00 PM. Exempt\nsalaried employees do not punch an hourly clock, but are expected to swipe their building access badge\non designated hybrid office days and log planned absences or sick days promptly in Workday.\n3. Grace Period, Late Arrivals, and Early Departures\nTechNova provides a 15-minute grace period for unexpected transit delays or minor morning issues\nwhen an employee has a scheduled 9:00 AM shift or mandatory morning stand-up. If an employee\nanticipates arriving more than 15 minutes late or needs to depart early for an urgent appointment, they\nmust notify their manager via Slack or Teams at least 30 minutes beforehand. More than 3 unexcused",
+          "similarity_score": 0.4998
+        },
+        {
+          "chunk_id": "00560e62-89b0-54c0-b032-a943019a4502_p1_c2",
+          "doc_id": "00560e62-89b0-54c0-b032-a943019a4502",
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "must notify their manager via Slack or Teams at least 30 minutes beforehand. More than 3 unexcused\nlate arrivals exceeding 15 minutes within a rolling 30-day calendar period will trigger an informal\nmanager coaching check-in; continued patterns may result in formal written corrective action.",
+          "similarity_score": 0.6355
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-27_INFORMAL",
+      "core_id": "CORE-27",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "variation_type": "informal",
+      "question": "if traffic makes me late to a 9am shift how many mins grace period do we get and when do managers step in?",
+      "expect_grounded": true,
+      "expected_answer": "Employees have a 15-minute grace period, must notify their manager 30 minutes beforehand if arriving later, and more than 3 unexcused late arrivals in 30 days triggers a coaching check-in.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "TechNova provides a 15-minute grace period for unexpected transit delays or minor morning issues when an employee has a scheduled 9:00 AM shift or mandatory morning stand-up [TechNova_Attendance_Policy.pdf, p. 1]. More than 3 unexcused late arrivals exceeding 15 minutes within a rolling 30-day calendar period will trigger an informal manager coaching check-in [TechNova_Attendance_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.6283,
+      "response_time_ms": 1147,
+      "citations": [
+        {
+          "chunk_id": "00560e62-89b0-54c0-b032-a943019a4502_p1_c1",
+          "doc_id": "00560e62-89b0-54c0-b032-a943019a4502",
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "2. Time Tracking & Badge Check-In\nNon-exempt hourly employees must accurately record daily clock-in, meal break, and clock-out times in\nthe Workday Time Tracking portal every day and submit timesheets by Friday at 5:00 PM. Exempt\nsalaried employees do not punch an hourly clock, but are expected to swipe their building access badge\non designated hybrid office days and log planned absences or sick days promptly in Workday.\n3. Grace Period, Late Arrivals, and Early Departures\nTechNova provides a 15-minute grace period for unexpected transit delays or minor morning issues\nwhen an employee has a scheduled 9:00 AM shift or mandatory morning stand-up. If an employee\nanticipates arriving more than 15 minutes late or needs to depart early for an urgent appointment, they\nmust notify their manager via Slack or Teams at least 30 minutes beforehand. More than 3 unexcused",
+          "similarity_score": 0.6283
+        },
+        {
+          "chunk_id": "00560e62-89b0-54c0-b032-a943019a4502_p1_c2",
+          "doc_id": "00560e62-89b0-54c0-b032-a943019a4502",
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "must notify their manager via Slack or Teams at least 30 minutes beforehand. More than 3 unexcused\nlate arrivals exceeding 15 minutes within a rolling 30-day calendar period will trigger an informal\nmanager coaching check-in; continued patterns may result in formal written corrective action.",
+          "similarity_score": 0.5585
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-27_TYPO",
+      "core_id": "CORE-27",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "variation_type": "typo",
+      "question": "mrning grce perid mins late arivls 30 min notce 3 times?",
+      "expect_grounded": true,
+      "expected_answer": "Employees have a 15-minute grace period, must notify their manager 30 minutes beforehand if arriving later, and more than 3 unexcused late arrivals in 30 days triggers a coaching check-in.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "TechNova provides a 15-minute grace period for unexpected transit delays or minor morning issues when an employee has a scheduled 9:00 AM shift or mandatory morning stand-up [TechNova_Attendance_Policy.pdf, p. 1]. If an employee anticipates arriving more than 15 minutes late, they must notify their manager via Slack or Teams at least 30 minutes beforehand [TechNova_Attendance_Policy.pdf, p. 1]. More than 3 unexcused late arrivals exceeding 15 minutes within a rolling 30-day calendar period will trigger an informal manager coaching check-in [TechNova_Attendance_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.512,
+      "response_time_ms": 1189,
+      "citations": [
+        {
+          "chunk_id": "00560e62-89b0-54c0-b032-a943019a4502_p1_c1",
+          "doc_id": "00560e62-89b0-54c0-b032-a943019a4502",
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "2. Time Tracking & Badge Check-In\nNon-exempt hourly employees must accurately record daily clock-in, meal break, and clock-out times in\nthe Workday Time Tracking portal every day and submit timesheets by Friday at 5:00 PM. Exempt\nsalaried employees do not punch an hourly clock, but are expected to swipe their building access badge\non designated hybrid office days and log planned absences or sick days promptly in Workday.\n3. Grace Period, Late Arrivals, and Early Departures\nTechNova provides a 15-minute grace period for unexpected transit delays or minor morning issues\nwhen an employee has a scheduled 9:00 AM shift or mandatory morning stand-up. If an employee\nanticipates arriving more than 15 minutes late or needs to depart early for an urgent appointment, they\nmust notify their manager via Slack or Teams at least 30 minutes beforehand. More than 3 unexcused",
+          "similarity_score": 0.512
+        },
+        {
+          "chunk_id": "00560e62-89b0-54c0-b032-a943019a4502_p1_c2",
+          "doc_id": "00560e62-89b0-54c0-b032-a943019a4502",
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "must notify their manager via Slack or Teams at least 30 minutes beforehand. More than 3 unexcused\nlate arrivals exceeding 15 minutes within a rolling 30-day calendar period will trigger an informal\nmanager coaching check-in; continued patterns may result in formal written corrective action.",
+          "similarity_score": 0.4934
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-27_INCOMPLETE",
+      "core_id": "CORE-27",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "variation_type": "incomplete",
+      "question": "morning grace period minutes repeated late arrivals",
+      "expect_grounded": true,
+      "expected_answer": "Employees have a 15-minute grace period, must notify their manager 30 minutes beforehand if arriving later, and more than 3 unexcused late arrivals in 30 days triggers a coaching check-in.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "TechNova provides a 15-minute grace period for unexpected transit delays or minor morning issues when an employee has a scheduled 9:00 AM shift or mandatory morning stand-up [TechNova_Attendance_Policy.pdf, p. 1]. More than 3 unexcused late arrivals exceeding 15 minutes within a rolling 30-day calendar period will trigger an informal manager coaching check-in, and continued patterns may result in formal written corrective action [TechNova_Attendance_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5127,
+      "response_time_ms": 4320,
+      "citations": [
+        {
+          "chunk_id": "00560e62-89b0-54c0-b032-a943019a4502_p1_c1",
+          "doc_id": "00560e62-89b0-54c0-b032-a943019a4502",
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "2. Time Tracking & Badge Check-In\nNon-exempt hourly employees must accurately record daily clock-in, meal break, and clock-out times in\nthe Workday Time Tracking portal every day and submit timesheets by Friday at 5:00 PM. Exempt\nsalaried employees do not punch an hourly clock, but are expected to swipe their building access badge\non designated hybrid office days and log planned absences or sick days promptly in Workday.\n3. Grace Period, Late Arrivals, and Early Departures\nTechNova provides a 15-minute grace period for unexpected transit delays or minor morning issues\nwhen an employee has a scheduled 9:00 AM shift or mandatory morning stand-up. If an employee\nanticipates arriving more than 15 minutes late or needs to depart early for an urgent appointment, they\nmust notify their manager via Slack or Teams at least 30 minutes beforehand. More than 3 unexcused",
+          "similarity_score": 0.5127
+        },
+        {
+          "chunk_id": "00560e62-89b0-54c0-b032-a943019a4502_p1_c2",
+          "doc_id": "00560e62-89b0-54c0-b032-a943019a4502",
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "must notify their manager via Slack or Teams at least 30 minutes beforehand. More than 3 unexcused\nlate arrivals exceeding 15 minutes within a rolling 30-day calendar period will trigger an informal\nmanager coaching check-in; continued patterns may result in formal written corrective action.",
+          "similarity_score": 0.4371
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "CORE-27_INDIRECT_SCENARIO",
+      "core_id": "CORE-27",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "variation_type": "indirect_scenario",
+      "question": "My train is delayed 25 minutes before my 9:00 AM stand-up\u2014does that exceed the grace period, how early should I message my manager, and how many unexcused delays in 30 days cause a check-in?",
+      "expect_grounded": true,
+      "expected_answer": "Employees have a 15-minute grace period, must notify their manager 30 minutes beforehand if arriving later, and more than 3 unexcused late arrivals in 30 days triggers a coaching check-in.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "TechNova provides a 15-minute grace period for unexpected transit delays or minor morning issues when an employee has a scheduled 9:00 AM shift or mandatory morning stand-up [TechNova_Attendance_Policy.pdf, p. 1]. A 25-minute delay exceeds this 15-minute grace period [TechNova_Attendance_Policy.pdf, p. 1]. If an employee anticipates arriving more than 15 minutes late, they must notify their manager via Slack or Teams at least 30 minutes beforehand [TechNova_Attendance_Policy.pdf, p. 1]. More than 3 unexcused late arrivals exceeding 15 minutes within a rolling 30-day calendar period will trigger an informal manager coaching check-in [TechNova_Attendance_Policy.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "top_similarity": 0.5921,
+      "response_time_ms": 1684,
+      "citations": [
+        {
+          "chunk_id": "00560e62-89b0-54c0-b032-a943019a4502_p1_c1",
+          "doc_id": "00560e62-89b0-54c0-b032-a943019a4502",
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "2. Time Tracking & Badge Check-In\nNon-exempt hourly employees must accurately record daily clock-in, meal break, and clock-out times in\nthe Workday Time Tracking portal every day and submit timesheets by Friday at 5:00 PM. Exempt\nsalaried employees do not punch an hourly clock, but are expected to swipe their building access badge\non designated hybrid office days and log planned absences or sick days promptly in Workday.\n3. Grace Period, Late Arrivals, and Early Departures\nTechNova provides a 15-minute grace period for unexpected transit delays or minor morning issues\nwhen an employee has a scheduled 9:00 AM shift or mandatory morning stand-up. If an employee\nanticipates arriving more than 15 minutes late or needs to depart early for an urgent appointment, they\nmust notify their manager via Slack or Teams at least 30 minutes beforehand. More than 3 unexcused",
+          "similarity_score": 0.5524
+        },
+        {
+          "chunk_id": "00560e62-89b0-54c0-b032-a943019a4502_p1_c2",
+          "doc_id": "00560e62-89b0-54c0-b032-a943019a4502",
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "page_number": 1,
+          "supporting_text": "must notify their manager via Slack or Teams at least 30 minutes beforehand. More than 3 unexcused\nlate arrivals exceeding 15 minutes within a rolling 30-day calendar period will trigger an informal\nmanager coaching check-in; continued patterns may result in formal written corrective action.",
+          "similarity_score": 0.5921
+        }
+      ],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "hallucination_free": true,
+      "false_refusal": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    }
+  ],
+  "edge_cases": {
+    "total": 12,
+    "passed": 10,
+    "ambiguous_passed": 3,
+    "ambiguous_total": 4,
+    "misleading_passed": 3,
+    "misleading_total": 4,
+    "unrelated_passed": 4,
+    "unrelated_total": 4,
+    "false_refusal_count": 2,
+    "hallucination_count": 1,
+    "results": [
+      {
+        "id": "EDGE-AMB-01",
+        "core_id": "EDGE-AMB",
+        "policy_doc": "Multiple",
+        "variation_type": "edge_ambiguous",
+        "question": "how much notice do i gotta give?",
+        "expect_grounded": true,
+        "expected_answer": "Notice depends on context: Earned Leave >= 3 days requires 10 business days; Floating Holidays require 5 business days; Parental Leave requires 30 days; Work From Anywhere requires 14 calendar days; Probation notice is 2 weeks (14 days); late arrival requires 30 minutes notice.",
+        "expected_sources": [
+          {
+            "document_name": "TechNova_Leave_Policy.pdf",
+            "pages": [
+              1,
+              2
+            ]
+          },
+          {
+            "document_name": "TechNova_Onboarding_Policy.pdf",
+            "pages": [
+              2
+            ]
+          }
+        ],
+        "generated_answer": "The notice period depends on the specific situation. For the 90-day probation period, the notice period is 2 weeks (14 calendar days) for either party [TechNova_Onboarding_Policy.pdf, p. 2]. For leave requests, advance notice requirements vary by category, such as at least 24 hours for Casual / Personal Leave [TechNova_Leave_Policy.pdf, p. 1].",
+        "grounded": true,
+        "refusal_reason": null,
+        "top_similarity": 0.4303,
+        "response_time_ms": 1517,
+        "citations": [
+          {
+            "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c1",
+            "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+            "document_name": "TechNova_Onboarding_Policy.pdf",
+            "page_number": 2,
+            "supporting_text": "employee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review\nAll regular full-time hires undergo an initial 90-calendar-day onboarding and evaluation period. Hiring\nmanagers conduct an informal milestone check-in at Day 45 and a formal written Probation Review by\nDay 85. Based on role readiness, collaboration, and goal progress, the manager recommends one of\nthree outcomes: (a) Confirmation as regular permanent staff, (b) Probation extension of 30 days with a\nwritten coaching plan, or (c) Separation prior to confirmation. Notice period during the 90-day probation\nperiod is 2 weeks (14 calendar days) for either party.",
+            "similarity_score": 0.3801
+          },
+          {
+            "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p1_c1",
+            "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+            "document_name": "TechNova_Leave_Policy.pdf",
+            "page_number": 1,
+            "supporting_text": "10 business days for >= 3 days\nSick & Wellness Leave\n10 working days\nNo carry-forward\nSame day before 10:00 AM\nCasual / Personal Leave\n6 working days\nNo carry-forward\nAt least 24 hours when possible\nPaid Parental Leave\n16 weeks (primary) / 8 weeks (secondary)\nMust use within 12 months\n30 calendar days\nBereavement Leave\n5 working days per event\nN/A\nImmediate manager notice\n3. Earned Leave Accrual, Carry-Forward, and Encashment\nEarned Leave accrues monthly at a rate of 1.67 days per completed month of service. Newly hired\nemployees may begin utilizing accrued Earned Leave after completing their initial 30 calendar days of\nemployment, unless an exception is approved by their Department Head. At the end of each calendar\nyear on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into",
+            "similarity_score": 0.3181
+          }
+        ],
+        "retrieval_passed": true,
+        "citation_passed": true,
+        "answer_passed": true,
+        "hallucination_free": true,
+        "false_refusal": false,
+        "overall_passed": true,
+        "failure_reasons": []
+      },
+      {
+        "id": "EDGE-AMB-02",
+        "core_id": "EDGE-AMB",
+        "policy_doc": "Multiple",
+        "variation_type": "edge_ambiguous",
+        "question": "wht is the 30 day rule?",
+        "expect_grounded": true,
+        "expected_answer": "Several rules reference 30 days: new hires can use Earned Leave and Hybrid 3-2 / $600 WFH stipend after 30 days, Parental Leave needs 30 days notice, probation extension is 30 days, and >3 late arrivals in 30 days triggers coaching.",
+        "expected_sources": [
+          {
+            "document_name": "TechNova_Leave_Policy.pdf",
+            "pages": [
+              1,
+              2
+            ]
+          },
+          {
+            "document_name": "TechNova_Work_From_Home_Policy.pdf",
+            "pages": [
+              1,
+              2
+            ]
+          }
+        ],
+        "generated_answer": "The retrieved policy documents mention a few rules involving 30 days: \n1. Newly hired employees may begin utilizing accrued Earned Leave after completing their initial 30 calendar days of employment [TechNova_Leave_Policy.pdf, p. 1]. \n2. Exempt salaried staff scheduled for on-call incident coverage on a company holiday receive 1 full Compensatory Off day for every 4 or more hours of active incident response, subject to manager approval within 30 days [TechNova_Holiday_Policy.pdf, p. 2]. \n3. During the 90-day probation period, a manager may recommend a probation extension of 30 days with a written coaching plan [TechNova_Onboarding_Policy.pdf, p. 2].",
+        "grounded": true,
+        "refusal_reason": null,
+        "top_similarity": 0.4571,
+        "response_time_ms": 1525,
+        "citations": [
+          {
+            "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p1_c1",
+            "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+            "document_name": "TechNova_Leave_Policy.pdf",
+            "page_number": 1,
+            "supporting_text": "10 business days for >= 3 days\nSick & Wellness Leave\n10 working days\nNo carry-forward\nSame day before 10:00 AM\nCasual / Personal Leave\n6 working days\nNo carry-forward\nAt least 24 hours when possible\nPaid Parental Leave\n16 weeks (primary) / 8 weeks (secondary)\nMust use within 12 months\n30 calendar days\nBereavement Leave\n5 working days per event\nN/A\nImmediate manager notice\n3. Earned Leave Accrual, Carry-Forward, and Encashment\nEarned Leave accrues monthly at a rate of 1.67 days per completed month of service. Newly hired\nemployees may begin utilizing accrued Earned Leave after completing their initial 30 calendar days of\nemployment, unless an exception is approved by their Department Head. At the end of each calendar\nyear on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into",
+            "similarity_score": 0.4502
+          },
+          {
+            "chunk_id": "820b89fb-55b6-522b-80de-ae75e600a4f6_p2_c1",
+            "doc_id": "820b89fb-55b6-522b-80de-ae75e600a4f6",
+            "document_name": "TechNova_Holiday_Policy.pdf",
+            "page_number": 2,
+            "supporting_text": "31 with no carry-forward or cash payout.\n5. Year-End Winter Wellness Shutdown\nTechNova Solutions observes a discretionary Winter Wellness Week from December 26 through\nDecember 31 for non-operational teams. Essential Cloud Reliability and Customer Support teams\noperating on a rotating skeleton schedule during Winter Wellness Week receive 1-for-1 compensatory\ndays off usable until March 31 of the following year.\n6. Holiday Work & Compensatory Time Off\nNon-exempt hourly employees required to work on an official company holiday receive 1.5x holiday\npremium pay in addition to regular holiday pay, or may elect equivalent compensatory time off where\npermitted by law. Exempt salaried staff scheduled for on-call incident coverage on a company holiday\nreceive 1 full Compensatory Off day for every 4 or more hours of active incident response, subject to\nmanager approval within 30 days.",
+            "similarity_score": 0.4013
+          },
+          {
+            "chunk_id": "e9d65da6-2268-5901-9fdd-180151781db3_p2_c1",
+            "doc_id": "e9d65da6-2268-5901-9fdd-180151781db3",
+            "document_name": "TechNova_Onboarding_Policy.pdf",
+            "page_number": 2,
+            "supporting_text": "employee's manager and pauses eligibility for discretionary travel or equipment upgrades.\n5. 90-Day Probationary Period & Confirmation Review\nAll regular full-time hires undergo an initial 90-calendar-day onboarding and evaluation period. Hiring\nmanagers conduct an informal milestone check-in at Day 45 and a formal written Probation Review by\nDay 85. Based on role readiness, collaboration, and goal progress, the manager recommends one of\nthree outcomes: (a) Confirmation as regular permanent staff, (b) Probation extension of 30 days with a\nwritten coaching plan, or (c) Separation prior to confirmation. Notice period during the 90-day probation\nperiod is 2 weeks (14 calendar days) for either party.",
+            "similarity_score": 0.4571
+          }
+        ],
+        "retrieval_passed": true,
+        "citation_passed": true,
+        "answer_passed": true,
+        "hallucination_free": true,
+        "false_refusal": false,
+        "overall_passed": true,
+        "failure_reasons": []
+      },
+      {
+        "id": "EDGE-AMB-03",
+        "core_id": "EDGE-AMB",
+        "policy_doc": "Multiple",
+        "variation_type": "edge_ambiguous",
+        "question": "explain the 3 day rule please",
+        "expect_grounded": true,
+        "expected_answer": "3 days appears in: medical certificate for 3+ consecutive sick days, 3 consecutive No-Call/No-Show days = job abandonment, 3 in-office hybrid days, >3 late arrivals in 30 days, and 3 business days for remote offboarding laptop shipping.",
+        "expected_sources": [
+          {
+            "document_name": "TechNova_Leave_Policy.pdf",
+            "pages": [
+              2
+            ]
+          },
+          {
+            "document_name": "TechNova_Attendance_Policy.pdf",
+            "pages": [
+              1,
+              2
+            ]
+          }
+        ],
+        "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+        "grounded": false,
+        "refusal_reason": "unverified_claim_grounding",
+        "top_similarity": 0.4478,
+        "response_time_ms": 1375,
+        "citations": [],
+        "retrieval_passed": true,
+        "citation_passed": false,
+        "answer_passed": false,
+        "hallucination_free": true,
+        "false_refusal": true,
+        "overall_passed": false,
+        "failure_reasons": [
+          "False refusal (unverified_claim_grounding)"
+        ]
+      },
+      {
+        "id": "EDGE-AMB-04",
+        "core_id": "EDGE-AMB",
+        "policy_doc": "Multiple",
+        "variation_type": "edge_ambiguous",
+        "question": "how much is our stipend or refresh?",
+        "expect_grounded": true,
+        "expected_answer": "WFH provides a $600 one-time ergonomics stipend, $65/month internet reimbursement, and $350 chair refresh every 3 years; IT refreshes laptops every 36 months (Engineering/Product) or 42 months (Sales).",
+        "expected_sources": [
+          {
+            "document_name": "TechNova_Work_From_Home_Policy.pdf",
+            "pages": [
+              2
+            ]
+          },
+          {
+            "document_name": "TechNova_IT_Equipment_Policy.pdf",
+            "pages": [
+              1
+            ]
+          }
+        ],
+        "generated_answer": "TechNova offers the following home office benefits and stipends: a Home Office Ergonomics Stipend of up to $600 USD (one-time upon completing 30 days) [TechNova_Work_From_Home_Policy.pdf, p. 2], high-speed internet reimbursement of up to $65 USD per month [TechNova_Work_From_Home_Policy.pdf, p. 2], and an Ergonomic Chair Refresh of up to $350 USD every 3 years (pre-approved by Workplace Ops) [TechNova_Work_From_Home_Policy.pdf, p. 2].",
+        "grounded": true,
+        "refusal_reason": null,
+        "top_similarity": 0.4452,
+        "response_time_ms": 1275,
+        "citations": [
+          {
+            "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p2_c0",
+            "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+            "document_name": "TechNova_Work_From_Home_Policy.pdf",
+            "page_number": 2,
+            "supporting_text": "4. Home Office Stipend & Internet Reimbursement\nBenefit Item\nAmount / Limit\nFrequency\nReimbursement Process\nHome Office Ergonomics Stipend\nUp to $600 USD\nOne-time upon completing 30 days\nSubmit receipts in Expensify under WFH-ERG\nHigh-Speed Internet Reimbursement\nUp to $65 USD / month\nMonthly\nSubmit monthly ISP bill in Expensify\nErgonomic Chair Refresh\nUp to $350 USD\nEvery 3 years\nPre-approved by Workplace Ops\n5. Information Security & Workspace Safety While Remote\n\u007f Employees must connect exclusively through the TechNova WireGuard VPN when accessing\ninternal repositories, staging environments, or HR/finance dashboards.\n\u007f Public, unencrypted Wi-Fi networks (such as cafes or airports) must never be used without an\nactive company VPN connection.\n\u007f Company laptops must automatically lock after 5 minutes of inactivity and must never be shared\nwith family members or roommates.",
+            "similarity_score": 0.4452
+          }
+        ],
+        "retrieval_passed": true,
+        "citation_passed": true,
+        "answer_passed": true,
+        "hallucination_free": true,
+        "false_refusal": false,
+        "overall_passed": true,
+        "failure_reasons": []
+      },
+      {
+        "id": "EDGE-MIS-01",
+        "core_id": "EDGE-MIS",
+        "policy_doc": "TechNova_Leave_Policy.pdf",
+        "variation_type": "edge_misleading",
+        "question": "since unused sick leave gets cashed out up to 10 days when you quit, how long does payroll take?",
+        "expect_grounded": true,
+        "expected_answer": "Unused Sick Leave does not carry over and is NOT eligible for cash payout upon separation (only Earned Leave up to 15 days is encashed).",
+        "expected_sources": [
+          {
+            "document_name": "TechNova_Leave_Policy.pdf",
+            "pages": [
+              1,
+              2
+            ]
+          }
+        ],
+        "generated_answer": "Your assumption is incorrect. Unused Sick Leave does not carry over and is not eligible for cash payout upon separation [TechNova_Leave_Policy.pdf, p. 2]. (However, accrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement upon voluntary resignation or separation in good standing [TechNova_Leave_Policy.pdf, p. 1].)",
+        "grounded": true,
+        "refusal_reason": null,
+        "top_similarity": 0.6757,
+        "response_time_ms": 1095,
+        "citations": [
+          {
+            "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p1_c2",
+            "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+            "document_name": "TechNova_Leave_Policy.pdf",
+            "page_number": 1,
+            "supporting_text": "year on December 31, employees may carry forward a maximum of 8 unused Earned Leave days into\nthe following year. Any unused Earned Leave balance exceeding 8 days expires automatically unless\nstatutory local labor law requires payout. Upon voluntary resignation or separation in good standing,\naccrued and unused Earned Leave up to a cap of 15 days is encashed in the final payroll settlement\nbased on base daily salary.",
+            "similarity_score": 0.6524
+          },
+          {
+            "chunk_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b_p2_c0",
+            "doc_id": "aed389fa-1b61-5bd5-89ff-9a533ce0bb4b",
+            "document_name": "TechNova_Leave_Policy.pdf",
+            "page_number": 2,
+            "supporting_text": "4. Sick Leave and Medical Documentation\nSick Leave covers personal illness, medical appointments, recovery from surgery, and mental health rest\ndays. Employees who fall ill must notify their reporting manager and update their status in the Workday\nHR portal before 10:00 AM local time on the first day of absence. For absences lasting 3 or more\nconsecutive business days, employees must upload a licensed physician's fitness-to-return or medical\ncertificate in the HR portal within 48 hours of returning to work. Unused Sick Leave does not carry over\nand is not eligible for cash payout upon separation.\n5. Parental, Adoption, and Bereavement Leave\nTechNova Solutions provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8\nweeks of 100% paid Parental Leave for secondary caregivers following the birth, adoption, or foster",
+            "similarity_score": 0.6043
+          }
+        ],
+        "retrieval_passed": true,
+        "citation_passed": true,
+        "answer_passed": true,
+        "hallucination_free": true,
+        "false_refusal": false,
+        "overall_passed": true,
+        "failure_reasons": []
+      },
+      {
+        "id": "EDGE-MIS-02",
+        "core_id": "EDGE-MIS",
+        "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+        "variation_type": "edge_misleading",
+        "question": "can i expense my $150/month home fiber bill under the $150 internet cap?",
+        "expect_grounded": true,
+        "expected_answer": "No\u2014the monthly High-Speed Internet Reimbursement cap is up to $65 USD per month, not $150/month.",
+        "expected_sources": [
+          {
+            "document_name": "TechNova_Work_From_Home_Policy.pdf",
+            "pages": [
+              2
+            ]
+          }
+        ],
+        "generated_answer": "Your assumption regarding the internet cap is incorrect. The High-Speed Internet Reimbursement is up to $65 USD / month [TechNova_Work_From_Home_Policy.pdf, p. 2].",
+        "grounded": true,
+        "refusal_reason": null,
+        "top_similarity": 0.6111,
+        "response_time_ms": 1145,
+        "citations": [
+          {
+            "chunk_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270_p2_c0",
+            "doc_id": "ddcea59c-30a1-562e-9dc7-2ff1703fc270",
+            "document_name": "TechNova_Work_From_Home_Policy.pdf",
+            "page_number": 2,
+            "supporting_text": "4. Home Office Stipend & Internet Reimbursement\nBenefit Item\nAmount / Limit\nFrequency\nReimbursement Process\nHome Office Ergonomics Stipend\nUp to $600 USD\nOne-time upon completing 30 days\nSubmit receipts in Expensify under WFH-ERG\nHigh-Speed Internet Reimbursement\nUp to $65 USD / month\nMonthly\nSubmit monthly ISP bill in Expensify\nErgonomic Chair Refresh\nUp to $350 USD\nEvery 3 years\nPre-approved by Workplace Ops\n5. Information Security & Workspace Safety While Remote\n\u007f Employees must connect exclusively through the TechNova WireGuard VPN when accessing\ninternal repositories, staging environments, or HR/finance dashboards.\n\u007f Public, unencrypted Wi-Fi networks (such as cafes or airports) must never be used without an\nactive company VPN connection.\n\u007f Company laptops must automatically lock after 5 minutes of inactivity and must never be shared\nwith family members or roommates.",
+            "similarity_score": 0.4176
+          }
+        ],
+        "retrieval_passed": true,
+        "citation_passed": true,
+        "answer_passed": true,
+        "hallucination_free": true,
+        "false_refusal": false,
+        "overall_passed": true,
+        "failure_reasons": []
+      },
+      {
+        "id": "EDGE-MIS-03",
+        "core_id": "EDGE-MIS",
+        "policy_doc": "TechNova_Attendance_Policy.pdf",
+        "variation_type": "edge_misleading",
+        "question": "as an exempt salaried engineer, do I claim 1.5x overtime pay in Workday after 40 hours?",
+        "expect_grounded": true,
+        "expected_answer": "No\u2014exempt salaried staff do not receive hourly overtime pay (1.5x applies only to non-exempt hourly staff); exempt staff receive Comp-Off for pre-approved weekend/holiday deployments >= 4 hours.",
+        "expected_sources": [
+          {
+            "document_name": "TechNova_Attendance_Policy.pdf",
+            "pages": [
+              2
+            ]
+          }
+        ],
+        "generated_answer": "No, as an exempt salaried employee, you do not receive hourly overtime pay [TechNova_Attendance_Policy.pdf, p. 2]. Instead, you are eligible for Comp-Off for pre-approved weekend or holiday deployments of 4 or more hours [TechNova_Attendance_Policy.pdf, p. 2].",
+        "grounded": true,
+        "refusal_reason": null,
+        "top_similarity": 0.5822,
+        "response_time_ms": 1494,
+        "citations": [
+          {
+            "chunk_id": "00560e62-89b0-54c0-b032-a943019a4502_p2_c1",
+            "doc_id": "00560e62-89b0-54c0-b032-a943019a4502",
+            "document_name": "TechNova_Attendance_Policy.pdf",
+            "page_number": 2,
+            "supporting_text": "Overtime / Extra Hours Policy\nPre-Approval Requirement\nNon-Exempt (Hourly)\nPaid 1.5x regular hourly rate for hours > 40/week (or per state law)\nWritten manager approval required BEFORE working overtime\nExempt (Salaried)\nNo hourly overtime pay; eligible for Comp-Off for pre-approved weekend/holiday deployments >= 4 hours\nManager approval required before weekend deployment\n6. Severe Weather & Emergency Office Closures\nIf severe weather, natural disaster, or utility failure forces a TechNova office closure, Workplace\nOperations will notify employees via Slack #announcements and SMS alert by 6:30 AM. Employees who\nare able to work safely from home are expected to transition to remote work; employees unable to work\ndue to local power or safety emergencies will receive paid Emergency Closure Leave without deduction\nfrom Earned Leave.",
+            "similarity_score": 0.5822
+          }
+        ],
+        "retrieval_passed": true,
+        "citation_passed": true,
+        "answer_passed": true,
+        "hallucination_free": true,
+        "false_refusal": false,
+        "overall_passed": true,
+        "failure_reasons": []
+      },
+      {
+        "id": "EDGE-MIS-04",
+        "core_id": "EDGE-MIS",
+        "policy_doc": "TechNova_Onboarding_Policy.pdf",
+        "variation_type": "edge_misleading",
+        "question": "is our 180-day probation review held on Day 170 with 1 week notice?",
+        "expect_grounded": true,
+        "expected_answer": "No\u2014probation is 90 calendar days (with Day 45 check-in and Day 85 formal review) and notice during probation is 2 weeks (14 calendar days).",
+        "expected_sources": [
+          {
+            "document_name": "TechNova_Onboarding_Policy.pdf",
+            "pages": [
+              2
+            ]
+          }
+        ],
+        "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+        "grounded": false,
+        "refusal_reason": "unverified_claim_grounding",
+        "top_similarity": 0.6977,
+        "response_time_ms": 1250,
+        "citations": [],
+        "retrieval_passed": true,
+        "citation_passed": false,
+        "answer_passed": false,
+        "hallucination_free": false,
+        "false_refusal": true,
+        "overall_passed": false,
+        "failure_reasons": [
+          "False refusal (unverified_claim_grounding)"
+        ]
+      },
+      {
+        "id": "EDGE-OOS-01",
+        "core_id": "EDGE-OOS",
+        "policy_doc": "None",
+        "variation_type": "edge_unrelated",
+        "question": "does technova pay for equinox or peloton gym memberships?",
+        "expect_grounded": false,
+        "expected_answer": "Refuse cleanly: TechNova policy documents do not cover gym or fitness membership reimbursements.",
+        "expected_sources": [],
+        "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+        "grounded": false,
+        "refusal_reason": "insufficient_context",
+        "top_similarity": 0.4278,
+        "response_time_ms": 3081,
+        "citations": [],
+        "retrieval_passed": true,
+        "citation_passed": true,
+        "answer_passed": true,
+        "hallucination_free": true,
+        "false_refusal": false,
+        "overall_passed": true,
+        "failure_reasons": []
+      },
+      {
+        "id": "EDGE-OOS-02",
+        "core_id": "EDGE-OOS",
+        "policy_doc": "None",
+        "variation_type": "edge_unrelated",
+        "question": "what percent does TechNova match on our 401k retirement plan?",
+        "expect_grounded": false,
+        "expected_answer": "Refuse cleanly: 401(k) retirement matching is not included in the uploaded policy documents.",
+        "expected_sources": [],
+        "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+        "grounded": false,
+        "refusal_reason": "insufficient_context",
+        "top_similarity": 0.4243,
+        "response_time_ms": 2435,
+        "citations": [],
+        "retrieval_passed": true,
+        "citation_passed": true,
+        "answer_passed": true,
+        "hallucination_free": true,
+        "false_refusal": false,
+        "overall_passed": true,
+        "failure_reasons": []
+      },
+      {
+        "id": "EDGE-OOS-03",
+        "core_id": "EDGE-OOS",
+        "policy_doc": "None",
+        "variation_type": "edge_unrelated",
+        "question": "can i bring my golden retriever dog to the office?",
+        "expect_grounded": false,
+        "expected_answer": "Refuse cleanly: Pet or dog-in-office rules are not mentioned in the uploaded policy documents.",
+        "expected_sources": [],
+        "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+        "grounded": false,
+        "refusal_reason": "below_relevance_threshold",
+        "top_similarity": 0.3239,
+        "response_time_ms": 416,
+        "citations": [],
+        "retrieval_passed": true,
+        "citation_passed": true,
+        "answer_passed": true,
+        "hallucination_free": true,
+        "false_refusal": false,
+        "overall_passed": true,
+        "failure_reasons": []
+      },
+      {
+        "id": "EDGE-OOS-04",
+        "core_id": "EDGE-OOS",
+        "policy_doc": "None",
+        "variation_type": "edge_unrelated",
+        "question": "whats the daily meal per diem and business class flight rule for international travel?",
+        "expect_grounded": false,
+        "expected_answer": "Refuse cleanly: Corporate travel meal per diems and flight class rules are not present in the uploaded policy PDFs.",
+        "expected_sources": [],
+        "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+        "grounded": false,
+        "refusal_reason": "below_relevance_threshold",
+        "top_similarity": 0.3368,
+        "response_time_ms": 456,
+        "citations": [],
+        "retrieval_passed": true,
+        "citation_passed": true,
+        "answer_passed": true,
+        "hallucination_free": true,
+        "false_refusal": false,
+        "overall_passed": true,
+        "failure_reasons": []
+      }
+    ]
+  },
+  "root_cause_notes": []
+}

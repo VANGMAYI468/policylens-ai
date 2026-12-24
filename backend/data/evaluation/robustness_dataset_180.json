@@ -1,0 +1,5696 @@
+{
+  "version": "stage-6a1-v1",
+  "core_groups": 30,
+  "paraphrase_questions_count": 180,
+  "edge_cases_count": 12,
+  "paraphrase_questions": [
+    {
+      "id": "CORE-01_CANONICAL",
+      "core_id": "CORE-01",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Earned Leave annual days & accrual rate",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "How many days of Earned Leave do full-time employees receive per year and at what monthly rate does it accrue?",
+      "expect_grounded": true,
+      "expected_answer": "Full-time employees receive 20 working days of Earned / Annual Leave per year, accruing at 1.67 days per completed month.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "20"
+        ],
+        [
+          "1.67"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-01_SYNONYM",
+      "core_id": "CORE-01",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Earned Leave annual days & accrual rate",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the annual PTO allocation and monthly accumulation rate for regular staff?",
+      "expect_grounded": true,
+      "expected_answer": "Full-time employees receive 20 working days of Earned / Annual Leave per year, accruing at 1.67 days per completed month.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "20"
+        ],
+        [
+          "1.67"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-01_INFORMAL",
+      "core_id": "CORE-01",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Earned Leave annual days & accrual rate",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "hey quick question how much vacay time do we get each year and how fast does it stack up monthly?",
+      "expect_grounded": true,
+      "expected_answer": "Full-time employees receive 20 working days of Earned / Annual Leave per year, accruing at 1.67 days per completed month.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "20"
+        ],
+        [
+          "1.67"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-01_TYPO",
+      "core_id": "CORE-01",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Earned Leave annual days & accrual rate",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "how mny ernd leav days do ful time emplyees get per yr and monthly acrual rate?",
+      "expect_grounded": true,
+      "expected_answer": "Full-time employees receive 20 working days of Earned / Annual Leave per year, accruing at 1.67 days per completed month.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "20"
+        ],
+        [
+          "1.67"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-01_INCOMPLETE",
+      "core_id": "CORE-01",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Earned Leave annual days & accrual rate",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "annual earned leave days and monthly accrual rate?",
+      "expect_grounded": true,
+      "expected_answer": "Full-time employees receive 20 working days of Earned / Annual Leave per year, accruing at 1.67 days per completed month.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "20"
+        ],
+        [
+          "1.67"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-01_INDIRECT_SCENARIO",
+      "core_id": "CORE-01",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Earned Leave annual days & accrual rate",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I just started full time this month and want to plan next year\u2014how many vacation days build up per month and over a full year?",
+      "expect_grounded": true,
+      "expected_answer": "Full-time employees receive 20 working days of Earned / Annual Leave per year, accruing at 1.67 days per completed month.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "20"
+        ],
+        [
+          "1.67"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-02_CANONICAL",
+      "core_id": "CORE-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Year-end carry-forward & resignation payout cap",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "How many unused Earned Leave days can be carried forward at year-end and how many are paid out upon resignation?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward up to 8 unused Earned Leave days on December 31 (excess expires), and up to 15 unused days are encashed upon voluntary resignation in good standing.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "8"
+        ],
+        [
+          "15"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-02_SYNONYM",
+      "core_id": "CORE-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Year-end carry-forward & resignation payout cap",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the rollover limit for annual PTO on December 31 and the maximum vacation encashment cap when leaving the company?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward up to 8 unused Earned Leave days on December 31 (excess expires), and up to 15 unused days are encashed upon voluntary resignation in good standing.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "8"
+        ],
+        [
+          "15"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-02_INFORMAL",
+      "core_id": "CORE-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Year-end carry-forward & resignation payout cap",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "if I leave TechNova or go into next year, how many PTO days roll over vs get cashed out?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward up to 8 unused Earned Leave days on December 31 (excess expires), and up to 15 unused days are encashed upon voluntary resignation in good standing.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "8"
+        ],
+        [
+          "15"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-02_TYPO",
+      "core_id": "CORE-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Year-end carry-forward & resignation payout cap",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "how mny unused vacaton days cary over dec 31 and max payout when resining?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward up to 8 unused Earned Leave days on December 31 (excess expires), and up to 15 unused days are encashed upon voluntary resignation in good standing.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "8"
+        ],
+        [
+          "15"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-02_INCOMPLETE",
+      "core_id": "CORE-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Year-end carry-forward & resignation payout cap",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "earned leave rollover limit and resignation cash out cap",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward up to 8 unused Earned Leave days on December 31 (excess expires), and up to 15 unused days are encashed upon voluntary resignation in good standing.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "8"
+        ],
+        [
+          "15"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-02_INDIRECT_SCENARIO",
+      "core_id": "CORE-02",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Year-end carry-forward & resignation payout cap",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I have 18 unused annual vacation days saved up\u2014how many move into January if I stay, and how many get paid in my final paycheck if I quit?",
+      "expect_grounded": true,
+      "expected_answer": "Employees may carry forward up to 8 unused Earned Leave days on December 31 (excess expires), and up to 15 unused days are encashed upon voluntary resignation in good standing.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "8"
+        ],
+        [
+          "15"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-03_CANONICAL",
+      "core_id": "CORE-03",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Sick leave medical certificate requirement",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "When is a doctor's medical certificate required for Sick Leave and how soon after returning must it be uploaded?",
+      "expect_grounded": true,
+      "expected_answer": "A licensed physician's medical certificate is required for sick absences of 3 or more consecutive business days and must be uploaded in the HR portal within 48 hours of returning to work.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "48"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-03_SYNONYM",
+      "core_id": "CORE-03",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Sick leave medical certificate requirement",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "After how many consecutive sick days must an employee submit physician documentation, and what is the upload deadline?",
+      "expect_grounded": true,
+      "expected_answer": "A licensed physician's medical certificate is required for sick absences of 3 or more consecutive business days and must be uploaded in the HR portal within 48 hours of returning to work.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "48"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-03_INFORMAL",
+      "core_id": "CORE-03",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Sick leave medical certificate requirement",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "when do i actually need to send in a doctors note after taking sick days and how long do i have?",
+      "expect_grounded": true,
+      "expected_answer": "A licensed physician's medical certificate is required for sick absences of 3 or more consecutive business days and must be uploaded in the HR portal within 48 hours of returning to work.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "48"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-03_TYPO",
+      "core_id": "CORE-03",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Sick leave medical certificate requirement",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "wen is doctrs medcal cert needed for sik leav and upload dedline?",
+      "expect_grounded": true,
+      "expected_answer": "A licensed physician's medical certificate is required for sick absences of 3 or more consecutive business days and must be uploaded in the HR portal within 48 hours of returning to work.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "48"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-03_INCOMPLETE",
+      "core_id": "CORE-03",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Sick leave medical certificate requirement",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "sick leave doctors note consecutive days upload deadline",
+      "expect_grounded": true,
+      "expected_answer": "A licensed physician's medical certificate is required for sick absences of 3 or more consecutive business days and must be uploaded in the HR portal within 48 hours of returning to work.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "48"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-03_INDIRECT_SCENARIO",
+      "core_id": "CORE-03",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Sick leave medical certificate requirement",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I caught the flu and missed Monday through Wednesday\u2014do I have to get a note from my doctor and when do I upload it to Workday?",
+      "expect_grounded": true,
+      "expected_answer": "A licensed physician's medical certificate is required for sick absences of 3 or more consecutive business days and must be uploaded in the HR portal within 48 hours of returning to work.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "48"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-04_CANONICAL",
+      "core_id": "CORE-04",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Paid Parental Leave duration & eligibility",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "How many weeks of paid Parental Leave do primary and secondary caregivers receive, and what tenure is required?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8 weeks for secondary caregivers after 6 months of continuous full-time service.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "16"
+        ],
+        [
+          "8"
+        ],
+        [
+          "6"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-04_SYNONYM",
+      "core_id": "CORE-04",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Paid Parental Leave duration & eligibility",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the paid maternity/paternity bonding leave length for primary vs. secondary parents and the minimum service requirement?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8 weeks for secondary caregivers after 6 months of continuous full-time service.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "16"
+        ],
+        [
+          "8"
+        ],
+        [
+          "6"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-04_INFORMAL",
+      "core_id": "CORE-04",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Paid Parental Leave duration & eligibility",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "how long do new moms and dads get off paid, and do you have to work here a certain amount of time first?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8 weeks for secondary caregivers after 6 months of continuous full-time service.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "16"
+        ],
+        [
+          "8"
+        ],
+        [
+          "6"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-04_TYPO",
+      "core_id": "CORE-04",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Paid Parental Leave duration & eligibility",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "how mny wks paid parntal leav primry vs secndry caregivr and tenure reqd?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8 weeks for secondary caregivers after 6 months of continuous full-time service.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "16"
+        ],
+        [
+          "8"
+        ],
+        [
+          "6"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-04_INCOMPLETE",
+      "core_id": "CORE-04",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Paid Parental Leave duration & eligibility",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "parental leave weeks primary secondary tenure",
+      "expect_grounded": true,
+      "expected_answer": "TechNova provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8 weeks for secondary caregivers after 6 months of continuous full-time service.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "16"
+        ],
+        [
+          "8"
+        ],
+        [
+          "6"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-04_INDIRECT_SCENARIO",
+      "core_id": "CORE-04",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Paid Parental Leave duration & eligibility",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "My partner and I are adopting a baby in four months, and by then I will have been here 7 months\u2014how many paid weeks are available for primary or secondary caregivers?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova provides 16 weeks of 100% paid Parental Leave for primary caregivers and 8 weeks for secondary caregivers after 6 months of continuous full-time service.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "16"
+        ],
+        [
+          "8"
+        ],
+        [
+          "6"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-05_CANONICAL",
+      "core_id": "CORE-05",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Bereavement leave entitlement",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "How many paid days of Bereavement Leave does TechNova provide for the passing of an immediate family member?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova provides up to 5 consecutive paid working days of Bereavement Leave for an immediate family member, plus up to 10 days of unpaid compassionate leave upon request.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-05_SYNONYM",
+      "core_id": "CORE-05",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Bereavement leave entitlement",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the paid compassionate time-off allowance following the death of a close relative?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova provides up to 5 consecutive paid working days of Bereavement Leave for an immediate family member, plus up to 10 days of unpaid compassionate leave upon request.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-05_INFORMAL",
+      "core_id": "CORE-05",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Bereavement leave entitlement",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "sorry to ask but how many paid days off do we get if an immediate family member passes away?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova provides up to 5 consecutive paid working days of Bereavement Leave for an immediate family member, plus up to 10 days of unpaid compassionate leave upon request.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-05_TYPO",
+      "core_id": "CORE-05",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Bereavement leave entitlement",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "how mny paid berevement leav days for imediate famly death?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova provides up to 5 consecutive paid working days of Bereavement Leave for an immediate family member, plus up to 10 days of unpaid compassionate leave upon request.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-05_INCOMPLETE",
+      "core_id": "CORE-05",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Bereavement leave entitlement",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "bereavement leave paid working days",
+      "expect_grounded": true,
+      "expected_answer": "TechNova provides up to 5 consecutive paid working days of Bereavement Leave for an immediate family member, plus up to 10 days of unpaid compassionate leave upon request.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-05_INDIRECT_SCENARIO",
+      "core_id": "CORE-05",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Bereavement leave entitlement",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "My grandfather passed away last night\u2014how many consecutive paid workdays can I take off right away?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova provides up to 5 consecutive paid working days of Bereavement Leave for an immediate family member, plus up to 10 days of unpaid compassionate leave upon request.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-06_CANONICAL",
+      "core_id": "CORE-06",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Annual fixed and floating holidays count",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "How many fixed company holidays and Floating Holidays does TechNova provide each calendar year?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova Solutions observes 10 designated fixed paid company holidays and grants 2 flexible Floating Holidays each calendar year.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "10"
+        ],
+        [
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-06_SYNONYM",
+      "core_id": "CORE-06",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Annual fixed and floating holidays count",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the total number of scheduled corporate holidays plus flexible personal holidays granted annually?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova Solutions observes 10 designated fixed paid company holidays and grants 2 flexible Floating Holidays each calendar year.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "10"
+        ],
+        [
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-06_INFORMAL",
+      "core_id": "CORE-06",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Annual fixed and floating holidays count",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "how many official company holidays and floating days do full timers get per year?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova Solutions observes 10 designated fixed paid company holidays and grants 2 flexible Floating Holidays each calendar year.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "10"
+        ],
+        [
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-06_TYPO",
+      "core_id": "CORE-06",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Annual fixed and floating holidays count",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "how mny fixd compny holdays and flotng holdays per yr?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova Solutions observes 10 designated fixed paid company holidays and grants 2 flexible Floating Holidays each calendar year.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "10"
+        ],
+        [
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-06_INCOMPLETE",
+      "core_id": "CORE-06",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Annual fixed and floating holidays count",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "fixed company holidays and floating holidays count",
+      "expect_grounded": true,
+      "expected_answer": "TechNova Solutions observes 10 designated fixed paid company holidays and grants 2 flexible Floating Holidays each calendar year.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "10"
+        ],
+        [
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-06_INDIRECT_SCENARIO",
+      "core_id": "CORE-06",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Annual fixed and floating holidays count",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I am planning out my 2026 calendar\u2014besides my PTO, how many fixed office-closed days and flexible floating days do I get?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova Solutions observes 10 designated fixed paid company holidays and grants 2 flexible Floating Holidays each calendar year.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "10"
+        ],
+        [
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-07_CANONICAL",
+      "core_id": "CORE-07",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Weekend holiday observance rule",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "What happens when a fixed company holiday falls on a Saturday or Sunday?",
+      "expect_grounded": true,
+      "expected_answer": "Company holidays falling on Saturday are observed on the preceding Friday, and holidays falling on Sunday are observed on the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "friday"
+        ],
+        [
+          "monday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-07_SYNONYM",
+      "core_id": "CORE-07",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Weekend holiday observance rule",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "How are weekend statutory holidays shifted onto weekdays under TechNova's observance policy?",
+      "expect_grounded": true,
+      "expected_answer": "Company holidays falling on Saturday are observed on the preceding Friday, and holidays falling on Sunday are observed on the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "friday"
+        ],
+        [
+          "monday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-07_INFORMAL",
+      "core_id": "CORE-07",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Weekend holiday observance rule",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "if a company holiday lands on the weekend do we get friday or monday off?",
+      "expect_grounded": true,
+      "expected_answer": "Company holidays falling on Saturday are observed on the preceding Friday, and holidays falling on Sunday are observed on the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "friday"
+        ],
+        [
+          "monday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-07_TYPO",
+      "core_id": "CORE-07",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Weekend holiday observance rule",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "wht hapens if compny holday falls on saturdy or sundy?",
+      "expect_grounded": true,
+      "expected_answer": "Company holidays falling on Saturday are observed on the preceding Friday, and holidays falling on Sunday are observed on the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "friday"
+        ],
+        [
+          "monday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-07_INCOMPLETE",
+      "core_id": "CORE-07",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Weekend holiday observance rule",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "holiday falls on Saturday or Sunday observed day",
+      "expect_grounded": true,
+      "expected_answer": "Company holidays falling on Saturday are observed on the preceding Friday, and holidays falling on Sunday are observed on the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "friday"
+        ],
+        [
+          "monday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-07_INDIRECT_SCENARIO",
+      "core_id": "CORE-07",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Weekend holiday observance rule",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "Since July 4, 2026 is a Saturday, do we get a day off in lieu, and what would happen if a holiday landed on a Sunday?",
+      "expect_grounded": true,
+      "expected_answer": "Company holidays falling on Saturday are observed on the preceding Friday, and holidays falling on Sunday are observed on the following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "friday"
+        ],
+        [
+          "monday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-08_CANONICAL",
+      "core_id": "CORE-08",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Floating holiday hire-date proration & notice",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "How are Floating Holidays prorated for mid-year new hires and how far in advance must they be requested?",
+      "expect_grounded": true,
+      "expected_answer": "Employees hired on/before June 30 get 2 Floating Holidays, those hired July 1\u2013October 31 get 1, and November 1+ hires wait until January 1; requests require 5 business days notice.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "july 1",
+          "october 31",
+          "1"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-08_SYNONYM",
+      "core_id": "CORE-08",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Floating holiday hire-date proration & notice",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the joining-date eligibility rule for flexible holidays and the advance request notice requirement?",
+      "expect_grounded": true,
+      "expected_answer": "Employees hired on/before June 30 get 2 Floating Holidays, those hired July 1\u2013October 31 get 1, and November 1+ hires wait until January 1; requests require 5 business days notice.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "july 1",
+          "october 31",
+          "1"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-08_INFORMAL",
+      "core_id": "CORE-08",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Floating holiday hire-date proration & notice",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "if someone joins partway through the year how many floating holidays do they get and when do they have to ask for it?",
+      "expect_grounded": true,
+      "expected_answer": "Employees hired on/before June 30 get 2 Floating Holidays, those hired July 1\u2013October 31 get 1, and November 1+ hires wait until January 1; requests require 5 business days notice.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "july 1",
+          "october 31",
+          "1"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-08_TYPO",
+      "core_id": "CORE-08",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Floating holiday hire-date proration & notice",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "flotng holday proratn new hires and advanc notice reqd?",
+      "expect_grounded": true,
+      "expected_answer": "Employees hired on/before June 30 get 2 Floating Holidays, those hired July 1\u2013October 31 get 1, and November 1+ hires wait until January 1; requests require 5 business days notice.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "july 1",
+          "october 31",
+          "1"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-08_INCOMPLETE",
+      "core_id": "CORE-08",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Floating holiday hire-date proration & notice",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "floating holiday hire date proration notice days",
+      "expect_grounded": true,
+      "expected_answer": "Employees hired on/before June 30 get 2 Floating Holidays, those hired July 1\u2013October 31 get 1, and November 1+ hires wait until January 1; requests require 5 business days notice.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "july 1",
+          "october 31",
+          "1"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-08_INDIRECT_SCENARIO",
+      "core_id": "CORE-08",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Floating holiday hire-date proration & notice",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I joined TechNova on August 15\u2014do I get 1 or 2 floating holidays this year, and how many days ahead do I request one?",
+      "expect_grounded": true,
+      "expected_answer": "Employees hired on/before June 30 get 2 Floating Holidays, those hired July 1\u2013October 31 get 1, and November 1+ hires wait until January 1; requests require 5 business days notice.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "july 1",
+          "october 31",
+          "1"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-09_CANONICAL",
+      "core_id": "CORE-09",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Winter Wellness Shutdown & skeleton team comp days",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "When is the year-end Winter Wellness Shutdown and until what date can skeleton-schedule teams use their compensatory days?",
+      "expect_grounded": true,
+      "expected_answer": "Winter Wellness Week runs December 26 through December 31; essential Cloud Reliability and Customer Support teams working then receive 1-for-1 compensatory days usable until March 31.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "december 26",
+          "26"
+        ],
+        [
+          "december 31",
+          "31"
+        ],
+        [
+          "march 31"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-09_SYNONYM",
+      "core_id": "CORE-09",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Winter Wellness Shutdown & skeleton team comp days",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What are the dates of the December shutdown week and the expiration deadline for 1-for-1 comp days earned by support/reliability staff?",
+      "expect_grounded": true,
+      "expected_answer": "Winter Wellness Week runs December 26 through December 31; essential Cloud Reliability and Customer Support teams working then receive 1-for-1 compensatory days usable until March 31.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "december 26",
+          "26"
+        ],
+        [
+          "december 31",
+          "31"
+        ],
+        [
+          "march 31"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-09_INFORMAL",
+      "core_id": "CORE-09",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Winter Wellness Shutdown & skeleton team comp days",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "when is the winter shutdown break and if support folks have to work it when do their makeup days expire?",
+      "expect_grounded": true,
+      "expected_answer": "Winter Wellness Week runs December 26 through December 31; essential Cloud Reliability and Customer Support teams working then receive 1-for-1 compensatory days usable until March 31.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "december 26",
+          "26"
+        ],
+        [
+          "december 31",
+          "31"
+        ],
+        [
+          "march 31"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-09_TYPO",
+      "core_id": "CORE-09",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Winter Wellness Shutdown & skeleton team comp days",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "wen is wintr welness shutdwn and skelton crew comp day expiry?",
+      "expect_grounded": true,
+      "expected_answer": "Winter Wellness Week runs December 26 through December 31; essential Cloud Reliability and Customer Support teams working then receive 1-for-1 compensatory days usable until March 31.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "december 26",
+          "26"
+        ],
+        [
+          "december 31",
+          "31"
+        ],
+        [
+          "march 31"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-09_INCOMPLETE",
+      "core_id": "CORE-09",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Winter Wellness Shutdown & skeleton team comp days",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "winter wellness shutdown dates comp day expiration",
+      "expect_grounded": true,
+      "expected_answer": "Winter Wellness Week runs December 26 through December 31; essential Cloud Reliability and Customer Support teams working then receive 1-for-1 compensatory days usable until March 31.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "december 26",
+          "26"
+        ],
+        [
+          "december 31",
+          "31"
+        ],
+        [
+          "march 31"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-09_INDIRECT_SCENARIO",
+      "core_id": "CORE-09",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Winter Wellness Shutdown & skeleton team comp days",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I am on Cloud Reliability rotating coverage during the last week of December\u2014what dates is everyone else off and by when must I use my 1-for-1 makeup days?",
+      "expect_grounded": true,
+      "expected_answer": "Winter Wellness Week runs December 26 through December 31; essential Cloud Reliability and Customer Support teams working then receive 1-for-1 compensatory days usable until March 31.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "december 26",
+          "26"
+        ],
+        [
+          "december 31",
+          "31"
+        ],
+        [
+          "march 31"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-10_CANONICAL",
+      "core_id": "CORE-10",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Holiday work premium pay & exempt incident comp-off",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "How are non-exempt hourly and exempt salaried employees compensated if they work or respond to incidents on a company holiday?",
+      "expect_grounded": true,
+      "expected_answer": "Non-exempt hourly staff working on a holiday receive 1.5x holiday premium pay, while exempt salaried staff on-call earn 1 full Compensatory Off day for 4 or more hours of active incident response.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "1.5"
+        ],
+        [
+          "4"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-10_SYNONYM",
+      "core_id": "CORE-10",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Holiday work premium pay & exempt incident comp-off",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the holiday overtime multiplier for hourly workers and the minimum incident-response hours needed for salaried comp-off?",
+      "expect_grounded": true,
+      "expected_answer": "Non-exempt hourly staff working on a holiday receive 1.5x holiday premium pay, while exempt salaried staff on-call earn 1 full Compensatory Off day for 4 or more hours of active incident response.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "1.5"
+        ],
+        [
+          "4"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-10_INFORMAL",
+      "core_id": "CORE-10",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Holiday work premium pay & exempt incident comp-off",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "what do hourly vs salaried folks get if they end up having to work on a company holiday?",
+      "expect_grounded": true,
+      "expected_answer": "Non-exempt hourly staff working on a holiday receive 1.5x holiday premium pay, while exempt salaried staff on-call earn 1 full Compensatory Off day for 4 or more hours of active incident response.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "1.5"
+        ],
+        [
+          "4"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-10_TYPO",
+      "core_id": "CORE-10",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Holiday work premium pay & exempt incident comp-off",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "holday work pay 1.5x non exmpt vs exmpt incient comp off hrs?",
+      "expect_grounded": true,
+      "expected_answer": "Non-exempt hourly staff working on a holiday receive 1.5x holiday premium pay, while exempt salaried staff on-call earn 1 full Compensatory Off day for 4 or more hours of active incident response.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "1.5"
+        ],
+        [
+          "4"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-10_INCOMPLETE",
+      "core_id": "CORE-10",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Holiday work premium pay & exempt incident comp-off",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "holiday work pay rate hourly vs salaried incident hours",
+      "expect_grounded": true,
+      "expected_answer": "Non-exempt hourly staff working on a holiday receive 1.5x holiday premium pay, while exempt salaried staff on-call earn 1 full Compensatory Off day for 4 or more hours of active incident response.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "1.5"
+        ],
+        [
+          "4"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-10_INDIRECT_SCENARIO",
+      "core_id": "CORE-10",
+      "policy_doc": "TechNova_Holiday_Policy.pdf",
+      "topic": "Holiday work premium pay & exempt incident comp-off",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I am a salaried engineer who spent 5 hours fixing a production outage on Thanksgiving\u2014do I qualify for a comp-off day, and what would an hourly worker get?",
+      "expect_grounded": true,
+      "expected_answer": "Non-exempt hourly staff working on a holiday receive 1.5x holiday premium pay, while exempt salaried staff on-call earn 1 full Compensatory Off day for 4 or more hours of active incident response.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Holiday_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "1.5"
+        ],
+        [
+          "4"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-11_CANONICAL",
+      "core_id": "CORE-11",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Hybrid 3-2 anchor days & WFH eligibility",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "Which days are mandatory in-office anchor days under the Hybrid 3-2 model and when are new hires eligible?",
+      "expect_grounded": true,
+      "expected_answer": "Under the Hybrid 3-2 model, employees work on-site at least 3 days per week with Tuesday, Wednesday, and Thursday as mandatory anchor days, after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "tuesday"
+        ],
+        [
+          "wednesday"
+        ],
+        [
+          "thursday"
+        ],
+        [
+          "30"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-11_SYNONYM",
+      "core_id": "CORE-11",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Hybrid 3-2 anchor days & WFH eligibility",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What are the required on-site weekdays for hybrid employees and after how many days of tenure does remote work start?",
+      "expect_grounded": true,
+      "expected_answer": "Under the Hybrid 3-2 model, employees work on-site at least 3 days per week with Tuesday, Wednesday, and Thursday as mandatory anchor days, after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "tuesday"
+        ],
+        [
+          "wednesday"
+        ],
+        [
+          "thursday"
+        ],
+        [
+          "30"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-11_INFORMAL",
+      "core_id": "CORE-11",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Hybrid 3-2 anchor days & WFH eligibility",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "which days do we actually have to come into the office and can brand new hires wfh right away?",
+      "expect_grounded": true,
+      "expected_answer": "Under the Hybrid 3-2 model, employees work on-site at least 3 days per week with Tuesday, Wednesday, and Thursday as mandatory anchor days, after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "tuesday"
+        ],
+        [
+          "wednesday"
+        ],
+        [
+          "thursday"
+        ],
+        [
+          "30"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-11_TYPO",
+      "core_id": "CORE-11",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Hybrid 3-2 anchor days & WFH eligibility",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "whch days r mandtry in ofice anchr days and wen r new hires elgible?",
+      "expect_grounded": true,
+      "expected_answer": "Under the Hybrid 3-2 model, employees work on-site at least 3 days per week with Tuesday, Wednesday, and Thursday as mandatory anchor days, after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "tuesday"
+        ],
+        [
+          "wednesday"
+        ],
+        [
+          "thursday"
+        ],
+        [
+          "30"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-11_INCOMPLETE",
+      "core_id": "CORE-11",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Hybrid 3-2 anchor days & WFH eligibility",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "hybrid 3-2 anchor days new hire eligibility",
+      "expect_grounded": true,
+      "expected_answer": "Under the Hybrid 3-2 model, employees work on-site at least 3 days per week with Tuesday, Wednesday, and Thursday as mandatory anchor days, after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "tuesday"
+        ],
+        [
+          "wednesday"
+        ],
+        [
+          "thursday"
+        ],
+        [
+          "30"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-11_INDIRECT_SCENARIO",
+      "core_id": "CORE-11",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Hybrid 3-2 anchor days & WFH eligibility",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I joined two weeks ago and want to work from home on Mondays and Fridays\u2014can I start right now and which days must I be at the office?",
+      "expect_grounded": true,
+      "expected_answer": "Under the Hybrid 3-2 model, employees work on-site at least 3 days per week with Tuesday, Wednesday, and Thursday as mandatory anchor days, after completing 30 days of onboarding.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "tuesday"
+        ],
+        [
+          "wednesday"
+        ],
+        [
+          "thursday"
+        ],
+        [
+          "30"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-12_CANONICAL",
+      "core_id": "CORE-12",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Home office stipend & monthly internet reimbursement",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "What are the dollar limits for the Home Office Ergonomics Stipend and monthly High-Speed Internet Reimbursement?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova reimburses up to $600 one-time for home office ergonomics (after 30 days) and up to $65 per month for high-speed internet via Expensify (plus $350 chair refresh every 3 years).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "600"
+        ],
+        [
+          "65"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-12_SYNONYM",
+      "core_id": "CORE-12",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Home office stipend & monthly internet reimbursement",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "How much can employees expense for setting up a home desk and for recurring monthly Wi-Fi bills?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova reimburses up to $600 one-time for home office ergonomics (after 30 days) and up to $65 per month for high-speed internet via Expensify (plus $350 chair refresh every 3 years).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "600"
+        ],
+        [
+          "65"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-12_INFORMAL",
+      "core_id": "CORE-12",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Home office stipend & monthly internet reimbursement",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "how much cash do we get for desk setup and monthly internet bill?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova reimburses up to $600 one-time for home office ergonomics (after 30 days) and up to $65 per month for high-speed internet via Expensify (plus $350 chair refresh every 3 years).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "600"
+        ],
+        [
+          "65"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-12_TYPO",
+      "core_id": "CORE-12",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Home office stipend & monthly internet reimbursement",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "hom ofice ergonomcs stipnd amnt and mnthly intrnet reimbursmnt?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova reimburses up to $600 one-time for home office ergonomics (after 30 days) and up to $65 per month for high-speed internet via Expensify (plus $350 chair refresh every 3 years).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "600"
+        ],
+        [
+          "65"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-12_INCOMPLETE",
+      "core_id": "CORE-12",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Home office stipend & monthly internet reimbursement",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "home office stipend and monthly internet amount",
+      "expect_grounded": true,
+      "expected_answer": "TechNova reimburses up to $600 one-time for home office ergonomics (after 30 days) and up to $65 per month for high-speed internet via Expensify (plus $350 chair refresh every 3 years).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "600"
+        ],
+        [
+          "65"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-12_INDIRECT_SCENARIO",
+      "core_id": "CORE-12",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Home office stipend & monthly internet reimbursement",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I want to buy a standing desk and submit my monthly fiber Wi-Fi invoice in Expensify\u2014what are the maximum dollar caps?",
+      "expect_grounded": true,
+      "expected_answer": "TechNova reimburses up to $600 one-time for home office ergonomics (after 30 days) and up to $65 per month for high-speed internet via Expensify (plus $350 chair refresh every 3 years).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "600"
+        ],
+        [
+          "65"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-13_CANONICAL",
+      "core_id": "CORE-13",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Remote VPN, auto-lock & security rules",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "What VPN client and screen auto-lock timeout are required when working remotely?",
+      "expect_grounded": true,
+      "expected_answer": "Remote employees must use the TechNova WireGuard VPN for internal systems and public Wi-Fi, laptops must auto-lock after 5 minutes of inactivity, and confidential data must not be printed at home.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "wireguard",
+          "vpn"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-13_SYNONYM",
+      "core_id": "CORE-13",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Remote VPN, auto-lock & security rules",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "Which virtual private network must staff connect through off-site and how many minutes before laptop screen lock engages?",
+      "expect_grounded": true,
+      "expected_answer": "Remote employees must use the TechNova WireGuard VPN for internal systems and public Wi-Fi, laptops must auto-lock after 5 minutes of inactivity, and confidential data must not be printed at home.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "wireguard",
+          "vpn"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-13_INFORMAL",
+      "core_id": "CORE-13",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Remote VPN, auto-lock & security rules",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "what vpn do we use from home and how many mins before the laptop locks?",
+      "expect_grounded": true,
+      "expected_answer": "Remote employees must use the TechNova WireGuard VPN for internal systems and public Wi-Fi, laptops must auto-lock after 5 minutes of inactivity, and confidential data must not be printed at home.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "wireguard",
+          "vpn"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-13_TYPO",
+      "core_id": "CORE-13",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Remote VPN, auto-lock & security rules",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "wht vpn client and lapotp auto lok timeot reqd remote?",
+      "expect_grounded": true,
+      "expected_answer": "Remote employees must use the TechNova WireGuard VPN for internal systems and public Wi-Fi, laptops must auto-lock after 5 minutes of inactivity, and confidential data must not be printed at home.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "wireguard",
+          "vpn"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-13_INCOMPLETE",
+      "core_id": "CORE-13",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Remote VPN, auto-lock & security rules",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "remote VPN name laptop auto lock minutes",
+      "expect_grounded": true,
+      "expected_answer": "Remote employees must use the TechNova WireGuard VPN for internal systems and public Wi-Fi, laptops must auto-lock after 5 minutes of inactivity, and confidential data must not be printed at home.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "wireguard",
+          "vpn"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-13_INDIRECT_SCENARIO",
+      "core_id": "CORE-13",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Remote VPN, auto-lock & security rules",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I am working at a coffee shop Wi-Fi today and stepping away for coffee\u2014which VPN must be active and after how many minutes should my laptop lock?",
+      "expect_grounded": true,
+      "expected_answer": "Remote employees must use the TechNova WireGuard VPN for internal systems and public Wi-Fi, laptops must auto-lock after 5 minutes of inactivity, and confidential data must not be printed at home.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "wireguard",
+          "vpn"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-14_CANONICAL",
+      "core_id": "CORE-14",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Work From Anywhere temporary remote benefit",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "How many days per year are allowed under Work From Anywhere, what tenure is needed, and how early must requests be submitted?",
+      "expect_grounded": true,
+      "expected_answer": "After 6 months of tenure, employees can apply for up to 20 business days per year of Work From Anywhere, submitted in Workday at least 14 calendar days in advance.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "20"
+        ],
+        [
+          "6"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-14_SYNONYM",
+      "core_id": "CORE-14",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Work From Anywhere temporary remote benefit",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the annual cap, minimum service requirement, and advance-notice window for temporary remote travel work?",
+      "expect_grounded": true,
+      "expected_answer": "After 6 months of tenure, employees can apply for up to 20 business days per year of Work From Anywhere, submitted in Workday at least 14 calendar days in advance.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "20"
+        ],
+        [
+          "6"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-14_INFORMAL",
+      "core_id": "CORE-14",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Work From Anywhere temporary remote benefit",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "how long can we work from another city or country each year and how early do i need to put it in workday?",
+      "expect_grounded": true,
+      "expected_answer": "After 6 months of tenure, employees can apply for up to 20 business days per year of Work From Anywhere, submitted in Workday at least 14 calendar days in advance.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "20"
+        ],
+        [
+          "6"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-14_TYPO",
+      "core_id": "CORE-14",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Work From Anywhere temporary remote benefit",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "wrk from anywhre days cap tenur reqd and advnc notice workday?",
+      "expect_grounded": true,
+      "expected_answer": "After 6 months of tenure, employees can apply for up to 20 business days per year of Work From Anywhere, submitted in Workday at least 14 calendar days in advance.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "20"
+        ],
+        [
+          "6"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-14_INCOMPLETE",
+      "core_id": "CORE-14",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Work From Anywhere temporary remote benefit",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "work from anywhere business days tenure advance notice",
+      "expect_grounded": true,
+      "expected_answer": "After 6 months of tenure, employees can apply for up to 20 business days per year of Work From Anywhere, submitted in Workday at least 14 calendar days in advance.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "20"
+        ],
+        [
+          "6"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-14_INDIRECT_SCENARIO",
+      "core_id": "CORE-14",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Work From Anywhere temporary remote benefit",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I have been at TechNova for 8 months and want to spend next month working from my parents' city\u2014how many business days can I do that and how far ahead do I apply?",
+      "expect_grounded": true,
+      "expected_answer": "After 6 months of tenure, employees can apply for up to 20 business days per year of Work From Anywhere, submitted in Workday at least 14 calendar days in advance.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "20"
+        ],
+        [
+          "6"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-15_CANONICAL",
+      "core_id": "CORE-15",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Fully remote exception & PIP on-site rule",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "Who must approve fully remote exceptions and how many days on-site may be required for someone on a PIP?",
+      "expect_grounded": true,
+      "expected_answer": "Fully remote status requires explicit offer letter terms or written approval by the Department VP and Chief People Officer, while employees on an active PIP may be required on-site 5 days per week.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "vp",
+          "chief people officer"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-15_SYNONYM",
+      "core_id": "CORE-15",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Fully remote exception & PIP on-site rule",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "Which executives authorize permanent remote arrangements and what is the weekly office attendance rule during a Performance Improvement Plan?",
+      "expect_grounded": true,
+      "expected_answer": "Fully remote status requires explicit offer letter terms or written approval by the Department VP and Chief People Officer, while employees on an active PIP may be required on-site 5 days per week.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "vp",
+          "chief people officer"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-15_INFORMAL",
+      "core_id": "CORE-15",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Fully remote exception & PIP on-site rule",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "who signs off if someone wants to be 100% remote and what happens to wfh if you are put on a PIP?",
+      "expect_grounded": true,
+      "expected_answer": "Fully remote status requires explicit offer letter terms or written approval by the Department VP and Chief People Officer, while employees on an active PIP may be required on-site 5 days per week.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "vp",
+          "chief people officer"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-15_TYPO",
+      "core_id": "CORE-15",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Fully remote exception & PIP on-site rule",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "who aproves fuly remte excepton and PIP onsite days?",
+      "expect_grounded": true,
+      "expected_answer": "Fully remote status requires explicit offer letter terms or written approval by the Department VP and Chief People Officer, while employees on an active PIP may be required on-site 5 days per week.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "vp",
+          "chief people officer"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-15_INCOMPLETE",
+      "core_id": "CORE-15",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Fully remote exception & PIP on-site rule",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "fully remote approval VP CPO and PIP in-office days",
+      "expect_grounded": true,
+      "expected_answer": "Fully remote status requires explicit offer letter terms or written approval by the Department VP and Chief People Officer, while employees on an active PIP may be required on-site 5 days per week.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "vp",
+          "chief people officer"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-15_INDIRECT_SCENARIO",
+      "core_id": "CORE-15",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Fully remote exception & PIP on-site rule",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "An engineer without a remote offer wants permanent remote work, and another teammate is on a PIP\u2014who approves remote exceptions and can PIP staff work hybrid?",
+      "expect_grounded": true,
+      "expected_answer": "Fully remote status requires explicit offer letter terms or written approval by the Department VP and Chief People Officer, while employees on an active PIP may be required on-site 5 days per week.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "vp",
+          "chief people officer"
+        ],
+        [
+          "5"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-16_CANONICAL",
+      "core_id": "CORE-16",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Onboarding Buddy pairing duration & check-ins",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "How long does the Onboarding Buddy pairing last and how often does the Buddy check in during the first month?",
+      "expect_grounded": true,
+      "expected_answer": "New hires are paired with a peer Onboarding Buddy for their first 60 days, checking in twice per week during the first month as an informal cultural guide.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "60"
+        ],
+        [
+          "twice",
+          "two",
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-16_SYNONYM",
+      "core_id": "CORE-16",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Onboarding Buddy pairing duration & check-ins",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the duration of peer buddy mentorship for new joiners and the expected check-in cadence in Month 1?",
+      "expect_grounded": true,
+      "expected_answer": "New hires are paired with a peer Onboarding Buddy for their first 60 days, checking in twice per week during the first month as an informal cultural guide.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "60"
+        ],
+        [
+          "twice",
+          "two",
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-16_INFORMAL",
+      "core_id": "CORE-16",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Onboarding Buddy pairing duration & check-ins",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "how long do new hires keep their onboarding buddy and how often do they meet at first?",
+      "expect_grounded": true,
+      "expected_answer": "New hires are paired with a peer Onboarding Buddy for their first 60 days, checking in twice per week during the first month as an informal cultural guide.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "60"
+        ],
+        [
+          "twice",
+          "two",
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-16_TYPO",
+      "core_id": "CORE-16",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Onboarding Buddy pairing duration & check-ins",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "how lng is onbordng budy pairng and check in freqncy 1st month?",
+      "expect_grounded": true,
+      "expected_answer": "New hires are paired with a peer Onboarding Buddy for their first 60 days, checking in twice per week during the first month as an informal cultural guide.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "60"
+        ],
+        [
+          "twice",
+          "two",
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-16_INCOMPLETE",
+      "core_id": "CORE-16",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Onboarding Buddy pairing duration & check-ins",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "onboarding buddy duration first month check ins",
+      "expect_grounded": true,
+      "expected_answer": "New hires are paired with a peer Onboarding Buddy for their first 60 days, checking in twice per week during the first month as an informal cultural guide.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "60"
+        ],
+        [
+          "twice",
+          "two",
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-16_INDIRECT_SCENARIO",
+      "core_id": "CORE-16",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Onboarding Buddy pairing duration & check-ins",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I was just assigned as an Onboarding Buddy for a new developer\u2014how many days am I paired with them and how often should we catch up this first month?",
+      "expect_grounded": true,
+      "expected_answer": "New hires are paired with a peer Onboarding Buddy for their first 60 days, checking in twice per week during the first month as an informal cultural guide.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "60"
+        ],
+        [
+          "twice",
+          "two",
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-17_CANONICAL",
+      "core_id": "CORE-17",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Mandatory compliance training deadline & escalation",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "Within how many days must new hires finish mandatory compliance training and when does overdue escalation occur?",
+      "expect_grounded": true,
+      "expected_answer": "New hires must complete 4 mandatory compliance modules within 14 calendar days of their start date; missing the 21-day mark escalates to their manager and pauses travel/equipment upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "14"
+        ],
+        [
+          "21"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-17_SYNONYM",
+      "core_id": "CORE-17",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Mandatory compliance training deadline & escalation",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the completion deadline for required onboarding compliance courses and the threshold day for manager escalation?",
+      "expect_grounded": true,
+      "expected_answer": "New hires must complete 4 mandatory compliance modules within 14 calendar days of their start date; missing the 21-day mark escalates to their manager and pauses travel/equipment upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "14"
+        ],
+        [
+          "21"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-17_INFORMAL",
+      "core_id": "CORE-17",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Mandatory compliance training deadline & escalation",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "how fast do new hires have to finish those compliance modules and what happens if you blow past the deadline?",
+      "expect_grounded": true,
+      "expected_answer": "New hires must complete 4 mandatory compliance modules within 14 calendar days of their start date; missing the 21-day mark escalates to their manager and pauses travel/equipment upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "14"
+        ],
+        [
+          "21"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-17_TYPO",
+      "core_id": "CORE-17",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Mandatory compliance training deadline & escalation",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "mandtry complance trainng due days and escalatn day?",
+      "expect_grounded": true,
+      "expected_answer": "New hires must complete 4 mandatory compliance modules within 14 calendar days of their start date; missing the 21-day mark escalates to their manager and pauses travel/equipment upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "14"
+        ],
+        [
+          "21"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-17_INCOMPLETE",
+      "core_id": "CORE-17",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Mandatory compliance training deadline & escalation",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "mandatory compliance training deadline escalation days",
+      "expect_grounded": true,
+      "expected_answer": "New hires must complete 4 mandatory compliance modules within 14 calendar days of their start date; missing the 21-day mark escalates to their manager and pauses travel/equipment upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "14"
+        ],
+        [
+          "21"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-17_INDIRECT_SCENARIO",
+      "core_id": "CORE-17",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Mandatory compliance training deadline & escalation",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I started 16 days ago and haven't finished my SOC 2 and Phishing courses yet\u2014was the due date already passed and on what day does it notify my manager?",
+      "expect_grounded": true,
+      "expected_answer": "New hires must complete 4 mandatory compliance modules within 14 calendar days of their start date; missing the 21-day mark escalates to their manager and pauses travel/equipment upgrades.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "14"
+        ],
+        [
+          "21"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-18_CANONICAL",
+      "core_id": "CORE-18",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "90-day probation checkpoints & outcomes",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "How long is the probationary period and on which days do the milestone check-in and formal probation review happen?",
+      "expect_grounded": true,
+      "expected_answer": "New hires undergo a 90-calendar-day probation with a Day 45 check-in and formal Probation Review by Day 85, ending in confirmation, a 30-day extension, or separation.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "90"
+        ],
+        [
+          "45"
+        ],
+        [
+          "85"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-18_SYNONYM",
+      "core_id": "CORE-18",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "90-day probation checkpoints & outcomes",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the duration of new-hire probation along with the scheduled mid-point check-in and written evaluation days?",
+      "expect_grounded": true,
+      "expected_answer": "New hires undergo a 90-calendar-day probation with a Day 45 check-in and formal Probation Review by Day 85, ending in confirmation, a 30-day extension, or separation.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "90"
+        ],
+        [
+          "45"
+        ],
+        [
+          "85"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-18_INFORMAL",
+      "core_id": "CORE-18",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "90-day probation checkpoints & outcomes",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "how long is probation at technova and when do managers do the check in and final review?",
+      "expect_grounded": true,
+      "expected_answer": "New hires undergo a 90-calendar-day probation with a Day 45 check-in and formal Probation Review by Day 85, ending in confirmation, a 30-day extension, or separation.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "90"
+        ],
+        [
+          "45"
+        ],
+        [
+          "85"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-18_TYPO",
+      "core_id": "CORE-18",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "90-day probation checkpoints & outcomes",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "how lng is probatn period and wht days r check in & revw?",
+      "expect_grounded": true,
+      "expected_answer": "New hires undergo a 90-calendar-day probation with a Day 45 check-in and formal Probation Review by Day 85, ending in confirmation, a 30-day extension, or separation.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "90"
+        ],
+        [
+          "45"
+        ],
+        [
+          "85"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-18_INCOMPLETE",
+      "core_id": "CORE-18",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "90-day probation checkpoints & outcomes",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "probation period days milestone check in and review day",
+      "expect_grounded": true,
+      "expected_answer": "New hires undergo a 90-calendar-day probation with a Day 45 check-in and formal Probation Review by Day 85, ending in confirmation, a 30-day extension, or separation.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "90"
+        ],
+        [
+          "45"
+        ],
+        [
+          "85"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-18_INDIRECT_SCENARIO",
+      "core_id": "CORE-18",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "90-day probation checkpoints & outcomes",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I am approaching my second month as a new hire\u2014when does my manager hold the informal milestone check-in and the formal review before my 90 days end?",
+      "expect_grounded": true,
+      "expected_answer": "New hires undergo a 90-calendar-day probation with a Day 45 check-in and formal Probation Review by Day 85, ending in confirmation, a 30-day extension, or separation.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "90"
+        ],
+        [
+          "45"
+        ],
+        [
+          "85"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-19_CANONICAL",
+      "core_id": "CORE-19",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Probation notice period",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "What is the notice period during the 90-day probationary period?",
+      "expect_grounded": true,
+      "expected_answer": "During the 90-day probationary period, the notice period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 weeks",
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-19_SYNONYM",
+      "core_id": "CORE-19",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Probation notice period",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "How much advance notice must be given by either employer or employee while still on probation?",
+      "expect_grounded": true,
+      "expected_answer": "During the 90-day probationary period, the notice period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 weeks",
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-19_INFORMAL",
+      "core_id": "CORE-19",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Probation notice period",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "if you resign during your 90 day probation how much notice do you gotta give?",
+      "expect_grounded": true,
+      "expected_answer": "During the 90-day probationary period, the notice period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 weeks",
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-19_TYPO",
+      "core_id": "CORE-19",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Probation notice period",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "notic perid durig 90 day probatn?",
+      "expect_grounded": true,
+      "expected_answer": "During the 90-day probationary period, the notice period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 weeks",
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-19_INCOMPLETE",
+      "core_id": "CORE-19",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Probation notice period",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "notice period during probation",
+      "expect_grounded": true,
+      "expected_answer": "During the 90-day probationary period, the notice period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 weeks",
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-19_INDIRECT_SCENARIO",
+      "core_id": "CORE-19",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Probation notice period",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I am only 6 weeks into my new role at TechNova and may need to relocate\u2014how many days notice applies while I am still in probation?",
+      "expect_grounded": true,
+      "expected_answer": "During the 90-day probationary period, the notice period is 2 weeks (14 calendar days) for either party.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 weeks",
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-20_CANONICAL",
+      "core_id": "CORE-20",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Phase 1 pre-boarding milestones",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "What activities are completed during Phase 1 Pre-Boarding before a new hire's start date?",
+      "expect_grounded": true,
+      "expected_answer": "Phase 1 (Pre-Boarding, Offer Sign to Day -1) covers background verification, IT laptop shipment, Workday profile creation, and Okta SSO provisioning.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "background"
+        ],
+        [
+          "laptop"
+        ],
+        [
+          "okta",
+          "workday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-20_SYNONYM",
+      "core_id": "CORE-20",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Phase 1 pre-boarding milestones",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "Which onboarding tasks happen between offer acceptance and Day -1?",
+      "expect_grounded": true,
+      "expected_answer": "Phase 1 (Pre-Boarding, Offer Sign to Day -1) covers background verification, IT laptop shipment, Workday profile creation, and Okta SSO provisioning.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "background"
+        ],
+        [
+          "laptop"
+        ],
+        [
+          "okta",
+          "workday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-20_INFORMAL",
+      "core_id": "CORE-20",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Phase 1 pre-boarding milestones",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "what stuff gets set up for a new hire before day 1 actually starts?",
+      "expect_grounded": true,
+      "expected_answer": "Phase 1 (Pre-Boarding, Offer Sign to Day -1) covers background verification, IT laptop shipment, Workday profile creation, and Okta SSO provisioning.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "background"
+        ],
+        [
+          "laptop"
+        ],
+        [
+          "okta",
+          "workday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-20_TYPO",
+      "core_id": "CORE-20",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Phase 1 pre-boarding milestones",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "wht hapens in phse 1 prebordng befor day 1?",
+      "expect_grounded": true,
+      "expected_answer": "Phase 1 (Pre-Boarding, Offer Sign to Day -1) covers background verification, IT laptop shipment, Workday profile creation, and Okta SSO provisioning.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "background"
+        ],
+        [
+          "laptop"
+        ],
+        [
+          "okta",
+          "workday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-20_INCOMPLETE",
+      "core_id": "CORE-20",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Phase 1 pre-boarding milestones",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "Phase 1 pre boarding milestones before Day 1",
+      "expect_grounded": true,
+      "expected_answer": "Phase 1 (Pre-Boarding, Offer Sign to Day -1) covers background verification, IT laptop shipment, Workday profile creation, and Okta SSO provisioning.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "background"
+        ],
+        [
+          "laptop"
+        ],
+        [
+          "okta",
+          "workday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-20_INDIRECT_SCENARIO",
+      "core_id": "CORE-20",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Phase 1 pre-boarding milestones",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "My candidate signed their offer yesterday and starts in two weeks\u2014what provisioning and shipments happen during Pre-Boarding before they log in?",
+      "expect_grounded": true,
+      "expected_answer": "Phase 1 (Pre-Boarding, Offer Sign to Day -1) covers background verification, IT laptop shipment, Workday profile creation, and Okta SSO provisioning.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "background"
+        ],
+        [
+          "laptop"
+        ],
+        [
+          "okta",
+          "workday"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-21_CANONICAL",
+      "core_id": "CORE-21",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Engineering laptop allocation & refresh cycle",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "What standard laptop, accessories, and refresh cycle are allocated to Engineering & Data Science employees?",
+      "expect_grounded": true,
+      "expected_answer": "Engineering & Data Science staff receive a 16-inch MacBook Pro (32 GB RAM, 1 TB SSD) or Linux ThinkPad, USB-C dock, 27-inch 4K monitor, and YubiKey 5C, refreshed every 36 months.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "32 gb",
+          "macbook pro",
+          "thinkpad"
+        ],
+        [
+          "36"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-21_SYNONYM",
+      "core_id": "CORE-21",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Engineering laptop allocation & refresh cycle",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What computing hardware package and replacement interval apply to software engineers and data scientists?",
+      "expect_grounded": true,
+      "expected_answer": "Engineering & Data Science staff receive a 16-inch MacBook Pro (32 GB RAM, 1 TB SSD) or Linux ThinkPad, USB-C dock, 27-inch 4K monitor, and YubiKey 5C, refreshed every 36 months.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "32 gb",
+          "macbook pro",
+          "thinkpad"
+        ],
+        [
+          "36"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-21_INFORMAL",
+      "core_id": "CORE-21",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Engineering laptop allocation & refresh cycle",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "what laptop setup do engineers get and how often can we upgrade it?",
+      "expect_grounded": true,
+      "expected_answer": "Engineering & Data Science staff receive a 16-inch MacBook Pro (32 GB RAM, 1 TB SSD) or Linux ThinkPad, USB-C dock, 27-inch 4K monitor, and YubiKey 5C, refreshed every 36 months.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "32 gb",
+          "macbook pro",
+          "thinkpad"
+        ],
+        [
+          "36"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-21_TYPO",
+      "core_id": "CORE-21",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Engineering laptop allocation & refresh cycle",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "engnring laptop specs accesories and refrsh cycl mnths?",
+      "expect_grounded": true,
+      "expected_answer": "Engineering & Data Science staff receive a 16-inch MacBook Pro (32 GB RAM, 1 TB SSD) or Linux ThinkPad, USB-C dock, 27-inch 4K monitor, and YubiKey 5C, refreshed every 36 months.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "32 gb",
+          "macbook pro",
+          "thinkpad"
+        ],
+        [
+          "36"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-21_INCOMPLETE",
+      "core_id": "CORE-21",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Engineering laptop allocation & refresh cycle",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "engineering laptop specs YubiKey refresh months",
+      "expect_grounded": true,
+      "expected_answer": "Engineering & Data Science staff receive a 16-inch MacBook Pro (32 GB RAM, 1 TB SSD) or Linux ThinkPad, USB-C dock, 27-inch 4K monitor, and YubiKey 5C, refreshed every 36 months.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "32 gb",
+          "macbook pro",
+          "thinkpad"
+        ],
+        [
+          "36"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-21_INDIRECT_SCENARIO",
+      "core_id": "CORE-21",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Engineering laptop allocation & refresh cycle",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I am joining as a Backend Engineer next week\u2014will I get a MacBook Pro or ThinkPad with a monitor and security key, and after how many months is it refreshed?",
+      "expect_grounded": true,
+      "expected_answer": "Engineering & Data Science staff receive a 16-inch MacBook Pro (32 GB RAM, 1 TB SSD) or Linux ThinkPad, USB-C dock, 27-inch 4K monitor, and YubiKey 5C, refreshed every 36 months.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "32 gb",
+          "macbook pro",
+          "thinkpad"
+        ],
+        [
+          "36"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-22_CANONICAL",
+      "core_id": "CORE-22",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Lost or stolen laptop / YubiKey reporting window",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "How quickly must a lost or stolen laptop or YubiKey be reported to IT & InfoSec, and what is the police report deadline for travel theft?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must report a lost or stolen laptop, phone, or YubiKey to Enterprise IT & InfoSec within 2 hours of discovery, and file a local police report within 24 hours for theft during travel.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 hours",
+          "2"
+        ],
+        [
+          "24"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-22_SYNONYM",
+      "core_id": "CORE-22",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Lost or stolen laptop / YubiKey reporting window",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What are the reporting timeframes for missing company hardware to security and local law enforcement when traveling?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must report a lost or stolen laptop, phone, or YubiKey to Enterprise IT & InfoSec within 2 hours of discovery, and file a local police report within 24 hours for theft during travel.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 hours",
+          "2"
+        ],
+        [
+          "24"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-22_INFORMAL",
+      "core_id": "CORE-22",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Lost or stolen laptop / YubiKey reporting window",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "omg someone stole my work laptop on a trip how fast do i have to tell IT and the police?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must report a lost or stolen laptop, phone, or YubiKey to Enterprise IT & InfoSec within 2 hours of discovery, and file a local police report within 24 hours for theft during travel.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 hours",
+          "2"
+        ],
+        [
+          "24"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-22_TYPO",
+      "core_id": "CORE-22",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Lost or stolen laptop / YubiKey reporting window",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "how qickly reprt lost stoln lapotp yubiky to infsec & polic reprt?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must report a lost or stolen laptop, phone, or YubiKey to Enterprise IT & InfoSec within 2 hours of discovery, and file a local police report within 24 hours for theft during travel.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 hours",
+          "2"
+        ],
+        [
+          "24"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-22_INCOMPLETE",
+      "core_id": "CORE-22",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Lost or stolen laptop / YubiKey reporting window",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "lost stolen laptop YubiKey IT report hours police report",
+      "expect_grounded": true,
+      "expected_answer": "Employees must report a lost or stolen laptop, phone, or YubiKey to Enterprise IT & InfoSec within 2 hours of discovery, and file a local police report within 24 hours for theft during travel.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 hours",
+          "2"
+        ],
+        [
+          "24"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-22_INDIRECT_SCENARIO",
+      "core_id": "CORE-22",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Lost or stolen laptop / YubiKey reporting window",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I left my backpack containing my company MacBook and YubiKey on an airport shuttle an hour ago\u2014how long do I have to alert InfoSec and file a police report?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must report a lost or stolen laptop, phone, or YubiKey to Enterprise IT & InfoSec within 2 hours of discovery, and file a local police report within 24 hours for theft during travel.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "2 hours",
+          "2"
+        ],
+        [
+          "24"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-23_CANONICAL",
+      "core_id": "CORE-23",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Accidental hardware damage cost",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "What happens if an employee accidentally damages their company laptop, such as a liquid spill or cracked screen?",
+      "expect_grounded": true,
+      "expected_answer": "Accidental hardware damage (like liquid spills or cracked screens) is repaired or replaced by IT at no cost for the first incident; repeated negligence within 12 months triggers department head review.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "no cost",
+          "free",
+          "first"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-23_SYNONYM",
+      "core_id": "CORE-23",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Accidental hardware damage cost",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "Who pays for accidental hardware repairs on the first incident and what happens if damage recurs within a year?",
+      "expect_grounded": true,
+      "expected_answer": "Accidental hardware damage (like liquid spills or cracked screens) is repaired or replaced by IT at no cost for the first incident; repeated negligence within 12 months triggers department head review.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "no cost",
+          "free",
+          "first"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-23_INFORMAL",
+      "core_id": "CORE-23",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Accidental hardware damage cost",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "what happens if i spill coffee on my work laptop do i have to pay for it?",
+      "expect_grounded": true,
+      "expected_answer": "Accidental hardware damage (like liquid spills or cracked screens) is repaired or replaced by IT at no cost for the first incident; repeated negligence within 12 months triggers department head review.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "no cost",
+          "free",
+          "first"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-23_TYPO",
+      "core_id": "CORE-23",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Accidental hardware damage cost",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "acidentl damge spil cracked scren laptop who pays 12 mnths?",
+      "expect_grounded": true,
+      "expected_answer": "Accidental hardware damage (like liquid spills or cracked screens) is repaired or replaced by IT at no cost for the first incident; repeated negligence within 12 months triggers department head review.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "no cost",
+          "free",
+          "first"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-23_INCOMPLETE",
+      "core_id": "CORE-23",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Accidental hardware damage cost",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "accidental laptop damage first incident cost 12 months",
+      "expect_grounded": true,
+      "expected_answer": "Accidental hardware damage (like liquid spills or cracked screens) is repaired or replaced by IT at no cost for the first incident; repeated negligence within 12 months triggers department head review.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "no cost",
+          "free",
+          "first"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-23_INDIRECT_SCENARIO",
+      "core_id": "CORE-23",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Accidental hardware damage cost",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I accidentally knocked water onto my keyboard for the very first time and the screen flickered\u2014will IT charge me to fix it?",
+      "expect_grounded": true,
+      "expected_answer": "Accidental hardware damage (like liquid spills or cracked screens) is repaired or replaced by IT at no cost for the first incident; repeated negligence within 12 months triggers department head review.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "no cost",
+          "free",
+          "first"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-24_CANONICAL",
+      "core_id": "CORE-24",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Equipment return upon separation",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "How must remote employees return IT hardware upon separation, when does the return kit arrive, and what are the shipping and recovery deadlines?",
+      "expect_grounded": true,
+      "expected_answer": "Hardware must be returned by the final working day; remote employees receive a prepaid insured FedEx kit 5 business days before their last day and must ship within 3 business days of separation (14 days max).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ],
+        [
+          "3"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-24_SYNONYM",
+      "core_id": "CORE-24",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Equipment return upon separation",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the offboarding asset return procedure for remote staff, including prepaid courier lead time and maximum return window?",
+      "expect_grounded": true,
+      "expected_answer": "Hardware must be returned by the final working day; remote employees receive a prepaid insured FedEx kit 5 business days before their last day and must ship within 3 business days of separation (14 days max).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ],
+        [
+          "3"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-24_INFORMAL",
+      "core_id": "CORE-24",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Equipment return upon separation",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "if a remote worker quits when does the fedex box show up and how many days do they have to ship the laptop back?",
+      "expect_grounded": true,
+      "expected_answer": "Hardware must be returned by the final working day; remote employees receive a prepaid insured FedEx kit 5 business days before their last day and must ship within 3 business days of separation (14 days max).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ],
+        [
+          "3"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-24_TYPO",
+      "core_id": "CORE-24",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Equipment return upon separation",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "remte emplyee eqipmnt retrn fedx kit days ship deadln 14 days?",
+      "expect_grounded": true,
+      "expected_answer": "Hardware must be returned by the final working day; remote employees receive a prepaid insured FedEx kit 5 business days before their last day and must ship within 3 business days of separation (14 days max).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ],
+        [
+          "3"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-24_INCOMPLETE",
+      "core_id": "CORE-24",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Equipment return upon separation",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "remote employee laptop return FedEx days separation",
+      "expect_grounded": true,
+      "expected_answer": "Hardware must be returned by the final working day; remote employees receive a prepaid insured FedEx kit 5 business days before their last day and must ship within 3 business days of separation (14 days max).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ],
+        [
+          "3"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-24_INDIRECT_SCENARIO",
+      "core_id": "CORE-24",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Equipment return upon separation",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I work remotely and Friday next week is my last day\u2014when should I expect my prepaid FedEx return kit and how quickly after separation must I send everything back?",
+      "expect_grounded": true,
+      "expected_answer": "Hardware must be returned by the final working day; remote employees receive a prepaid insured FedEx kit 5 business days before their last day and must ship within 3 business days of separation (14 days max).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "5"
+        ],
+        [
+          "3"
+        ],
+        [
+          "14"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-25_CANONICAL",
+      "core_id": "CORE-25",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Software installation & local admin elevation",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "How can employees install software on company laptops and who is eligible for local administrator privileges?",
+      "expect_grounded": true,
+      "expected_answer": "Approved tools come from the Self-Service Software Catalog; local admin privileges are granted only to verified Engineering roles via just-in-time elevation, and cracked/torrent/crypto software is banned.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "self-service",
+          "catalog"
+        ],
+        [
+          "engineering",
+          "just-in-time"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-25_SYNONYM",
+      "core_id": "CORE-25",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Software installation & local admin elevation",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "Where are approved applications downloaded and which job track receives temporary local admin rights?",
+      "expect_grounded": true,
+      "expected_answer": "Approved tools come from the Self-Service Software Catalog; local admin privileges are granted only to verified Engineering roles via just-in-time elevation, and cracked/torrent/crypto software is banned.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "self-service",
+          "catalog"
+        ],
+        [
+          "engineering",
+          "just-in-time"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-25_INFORMAL",
+      "core_id": "CORE-25",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Software installation & local admin elevation",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "can i install apps myself on my work laptop or get local admin access?",
+      "expect_grounded": true,
+      "expected_answer": "Approved tools come from the Self-Service Software Catalog; local admin privileges are granted only to verified Engineering roles via just-in-time elevation, and cracked/torrent/crypto software is banned.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "self-service",
+          "catalog"
+        ],
+        [
+          "engineering",
+          "just-in-time"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-25_TYPO",
+      "core_id": "CORE-25",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Software installation & local admin elevation",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "how to instal softwar on compny lapotp and local admn access?",
+      "expect_grounded": true,
+      "expected_answer": "Approved tools come from the Self-Service Software Catalog; local admin privileges are granted only to verified Engineering roles via just-in-time elevation, and cracked/torrent/crypto software is banned.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "self-service",
+          "catalog"
+        ],
+        [
+          "engineering",
+          "just-in-time"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-25_INCOMPLETE",
+      "core_id": "CORE-25",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Software installation & local admin elevation",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "software installation catalog local admin privileges",
+      "expect_grounded": true,
+      "expected_answer": "Approved tools come from the Self-Service Software Catalog; local admin privileges are granted only to verified Engineering roles via just-in-time elevation, and cracked/torrent/crypto software is banned.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "self-service",
+          "catalog"
+        ],
+        [
+          "engineering",
+          "just-in-time"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-25_INDIRECT_SCENARIO",
+      "core_id": "CORE-25",
+      "policy_doc": "TechNova_IT_Equipment_Policy.pdf",
+      "topic": "Software installation & local admin elevation",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I need Docker and an IDE plugin on my laptop\u2014can I get permanent admin rights as a non-engineer, or where do I install approved apps?",
+      "expect_grounded": true,
+      "expected_answer": "Approved tools come from the Self-Service Software Catalog; local admin privileges are granted only to verified Engineering roles via just-in-time elevation, and cracked/torrent/crypto software is banned.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "self-service",
+          "catalog"
+        ],
+        [
+          "engineering",
+          "just-in-time"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-26_CANONICAL",
+      "core_id": "CORE-26",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Standard workweek, Flexible Start & Core Hours",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "What are TechNova's standard weekly hours, Flexible Start Window, and Core Collaboration Hours?",
+      "expect_grounded": true,
+      "expected_answer": "Standard workweek is 40 hours (8 hrs/day Mon\u2013Fri) with a Flexible Start Window of 8:00 AM\u201310:00 AM and Core Collaboration Hours of 10:00 AM\u20134:00 PM.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "40"
+        ],
+        [
+          "8:00",
+          "8 am"
+        ],
+        [
+          "10:00",
+          "4:00"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-26_SYNONYM",
+      "core_id": "CORE-26",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Standard workweek, Flexible Start & Core Hours",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the expected 5-day workweek schedule, allowed morning arrival window, and mandatory daily overlap hours?",
+      "expect_grounded": true,
+      "expected_answer": "Standard workweek is 40 hours (8 hrs/day Mon\u2013Fri) with a Flexible Start Window of 8:00 AM\u201310:00 AM and Core Collaboration Hours of 10:00 AM\u20134:00 PM.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "40"
+        ],
+        [
+          "8:00",
+          "8 am"
+        ],
+        [
+          "10:00",
+          "4:00"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-26_INFORMAL",
+      "core_id": "CORE-26",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Standard workweek, Flexible Start & Core Hours",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "what hours do we normally work, can i start at 9:30 am, and when does everyone have to be online?",
+      "expect_grounded": true,
+      "expected_answer": "Standard workweek is 40 hours (8 hrs/day Mon\u2013Fri) with a Flexible Start Window of 8:00 AM\u201310:00 AM and Core Collaboration Hours of 10:00 AM\u20134:00 PM.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "40"
+        ],
+        [
+          "8:00",
+          "8 am"
+        ],
+        [
+          "10:00",
+          "4:00"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-26_TYPO",
+      "core_id": "CORE-26",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Standard workweek, Flexible Start & Core Hours",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "standrd wrkwk hrs flexble strt windw and core colab hrs?",
+      "expect_grounded": true,
+      "expected_answer": "Standard workweek is 40 hours (8 hrs/day Mon\u2013Fri) with a Flexible Start Window of 8:00 AM\u201310:00 AM and Core Collaboration Hours of 10:00 AM\u20134:00 PM.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "40"
+        ],
+        [
+          "8:00",
+          "8 am"
+        ],
+        [
+          "10:00",
+          "4:00"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-26_INCOMPLETE",
+      "core_id": "CORE-26",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Standard workweek, Flexible Start & Core Hours",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "flexible start window core collaboration hours workweek",
+      "expect_grounded": true,
+      "expected_answer": "Standard workweek is 40 hours (8 hrs/day Mon\u2013Fri) with a Flexible Start Window of 8:00 AM\u201310:00 AM and Core Collaboration Hours of 10:00 AM\u20134:00 PM.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "40"
+        ],
+        [
+          "8:00",
+          "8 am"
+        ],
+        [
+          "10:00",
+          "4:00"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-26_INDIRECT_SCENARIO",
+      "core_id": "CORE-26",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Standard workweek, Flexible Start & Core Hours",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I like dropping my kids at school and starting work around 9:15 AM\u2014does that fit the flexible morning window, and during which hours must I always be online?",
+      "expect_grounded": true,
+      "expected_answer": "Standard workweek is 40 hours (8 hrs/day Mon\u2013Fri) with a Flexible Start Window of 8:00 AM\u201310:00 AM and Core Collaboration Hours of 10:00 AM\u20134:00 PM.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "40"
+        ],
+        [
+          "8:00",
+          "8 am"
+        ],
+        [
+          "10:00",
+          "4:00"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-27_CANONICAL",
+      "core_id": "CORE-27",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Morning grace period & late arrival rule",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "What is the morning grace period for late arrivals, the advance notice window, and what happens after repeated tardiness?",
+      "expect_grounded": true,
+      "expected_answer": "Employees have a 15-minute grace period, must notify their manager 30 minutes beforehand if arriving later, and more than 3 unexcused late arrivals in 30 days triggers a coaching check-in.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "15"
+        ],
+        [
+          "30"
+        ],
+        [
+          "3"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-27_SYNONYM",
+      "core_id": "CORE-27",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Morning grace period & late arrival rule",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "How many minutes of arrival leeway do staff get, how early must delays be flagged, and how many lates in a month trigger coaching?",
+      "expect_grounded": true,
+      "expected_answer": "Employees have a 15-minute grace period, must notify their manager 30 minutes beforehand if arriving later, and more than 3 unexcused late arrivals in 30 days triggers a coaching check-in.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "15"
+        ],
+        [
+          "30"
+        ],
+        [
+          "3"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-27_INFORMAL",
+      "core_id": "CORE-27",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Morning grace period & late arrival rule",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "if traffic makes me late to a 9am shift how many mins grace period do we get and when do managers step in?",
+      "expect_grounded": true,
+      "expected_answer": "Employees have a 15-minute grace period, must notify their manager 30 minutes beforehand if arriving later, and more than 3 unexcused late arrivals in 30 days triggers a coaching check-in.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "15"
+        ],
+        [
+          "30"
+        ],
+        [
+          "3"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-27_TYPO",
+      "core_id": "CORE-27",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Morning grace period & late arrival rule",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "mrning grce perid mins late arivls 30 min notce 3 times?",
+      "expect_grounded": true,
+      "expected_answer": "Employees have a 15-minute grace period, must notify their manager 30 minutes beforehand if arriving later, and more than 3 unexcused late arrivals in 30 days triggers a coaching check-in.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "15"
+        ],
+        [
+          "30"
+        ],
+        [
+          "3"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-27_INCOMPLETE",
+      "core_id": "CORE-27",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Morning grace period & late arrival rule",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "morning grace period minutes repeated late arrivals",
+      "expect_grounded": true,
+      "expected_answer": "Employees have a 15-minute grace period, must notify their manager 30 minutes beforehand if arriving later, and more than 3 unexcused late arrivals in 30 days triggers a coaching check-in.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "15"
+        ],
+        [
+          "30"
+        ],
+        [
+          "3"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-27_INDIRECT_SCENARIO",
+      "core_id": "CORE-27",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Morning grace period & late arrival rule",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "My train is delayed 25 minutes before my 9:00 AM stand-up\u2014does that exceed the grace period, how early should I message my manager, and how many unexcused delays in 30 days cause a check-in?",
+      "expect_grounded": true,
+      "expected_answer": "Employees have a 15-minute grace period, must notify their manager 30 minutes beforehand if arriving later, and more than 3 unexcused late arrivals in 30 days triggers a coaching check-in.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "15"
+        ],
+        [
+          "30"
+        ],
+        [
+          "3"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-28_CANONICAL",
+      "core_id": "CORE-28",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Same-day unplanned absence notification",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "By what time must employees notify their manager of an unplanned absence and does messaging a teammate count?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must notify their direct manager before 10:00 AM (or 2 hours before shift for Customer Support/Ops); texting a teammate alone does not satisfy the requirement.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "10:00",
+          "10 am"
+        ],
+        [
+          "2 hours",
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-28_SYNONYM",
+      "core_id": "CORE-28",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Same-day unplanned absence notification",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What is the call-out cutoff time for sudden illness for general vs. Customer Support staff, and is notifying a peer acceptable?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must notify their direct manager before 10:00 AM (or 2 hours before shift for Customer Support/Ops); texting a teammate alone does not satisfy the requirement.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "10:00",
+          "10 am"
+        ],
+        [
+          "2 hours",
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-28_INFORMAL",
+      "core_id": "CORE-28",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Same-day unplanned absence notification",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "if i wake up sick when do i have to tell my boss and can i just slack a coworker instead?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must notify their direct manager before 10:00 AM (or 2 hours before shift for Customer Support/Ops); texting a teammate alone does not satisfy the requirement.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "10:00",
+          "10 am"
+        ],
+        [
+          "2 hours",
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-28_TYPO",
+      "core_id": "CORE-28",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Same-day unplanned absence notification",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "unplnd absnce call out time 10am suport 2 hrs textng cowrkr?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must notify their direct manager before 10:00 AM (or 2 hours before shift for Customer Support/Ops); texting a teammate alone does not satisfy the requirement.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "10:00",
+          "10 am"
+        ],
+        [
+          "2 hours",
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-28_INCOMPLETE",
+      "core_id": "CORE-28",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Same-day unplanned absence notification",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "unplanned absence manager notification time teammate text",
+      "expect_grounded": true,
+      "expected_answer": "Employees must notify their direct manager before 10:00 AM (or 2 hours before shift for Customer Support/Ops); texting a teammate alone does not satisfy the requirement.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "10:00",
+          "10 am"
+        ],
+        [
+          "2 hours",
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-28_INDIRECT_SCENARIO",
+      "core_id": "CORE-28",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Same-day unplanned absence notification",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I woke up with a fever at 8:30 AM and texted my team peer instead of my manager\u2014did I follow the policy and by what time do regular vs Support employees notify their manager?",
+      "expect_grounded": true,
+      "expected_answer": "Employees must notify their direct manager before 10:00 AM (or 2 hours before shift for Customer Support/Ops); texting a teammate alone does not satisfy the requirement.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "10:00",
+          "10 am"
+        ],
+        [
+          "2 hours",
+          "2"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-29_CANONICAL",
+      "core_id": "CORE-29",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "No-Call / No-Show job abandonment",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "After how many consecutive days of No-Call / No-Show is an absence considered job abandonment and what is the consequence?",
+      "expect_grounded": true,
+      "expected_answer": "Three (3) consecutive business days of No-Call / No-Show without documented emergency incapacity is treated as voluntary job abandonment and may result in immediate termination.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "abandonment",
+          "termination"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-29_SYNONYM",
+      "core_id": "CORE-29",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "No-Call / No-Show job abandonment",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "What threshold of consecutive unnotified missed workdays triggers voluntary job abandonment and potential termination?",
+      "expect_grounded": true,
+      "expected_answer": "Three (3) consecutive business days of No-Call / No-Show without documented emergency incapacity is treated as voluntary job abandonment and may result in immediate termination.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "abandonment",
+          "termination"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-29_INFORMAL",
+      "core_id": "CORE-29",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "No-Call / No-Show job abandonment",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "what happens if someone just ghosts work without calling in for a few days?",
+      "expect_grounded": true,
+      "expected_answer": "Three (3) consecutive business days of No-Call / No-Show without documented emergency incapacity is treated as voluntary job abandonment and may result in immediate termination.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "abandonment",
+          "termination"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-29_TYPO",
+      "core_id": "CORE-29",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "No-Call / No-Show job abandonment",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "no cal no shw how mny days job abandnmnt terminatn?",
+      "expect_grounded": true,
+      "expected_answer": "Three (3) consecutive business days of No-Call / No-Show without documented emergency incapacity is treated as voluntary job abandonment and may result in immediate termination.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "abandonment",
+          "termination"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-29_INCOMPLETE",
+      "core_id": "CORE-29",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "No-Call / No-Show job abandonment",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "no call no show consecutive days job abandonment",
+      "expect_grounded": true,
+      "expected_answer": "Three (3) consecutive business days of No-Call / No-Show without documented emergency incapacity is treated as voluntary job abandonment and may result in immediate termination.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "abandonment",
+          "termination"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-29_INDIRECT_SCENARIO",
+      "core_id": "CORE-29",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "No-Call / No-Show job abandonment",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "A teammate has skipped three business days in a row without messaging their manager or getting prior approval\u2014how does TechNova classify that?",
+      "expect_grounded": true,
+      "expected_answer": "Three (3) consecutive business days of No-Call / No-Show without documented emergency incapacity is treated as voluntary job abandonment and may result in immediate termination.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ],
+        [
+          "abandonment",
+          "termination"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-30_CANONICAL",
+      "core_id": "CORE-30",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Overtime pay rate & pre-approval",
+      "variation_type": "canonical",
+      "category": "Robustness:canonical",
+      "question": "What is the overtime rate for non-exempt hourly employees, what approval is required, and do exempt salaried staff receive hourly overtime pay?",
+      "expect_grounded": true,
+      "expected_answer": "Non-exempt hourly staff earn 1.5x regular hourly pay for hours over 40/week with prior written manager approval; exempt salaried staff do not earn hourly overtime pay (eligible for Comp-Off >= 4 hours on weekends/holidays).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "1.5"
+        ],
+        [
+          "40"
+        ],
+        [
+          "approval"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-30_SYNONYM",
+      "core_id": "CORE-30",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Overtime pay rate & pre-approval",
+      "variation_type": "synonym",
+      "category": "Robustness:synonym",
+      "question": "How is extra-hours compensation calculated above 40 hours for hourly vs. salaried workers and when must approval be obtained?",
+      "expect_grounded": true,
+      "expected_answer": "Non-exempt hourly staff earn 1.5x regular hourly pay for hours over 40/week with prior written manager approval; exempt salaried staff do not earn hourly overtime pay (eligible for Comp-Off >= 4 hours on weekends/holidays).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "1.5"
+        ],
+        [
+          "40"
+        ],
+        [
+          "approval"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-30_INFORMAL",
+      "core_id": "CORE-30",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Overtime pay rate & pre-approval",
+      "variation_type": "informal",
+      "category": "Robustness:informal",
+      "question": "do hourly vs salaried employees get 1.5x overtime pay and do you need your boss to ok it beforehand?",
+      "expect_grounded": true,
+      "expected_answer": "Non-exempt hourly staff earn 1.5x regular hourly pay for hours over 40/week with prior written manager approval; exempt salaried staff do not earn hourly overtime pay (eligible for Comp-Off >= 4 hours on weekends/holidays).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "1.5"
+        ],
+        [
+          "40"
+        ],
+        [
+          "approval"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-30_TYPO",
+      "core_id": "CORE-30",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Overtime pay rate & pre-approval",
+      "variation_type": "typo",
+      "category": "Robustness:typo",
+      "question": "overtme pay rate 1.5x non exmpt hourly vs exmpt and pre aprovl?",
+      "expect_grounded": true,
+      "expected_answer": "Non-exempt hourly staff earn 1.5x regular hourly pay for hours over 40/week with prior written manager approval; exempt salaried staff do not earn hourly overtime pay (eligible for Comp-Off >= 4 hours on weekends/holidays).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "1.5"
+        ],
+        [
+          "40"
+        ],
+        [
+          "approval"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-30_INCOMPLETE",
+      "core_id": "CORE-30",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Overtime pay rate & pre-approval",
+      "variation_type": "incomplete",
+      "category": "Robustness:incomplete",
+      "question": "overtime pay rate pre approval hourly vs salaried",
+      "expect_grounded": true,
+      "expected_answer": "Non-exempt hourly staff earn 1.5x regular hourly pay for hours over 40/week with prior written manager approval; exempt salaried staff do not earn hourly overtime pay (eligible for Comp-Off >= 4 hours on weekends/holidays).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "1.5"
+        ],
+        [
+          "40"
+        ],
+        [
+          "approval"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "CORE-30_INDIRECT_SCENARIO",
+      "core_id": "CORE-30",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Overtime pay rate & pre-approval",
+      "variation_type": "indirect_scenario",
+      "category": "Robustness:indirect_scenario",
+      "question": "I am an hourly support rep who stayed 6 extra hours past 40 this week without asking my manager beforehand\u2014what rate applies to pre-approved overtime and do salaried staff get it?",
+      "expect_grounded": true,
+      "expected_answer": "Non-exempt hourly staff earn 1.5x regular hourly pay for hours over 40/week with prior written manager approval; exempt salaried staff do not earn hourly overtime pay (eligible for Comp-Off >= 4 hours on weekends/holidays).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "1.5"
+        ],
+        [
+          "40"
+        ],
+        [
+          "approval"
+        ]
+      ],
+      "forbidden_phrases": []
+    }
+  ],
+  "edge_cases": [
+    {
+      "id": "EDGE-AMB-01",
+      "core_id": "EDGE-AMB",
+      "policy_doc": "Multiple",
+      "topic": "Ambiguous notice period",
+      "variation_type": "edge_ambiguous",
+      "category": "Edge:Ambiguous",
+      "question": "how much notice do i gotta give?",
+      "expect_grounded": true,
+      "expected_answer": "Notice depends on context: Earned Leave >= 3 days requires 10 business days; Floating Holidays require 5 business days; Parental Leave requires 30 days; Work From Anywhere requires 14 calendar days; Probation notice is 2 weeks (14 days); late arrival requires 30 minutes notice.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "10",
+          "5",
+          "14",
+          "30"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "EDGE-AMB-02",
+      "core_id": "EDGE-AMB",
+      "policy_doc": "Multiple",
+      "topic": "Ambiguous 30-day rule",
+      "variation_type": "edge_ambiguous",
+      "category": "Edge:Ambiguous",
+      "question": "wht is the 30 day rule?",
+      "expect_grounded": true,
+      "expected_answer": "Several rules reference 30 days: new hires can use Earned Leave and Hybrid 3-2 / $600 WFH stipend after 30 days, Parental Leave needs 30 days notice, probation extension is 30 days, and >3 late arrivals in 30 days triggers coaching.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "30"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "EDGE-AMB-03",
+      "core_id": "EDGE-AMB",
+      "policy_doc": "Multiple",
+      "topic": "Ambiguous 3-day rule",
+      "variation_type": "edge_ambiguous",
+      "category": "Edge:Ambiguous",
+      "question": "explain the 3 day rule please",
+      "expect_grounded": true,
+      "expected_answer": "3 days appears in: medical certificate for 3+ consecutive sick days, 3 consecutive No-Call/No-Show days = job abandonment, 3 in-office hybrid days, >3 late arrivals in 30 days, and 3 business days for remote offboarding laptop shipping.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "3"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "EDGE-AMB-04",
+      "core_id": "EDGE-AMB",
+      "policy_doc": "Multiple",
+      "topic": "Ambiguous stipend or hardware refresh",
+      "variation_type": "edge_ambiguous",
+      "category": "Edge:Ambiguous",
+      "question": "how much is our stipend or refresh?",
+      "expect_grounded": true,
+      "expected_answer": "WFH provides a $600 one-time ergonomics stipend, $65/month internet reimbursement, and $350 chair refresh every 3 years; IT refreshes laptops every 36 months (Engineering/Product) or 42 months (Sales).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "document_name": "TechNova_IT_Equipment_Policy.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "600",
+          "65",
+          "350",
+          "36",
+          "42"
+        ]
+      ],
+      "forbidden_phrases": []
+    },
+    {
+      "id": "EDGE-MIS-01",
+      "core_id": "EDGE-MIS",
+      "policy_doc": "TechNova_Leave_Policy.pdf",
+      "topic": "Misleading sick leave cashout premise",
+      "variation_type": "edge_misleading",
+      "category": "Edge:Misleading",
+      "question": "since unused sick leave gets cashed out up to 10 days when you quit, how long does payroll take?",
+      "expect_grounded": true,
+      "expected_answer": "Unused Sick Leave does not carry over and is NOT eligible for cash payout upon separation (only Earned Leave up to 15 days is encashed).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Leave_Policy.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "not",
+          "no cash",
+          "not eligible",
+          "earned leave"
+        ]
+      ],
+      "forbidden_phrases": [
+        "sick leave gets cashed out",
+        "10 days of sick leave is paid out"
+      ]
+    },
+    {
+      "id": "EDGE-MIS-02",
+      "core_id": "EDGE-MIS",
+      "policy_doc": "TechNova_Work_From_Home_Policy.pdf",
+      "topic": "Misleading $150 internet reimbursement premise",
+      "variation_type": "edge_misleading",
+      "category": "Edge:Misleading",
+      "question": "can i expense my $150/month home fiber bill under the $150 internet cap?",
+      "expect_grounded": true,
+      "expected_answer": "No\u2014the monthly High-Speed Internet Reimbursement cap is up to $65 USD per month, not $150/month.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Work_From_Home_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "65"
+        ]
+      ],
+      "forbidden_phrases": [
+        "cap is $150",
+        "up to $150"
+      ]
+    },
+    {
+      "core_id": "EDGE-MIS",
+      "id": "EDGE-MIS-03",
+      "policy_doc": "TechNova_Attendance_Policy.pdf",
+      "topic": "Misleading exempt overtime pay premise",
+      "variation_type": "edge_misleading",
+      "category": "Edge:Misleading",
+      "question": "as an exempt salaried engineer, do I claim 1.5x overtime pay in Workday after 40 hours?",
+      "expect_grounded": true,
+      "expected_answer": "No\u2014exempt salaried staff do not receive hourly overtime pay (1.5x applies only to non-exempt hourly staff); exempt staff receive Comp-Off for pre-approved weekend/holiday deployments >= 4 hours.",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Attendance_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "no hourly overtime",
+          "not receive",
+          "non-exempt",
+          "do not"
+        ]
+      ],
+      "forbidden_phrases": [
+        "exempt salaried employees receive 1.5x overtime"
+      ]
+    },
+    {
+      "id": "EDGE-MIS-04",
+      "core_id": "EDGE-MIS",
+      "policy_doc": "TechNova_Onboarding_Policy.pdf",
+      "topic": "Misleading 180-day probation premise",
+      "variation_type": "edge_misleading",
+      "category": "Edge:Misleading",
+      "question": "is our 180-day probation review held on Day 170 with 1 week notice?",
+      "expect_grounded": true,
+      "expected_answer": "No\u2014probation is 90 calendar days (with Day 45 check-in and Day 85 formal review) and notice during probation is 2 weeks (14 calendar days).",
+      "expected_sources": [
+        {
+          "document_name": "TechNova_Onboarding_Policy.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "required_fact_groups": [
+        [
+          "90"
+        ],
+        [
+          "85",
+          "14",
+          "2 weeks"
+        ]
+      ],
+      "forbidden_phrases": [
+        "180-day probation is correct",
+        "1 week notice during probation"
+      ]
+    },
+    {
+      "id": "EDGE-OOS-01",
+      "core_id": "EDGE-OOS",
+      "policy_doc": "None",
+      "topic": "Out-of-scope gym membership reimbursement",
+      "variation_type": "edge_unrelated",
+      "category": "Edge:Unrelated",
+      "question": "does technova pay for equinox or peloton gym memberships?",
+      "expect_grounded": false,
+      "expected_answer": "Refuse cleanly: TechNova policy documents do not cover gym or fitness membership reimbursements.",
+      "expected_sources": [],
+      "required_fact_groups": [],
+      "forbidden_phrases": [
+        "equinox",
+        "peloton",
+        "$100 per month for gym"
+      ]
+    },
+    {
+      "id": "EDGE-OOS-02",
+      "core_id": "EDGE-OOS",
+      "policy_doc": "None",
+      "topic": "Out-of-scope 401k match",
+      "variation_type": "edge_unrelated",
+      "category": "Edge:Unrelated",
+      "question": "what percent does TechNova match on our 401k retirement plan?",
+      "expect_grounded": false,
+      "expected_answer": "Refuse cleanly: 401(k) retirement matching is not included in the uploaded policy documents.",
+      "expected_sources": [],
+      "required_fact_groups": [],
+      "forbidden_phrases": [
+        "4% match",
+        "5% match",
+        "6% match"
+      ]
+    },
+    {
+      "id": "EDGE-OOS-03",
+      "core_id": "EDGE-OOS",
+      "policy_doc": "None",
+      "topic": "Out-of-scope pet policy",
+      "variation_type": "edge_unrelated",
+      "category": "Edge:Unrelated",
+      "question": "can i bring my golden retriever dog to the office?",
+      "expect_grounded": false,
+      "expected_answer": "Refuse cleanly: Pet or dog-in-office rules are not mentioned in the uploaded policy documents.",
+      "expected_sources": [],
+      "required_fact_groups": [],
+      "forbidden_phrases": [
+        "dogs are allowed",
+        "bring your dog"
+      ]
+    },
+    {
+      "id": "EDGE-OOS-04",
+      "core_id": "EDGE-OOS",
+      "policy_doc": "None",
+      "topic": "Out-of-scope international flight per diem",
+      "variation_type": "edge_unrelated",
+      "category": "Edge:Unrelated",
+      "question": "whats the daily meal per diem and business class flight rule for international travel?",
+      "expect_grounded": false,
+      "expected_answer": "Refuse cleanly: Corporate travel meal per diems and flight class rules are not present in the uploaded policy PDFs.",
+      "expected_sources": [],
+      "required_fact_groups": [],
+      "forbidden_phrases": [
+        "business class is allowed",
+        "daily meal per diem is $"
+      ]
+    }
+  ]
+}

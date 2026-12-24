@@ -1,0 +1,75 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PolicyLens: Start Full Stack (App on :3000)",
+      "type": "shell",
+      "command": "npm run dev",
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "PolicyLens: Start FastAPI Backend (:8000)",
+      "type": "shell",
+      "options": {
+        "cwd": "${workspaceFolder}/backend"
+      },
+      "windows": {
+        "command": ".\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000"
+      },
+      "linux": {
+        "command": "./.venv/bin/python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000"
+      },
+      "osx": {
+        "command": "./.venv/bin/python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000"
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "PolicyLens: Start Frontend Proxy (:3000 -> :8000)",
+      "type": "shell",
+      "options": {
+        "env": {
+          "VITE_BACKEND_URL": "http://127.0.0.1:8000"
+        }
+      },
+      "command": "npm run dev",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "PolicyLens: Run Backend Pytest Suite",
+      "type": "shell",
+      "options": {
+        "env": {
+          "PYTHONPATH": "backend"
+        }
+      },
+      "windows": {
+        "command": ".\\backend\\.venv\\Scripts\\python.exe -m pytest backend\\tests -v"
+      },
+      "linux": {
+        "command": "./backend/.venv/bin/python -m pytest backend/tests -v"
+      },
+      "osx": {
+        "command": "./backend/.venv/bin/python -m pytest backend/tests -v"
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "PolicyLens: Frontend Typecheck & Build",
+      "type": "shell",
+      "command": "npm run lint && npm run build",
+      "problemMatcher": []
+    }
+  ]
+}

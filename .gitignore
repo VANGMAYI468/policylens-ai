@@ -1,0 +1,66 @@
+# Secrets & Environment Variables
+.env
+.env.*
+backend/.env
+backend/.env.*
+!.env.example
+!backend/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+backend/data/.auth_admin.json
+
+# Node / Frontend
+node_modules/
+.vite/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS & Temporary Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+tmp/
+
+# Editor local overrides (keep shared .vscode/tasks.json, launch.json, settings.json tracked)
+.vscode/*.local
+
+# Platform / Sandbox Scratch Metadata
+.aistudio/
+.tempmediaStorage/
+
+# Generated Runtime Data & User Uploads
+# (Sample TechNova PDFs in backend/data/policies/ and benchmark data in backend/data/evaluation/ stay tracked)
+backend/data/processed/
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/chroma_db/
+chroma_db/
+
+# Local dependency backup
+package-lock.backup.json

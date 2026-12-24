@@ -1,0 +1,54 @@
+{
+  "created_at": "2026-12-24T14:39:04.000000+00:00",
+  "workspace_id": "ws-nexacore-technologies-a9fc00",
+  "name": "NexaCore Technologies",
+  "visibility": "public_demo",
+  "technova_health": {
+    "documents": 6,
+    "chunks": 29,
+    "vectors": 29
+  },
+  "nexacore_health": {
+    "documents": 6,
+    "chunks": 25,
+    "vectors": 25
+  },
+  "documents": [
+    {
+      "doc_id": "8749b268-66ac-47b1-bacd-0c37af54e520",
+      "document_name": "NexaCore_Calendar_And_Observances.pdf",
+      "page_count": 2,
+      "chunk_count": 4
+    },
+    {
+      "doc_id": "0894252f-04ed-4726-b2c1-73c9f6645946",
+      "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+      "page_count": 2,
+      "chunk_count": 4
+    },
+    {
+      "doc_id": "a7a1057b-1126-4351-943a-770a91e6e093",
+      "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+      "page_count": 2,
+      "chunk_count": 4
+    },
+    {
+      "doc_id": "f5ddcc59-68e5-4563-bb0d-975c41874741",
+      "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+      "page_count": 2,
+      "chunk_count": 4
+    },
+    {
+      "doc_id": "0a1ab0b8-7729-49c2-a401-49fbfc902497",
+      "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+      "page_count": 2,
+      "chunk_count": 4
+    },
+    {
+      "doc_id": "0080913c-fe4b-4791-9317-baa314cb69aa",
+      "document_name": "NexaCore_Time_Away_Guide.pdf",
+      "page_count": 2,
+      "chunk_count": 5
+    }
+  ]
+}

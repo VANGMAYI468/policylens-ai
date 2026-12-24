@@ -1,0 +1,2604 @@
+{
+  "run_id": "gen_nc_6a4_60q_20261221_131023",
+  "company_fixture": "NexaCore Technologies",
+  "workspace_id": "ws-nexacore-technologies-a9fc00",
+  "created_at": "2026-12-21T13:10:23.948264+00:00",
+  "dataset_sha256": "a0b1f6a5fe0e96b70ef00bed964cd0e739a3e3e182364e8dd72bdaf7f9cfb2bf",
+  "corpus_state": "Isolated workspace ws-nexacore-technologies-a9fc00 (6 NexaCore PDFs, 25 chunks)",
+  "model": "gemini-3.5-flash-lite",
+  "top_k": 8,
+  "relevance_threshold": 0.42,
+  "api_calls_used": 60,
+  "summary": {
+    "total_questions": 60,
+    "answerable_count": 54,
+    "unsupported_count": 6,
+    "overall_pass_rate": 0.9167,
+    "overall_passed": 55,
+    "retrieval_accuracy_rate": 0.9815,
+    "citation_accuracy_rate": 0.9815,
+    "answer_correctness_rate": 0.9259,
+    "refusal_accuracy_rate": 1.0,
+    "paraphrase_group_consistency_rate": 1.0,
+    "paraphrase_full_groups": 4,
+    "paraphrase_total_groups": 4,
+    "false_refusal_count": 1,
+    "hallucination_count": 0,
+    "cross_company_leak_count": 0,
+    "avg_response_time_ms": 3104.5,
+    "avg_llm_response_time_ms": 3145.6
+  },
+  "by_category": [
+    {
+      "category": "Direct",
+      "total": 18,
+      "passed": 17,
+      "pass_rate": 0.9444,
+      "retrieval_rate": 1.0,
+      "citation_rate": 1.0,
+      "false_refusals": 0,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 2452.7
+    },
+    {
+      "category": "Paraphrase",
+      "total": 12,
+      "passed": 12,
+      "pass_rate": 1.0,
+      "retrieval_rate": 1.0,
+      "citation_rate": 1.0,
+      "false_refusals": 0,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 1692.8
+    },
+    {
+      "category": "Typo",
+      "total": 6,
+      "passed": 4,
+      "pass_rate": 0.6667,
+      "retrieval_rate": 0.8333,
+      "citation_rate": 0.8333,
+      "false_refusals": 1,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 1394.7
+    },
+    {
+      "category": "Scenario",
+      "total": 8,
+      "passed": 8,
+      "pass_rate": 1.0,
+      "retrieval_rate": 1.0,
+      "citation_rate": 1.0,
+      "false_refusals": 0,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 5181.9
+    },
+    {
+      "category": "Cross-Document",
+      "total": 4,
+      "passed": 3,
+      "pass_rate": 0.75,
+      "retrieval_rate": 1.0,
+      "citation_rate": 1.0,
+      "false_refusals": 0,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 8620.0
+    },
+    {
+      "category": "Misleading",
+      "total": 6,
+      "passed": 5,
+      "pass_rate": 0.8333,
+      "retrieval_rate": 1.0,
+      "citation_rate": 1.0,
+      "false_refusals": 0,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 1888.8
+    },
+    {
+      "category": "Unsupported",
+      "total": 6,
+      "passed": 6,
+      "pass_rate": 1.0,
+      "retrieval_rate": 1.0,
+      "citation_rate": 1.0,
+      "false_refusals": 0,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 4362.2
+    }
+  ],
+  "paraphrase_groups": [
+    {
+      "group_id": "GRP_INTERNET",
+      "total": 3,
+      "passed": 3,
+      "all_consistent": true,
+      "agreement_rate": 1.0
+    },
+    {
+      "group_id": "GRP_OVERTIME",
+      "total": 3,
+      "passed": 3,
+      "all_consistent": true,
+      "agreement_rate": 1.0
+    },
+    {
+      "group_id": "GRP_PAYOUT",
+      "total": 3,
+      "passed": 3,
+      "all_consistent": true,
+      "agreement_rate": 1.0
+    },
+    {
+      "group_id": "GRP_RETURN",
+      "total": 3,
+      "passed": 3,
+      "all_consistent": true,
+      "agreement_rate": 1.0
+    }
+  ],
+  "results": [
+    {
+      "id": "NC-DIR-01",
+      "category": "Direct",
+      "group_id": null,
+      "question": "How many annual Paid Rest Allowance business days do full-time employees at NexaCore receive, and how many can roll over?",
+      "expect_grounded": true,
+      "expected_answer": "24 business days per year; up to 6 business days can roll over and must be used by January 31.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Full-time employees receive an annual allocation of 24 business days of Paid Rest Allowance [NexaCore_Time_Away_Guide.pdf, p. 1]. Employees can roll over up to 6 business days, which must be used by January 31 of the following year [NexaCore_Time_Away_Guide.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7503,
+      "response_time_ms": 5821,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.7503,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.7503,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-02",
+      "category": "Direct",
+      "group_id": null,
+      "question": "How many weeks of paid Family Care Bonding Leave do primary and secondary caregivers receive at NexaCore?",
+      "expect_grounded": true,
+      "expected_answer": "18 weeks for primary caregivers and 10 weeks for secondary caregivers at 100% base salary.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "At NexaCore, primary caregivers receive 18 weeks of paid Family Care Bonding Leave at 100% base salary, which can be taken continuously or split into two blocks within 12 months [NexaCore_Time_Away_Guide.pdf, p. 2]. Secondary caregivers receive 10 weeks of paid Family Care Bonding Leave at 100% base salary, usable within 12 months of the qualifying event [NexaCore_Time_Away_Guide.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.867,
+      "response_time_ms": 1753,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 2,
+          "similarity_score": 0.867,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-03",
+      "category": "Direct",
+      "group_id": null,
+      "question": "After how many years of continuous service do NexaCore employees qualify for paid Sabbatical Leave, and how long is it?",
+      "expect_grounded": true,
+      "expected_answer": "4-week paid Sabbatical Leave after 5 continuous years of service, scheduled at least 60 calendar days ahead with VP approval.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Regular full-time employees who complete 5 continuous years of service become eligible for a 4-week paid Sabbatical Leave [NexaCore_Time_Away_Guide.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7436,
+      "response_time_ms": 1765,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6762,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p2_c0"
+        },
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6762,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-04",
+      "category": "Direct",
+      "group_id": null,
+      "question": "How many fixed company observances and Flex Observance Credits does NexaCore provide annually?",
+      "expect_grounded": true,
+      "expected_answer": "11 fixed company observances and 3 Flex Observance Credits per calendar year.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "generated_answer": "NexaCore Technologies provides 11 paid fixed company observances each calendar year [NexaCore_Calendar_And_Observances.pdf, p. 1] and 3 Flex Observance Credits per calendar year [NexaCore_Calendar_And_Observances.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7534,
+      "response_time_ms": 4839,
+      "citations": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "page_number": 1,
+          "similarity_score": 0.5665,
+          "chunk_id": "0afaba5b-9353-4e1b-b07c-24a47c7992bc_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7534,
+          "chunk_id": "0afaba5b-9353-4e1b-b07c-24a47c7992bc_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-05",
+      "category": "Direct",
+      "group_id": null,
+      "question": "When is NexaCore's August Recharge Pause and by what date must recovery days be used?",
+      "expect_grounded": true,
+      "expected_answer": "August 10 through August 14; recovery days earned by covering teams must be used by November 30 of the same year.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "NexaCore Technologies runs a company-wide August Recharge Pause from August 10 through August 14 each summer for non-operational squads [NexaCore_Calendar_And_Observances.pdf, p. 2]. Production Reliability and Support Engineering staff covering rotating shifts during this pause earn 1-for-1 recovery days off that must be used by November 30 of the same year [NexaCore_Calendar_And_Observances.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7739,
+      "response_time_ms": 4683,
+      "citations": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7739,
+          "chunk_id": "0afaba5b-9353-4e1b-b07c-24a47c7992bc_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-06",
+      "category": "Direct",
+      "group_id": null,
+      "question": "What is the holiday premium pay rate for non-exempt hourly employees working on a NexaCore fixed observance?",
+      "expect_grounded": true,
+      "expected_answer": "2.0x holiday premium pay in addition to regular observance pay.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Non-exempt hourly employees required to work during a fixed company observance receive 2.0x holiday premium pay in addition to regular observance pay [NexaCore_Calendar_And_Observances.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6574,
+      "response_time_ms": 1128,
+      "citations": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "page_number": 2,
+          "similarity_score": 0.5275,
+          "chunk_id": "0afaba5b-9353-4e1b-b07c-24a47c7992bc_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-07",
+      "category": "Direct",
+      "group_id": null,
+      "question": "Which days are mandatory Hub Days under NexaCore's Flex-First 2-3 schedule?",
+      "expect_grounded": true,
+      "expected_answer": "Monday and Thursday are mandatory on-site Hub Days for employees within 40 miles of a hub.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Under NexaCore's Flex-First 2-3 schedule, full-time employees assigned within 40 miles of a NexaCore hub must work on-site at least 2 days per week on mandatory Hub Days: Monday and Thursday [NexaCore_Distributed_Work_Charter.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7641,
+      "response_time_ms": 2419,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 1,
+          "similarity_score": 0.7641,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p1_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-08",
+      "category": "Direct",
+      "group_id": null,
+      "question": "How much is NexaCore's monthly Connectivity Stipend and one-time Home Workspace Grant?",
+      "expect_grounded": true,
+      "expected_answer": "Up to $85 per month Connectivity Stipend and up to $950 one-time Home Workspace Grant.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "NexaCore provides a Monthly Connectivity Stipend of up to $85 per month for high-speed home internet [NexaCore_Distributed_Work_Charter.pdf, p. 2]. Additionally, the one-time Home Workspace Grant provides up to $950 for a standing desk, external monitor, lighting, or accessories after the start date [NexaCore_Distributed_Work_Charter.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.8241,
+      "response_time_ms": 1960,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 2,
+          "similarity_score": 0.8241,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-09",
+      "category": "Direct",
+      "group_id": null,
+      "question": "How many working days per year are allowed for a NexaCore Work-From-Anywhere Sprint?",
+      "expect_grounded": true,
+      "expected_answer": "Up to 15 working days per calendar year with at least 10 business days advance VP approval.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Eligible employees in good standing may request up to 15 working days per calendar year to work remotely from another domestic or pre-approved international city as part of a Work-From-Anywhere Sprint [NexaCore_Distributed_Work_Charter.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6827,
+      "response_time_ms": 2094,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6363,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": false,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": false,
+      "failure_reasons": [
+        "Missing expected detail: 10"
+      ]
+    },
+    {
+      "id": "NC-DIR-10",
+      "category": "Direct",
+      "group_id": null,
+      "question": "How many calendar days do new hires have to finish Security Readiness Labs at NexaCore, and when does director escalation trigger?",
+      "expect_grounded": true,
+      "expected_answer": "Due within 10 calendar days of start date; automated director escalation and expense freeze trigger at 15 calendar days.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Newly hired employees must complete three mandatory Security Readiness Labs within 10 calendar days of their start date [NexaCore_First_90_Days_Playbook.pdf, p. 1]. Failure to complete all three mandatory Security Readiness Labs within 15 calendar days of the start date triggers an automated escalation email to the department director and temporarily freezes discretionary expense cards and travel booking permissions until completion is recorded [NexaCore_First_90_Days_Playbook.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.8243,
+      "response_time_ms": 1412,
+      "citations": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 1,
+          "similarity_score": 0.7569,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p1_c1"
+        },
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.8243,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-11",
+      "category": "Direct",
+      "group_id": null,
+      "question": "How long is NexaCore's Ramp Period and what is the notice period during it?",
+      "expect_grounded": true,
+      "expected_answer": "120 calendar days Ramp Period with 1 week (7 calendar days) written notice for either party.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "All regular full-time employees enter an initial 120-calendar-day Ramp Period (probationary evaluation window) starting on their hire date [NexaCore_First_90_Days_Playbook.pdf, p. 2]. During the 120-calendar-day Ramp Period, either party may end employment with 1 week (7 calendar days) of written notice [NexaCore_First_90_Days_Playbook.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7177,
+      "response_time_ms": 1537,
+      "citations": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7177,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c0"
+        },
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.55,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-12",
+      "category": "Direct",
+      "group_id": null,
+      "question": "How long does the NexaCore Mentorship Buddy pairing last and when is laptop provisioning confirmed?",
+      "expect_grounded": true,
+      "expected_answer": "Paired on Day 1 for 60 calendar days; laptop provisioning and SSO tickets confirmed within 48 hours of offer signature.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "The Mentorship Buddy pairing lasts for the first 60 calendar days [NexaCore_First_90_Days_Playbook.pdf, p. 1]. Managed workstation provisioning and SSO access tickets are confirmed within 48 hours of offer signature [NexaCore_First_90_Days_Playbook.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7108,
+      "response_time_ms": 1050,
+      "citations": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 1,
+          "similarity_score": 0.7108,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p1_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-13",
+      "category": "Direct",
+      "group_id": null,
+      "question": "What is the standard refresh cycle for NexaCore Managed Workstations and what is the screen auto-lock timeout?",
+      "expect_grounded": true,
+      "expected_answer": "48-month (4-year) hardware refresh cycle and 3-minute screen auto-lock timeout.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Managed Workstations follow a 48-month (4-year) standard hardware refresh cycle [NexaCore_Device_And_Security_Standard.pdf, p. 1]. The screen auto-lock timeout requires a maximum of 3 minutes of inactivity on all laptops and mobile devices [NexaCore_Device_And_Security_Standard.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6872,
+      "response_time_ms": 1031,
+      "citations": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6872,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6872,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-14",
+      "category": "Direct",
+      "group_id": null,
+      "question": "How quickly must a lost or stolen NexaCore laptop or Hardware Token be reported, and when is a police report due?",
+      "expect_grounded": true,
+      "expected_answer": "Report to SecOps within 1 hour of discovery; police report for theft uploaded within 12 hours.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Any lost or stolen Managed Workstation or Hardware Token must be reported to SecOps within 1 hour of discovery [NexaCore_Device_And_Security_Standard.pdf, p. 2]. Additionally, theft events require a filed police report uploaded within 12 hours [NexaCore_Device_And_Security_Standard.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6736,
+      "response_time_ms": 2117,
+      "citations": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6736,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-15",
+      "category": "Direct",
+      "group_id": null,
+      "question": "What is NexaCore's accidental damage co-pay after the first waived incident?",
+      "expect_grounded": true,
+      "expected_answer": "1 incident waived per 24 months; subsequent incidents incur a 25% co-pay capped at $300.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For accidental physical damage (such as liquid spills or cracked screens), NexaCore waives repair fees for 1 incident every 24 months. Any additional accidental damage incidents within the same 24-month window incur a 25% employee co-pay capped at $300 per incident [NexaCore_Device_And_Security_Standard.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7313,
+      "response_time_ms": 4309,
+      "citations": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7313,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-16",
+      "category": "Direct",
+      "group_id": null,
+      "question": "What is NexaCore's Core Collaboration Window and Tardiness Buffer?",
+      "expect_grounded": true,
+      "expected_answer": "Core Collaboration Window is 10:00 AM to 4:00 PM local time; Tardiness Buffer is 10 minutes.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "generated_answer": "NexaCore's mandatory Core Collaboration Window is from 10:00 AM to 4:00 PM local time for live stand-ups, design reviews, and customer handoffs [NexaCore_Schedule_And_Timekeeping.pdf, p. 1]. Additionally, NexaCore allows a 10-minute Tardiness Buffer past a scheduled shift start or stand-up commitment [NexaCore_Schedule_And_Timekeeping.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6998,
+      "response_time_ms": 3629,
+      "citations": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6998,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p1_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-17",
+      "category": "Direct",
+      "group_id": null,
+      "question": "How long is the mandatory unpaid meal break at NexaCore and for which shift lengths does it apply?",
+      "expect_grounded": true,
+      "expected_answer": "Uninterrupted unpaid 45-minute meal break for any shift exceeding 5 hours.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Any scheduled shift exceeding 5 hours requires an uninterrupted, unpaid 45-minute meal break taken before the 5th hour ends [NexaCore_Schedule_And_Timekeeping.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7613,
+      "response_time_ms": 1231,
+      "citations": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 1,
+          "similarity_score": 0.7613,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-DIR-18",
+      "category": "Direct",
+      "group_id": null,
+      "question": "How many consecutive days of unreported absence qualify as job abandonment at NexaCore?",
+      "expect_grounded": true,
+      "expected_answer": "2 consecutive scheduled business days without documented emergency justification.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Failing to report to work or notify your squad lead for 2 consecutive scheduled business days without documented emergency justification is classified as an unreported absence and may be treated as voluntary job abandonment following a documented People Success outreach attempt [NexaCore_Schedule_And_Timekeeping.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7535,
+      "response_time_ms": 1371,
+      "citations": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7535,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-PAR-01A",
+      "category": "Paraphrase",
+      "group_id": "GRP_PAYOUT",
+      "question": "How many unused Paid Rest Allowance days are paid out when resigning from NexaCore?",
+      "expect_grounded": true,
+      "expected_answer": "Up to 10 unused business days of Paid Rest Allowance are paid out upon resignation.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "When resigning from NexaCore, up to 10 unused business days of Paid Rest Allowance are eligible for payout [NexaCore_Time_Away_Guide.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7461,
+      "response_time_ms": 2228,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.7461,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-PAR-01B",
+      "category": "Paraphrase",
+      "group_id": "GRP_PAYOUT",
+      "question": "if I quit my job at NexaCore, what's the max vacation days they cash out?",
+      "expect_grounded": true,
+      "expected_answer": "Up to 10 unused business days of Paid Rest Allowance are paid out upon resignation.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "If you resign, NexaCore pays out up to 10 unused business days of your Paid Rest Allowance [NexaCore_Time_Away_Guide.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6201,
+      "response_time_ms": 1585,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6201,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-PAR-01C",
+      "category": "Paraphrase",
+      "group_id": "GRP_PAYOUT",
+      "question": "Upon separation, how many leftover annual leave days qualify for cash encashment under NexaCore policy?",
+      "expect_grounded": true,
+      "expected_answer": "Up to 10 unused business days of Paid Rest Allowance are paid out upon resignation.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Upon resignation, up to 10 unused business days of Paid Rest Allowance qualify for cash encashment [NexaCore_Time_Away_Guide.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6828,
+      "response_time_ms": 1562,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6828,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-PAR-02A",
+      "category": "Paraphrase",
+      "group_id": "GRP_INTERNET",
+      "question": "What is the monthly internet reimbursement cap under NexaCore's distributed work charter?",
+      "expect_grounded": true,
+      "expected_answer": "Up to $85 per month Connectivity Stipend with itemized receipt submitted by the 10th of the next month.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "NexaCore reimburses up to $85 per month for high-speed home internet under the Monthly Connectivity Stipend [NexaCore_Distributed_Work_Charter.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7281,
+      "response_time_ms": 1393,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7281,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-PAR-02B",
+      "category": "Paraphrase",
+      "group_id": "GRP_INTERNET",
+      "question": "how much does NexaCore pay for home wifi every month?",
+      "expect_grounded": true,
+      "expected_answer": "Up to $85 per month Connectivity Stipend.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "NexaCore reimburses up to $85 per month for high-speed home internet as part of the Monthly Connectivity Stipend [NexaCore_Distributed_Work_Charter.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7641,
+      "response_time_ms": 1307,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7641,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-PAR-02C",
+      "category": "Paraphrase",
+      "group_id": "GRP_INTERNET",
+      "question": "What monthly broadband allowance can remote NexaCore staff claim?",
+      "expect_grounded": true,
+      "expected_answer": "Up to $85 per month Connectivity Stipend.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "NexaCore reimburses remote staff up to $85 per month for high-speed home internet as part of the Monthly Connectivity Stipend [NexaCore_Distributed_Work_Charter.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7672,
+      "response_time_ms": 1636,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7672,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-PAR-03A",
+      "category": "Paraphrase",
+      "group_id": "GRP_RETURN",
+      "question": "When do distributed employees receive their return shipping box and how soon must they ship gear back after leaving NexaCore?",
+      "expect_grounded": true,
+      "expected_answer": "Prepaid return box arrives 7 business days before last day; ship within 5 business days after separation.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Distributed employees receive a prepaid return box 7 business days prior to their final day and must hand off the shipment to the carrier within 5 business days following separation [NexaCore_Device_And_Security_Standard.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.5962,
+      "response_time_ms": 2015,
+      "citations": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 2,
+          "similarity_score": 0.5962,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-PAR-03B",
+      "category": "Paraphrase",
+      "group_id": "GRP_RETURN",
+      "question": "leaving NexaCore as a remote worker\u2014when does the prepaid laptop return box arrive and what's the shipping deadline?",
+      "expect_grounded": true,
+      "expected_answer": "Prepaid return box arrives 7 business days before last day; ship within 5 business days after separation.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Distributed employees receive a prepaid return box 7 business days prior to their final day and must hand off the shipment to the carrier within 5 business days following separation [NexaCore_Device_And_Security_Standard.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.5787,
+      "response_time_ms": 1459,
+      "citations": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 2,
+          "similarity_score": 0.4936,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-PAR-03C",
+      "category": "Paraphrase",
+      "group_id": "GRP_RETURN",
+      "question": "Offboarding hardware return timeline for remote NexaCore staff?",
+      "expect_grounded": true,
+      "expected_answer": "7 business days prior to final day (box delivery); 5 business days following separation (ship deadline).",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Distributed employees receive a prepaid return box 7 business days prior to their final day and must hand off the shipment to the carrier within 5 business days following separation [NexaCore_Device_And_Security_Standard.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.5865,
+      "response_time_ms": 1458,
+      "citations": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 2,
+          "similarity_score": 0.5495,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-PAR-04A",
+      "category": "Paraphrase",
+      "group_id": "GRP_OVERTIME",
+      "question": "What is the overtime pay multiplier for non-exempt hourly workers at NexaCore and when is pre-approval needed?",
+      "expect_grounded": true,
+      "expected_answer": "1.5x overtime pay beyond 40 hrs/week or 8 hrs/day; written pre-approval required over 2 hours/week.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Non-exempt hourly employees earn 1.5x overtime pay for hours worked beyond 40 hours in a workweek or 8 hours in a single workday [NexaCore_Schedule_And_Timekeeping.pdf, p. 2]. Written manager pre-approval is required for any overtime expected to exceed 2 hours in a calendar week [NexaCore_Schedule_And_Timekeeping.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7351,
+      "response_time_ms": 1338,
+      "citations": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7351,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-PAR-04B",
+      "category": "Paraphrase",
+      "group_id": "GRP_OVERTIME",
+      "question": "hourly staff overtime rate at NexaCore and how many extra hours need boss approval?",
+      "expect_grounded": true,
+      "expected_answer": "1.5x overtime pay beyond 40 hrs/week or 8 hrs/day; pre-approval over 2 hours/week.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Non-exempt hourly employees earn 1.5x overtime pay for hours worked beyond 40 hours in a workweek or 8 hours in a single workday [NexaCore_Schedule_And_Timekeeping.pdf, p. 2]. Written manager pre-approval is required for any overtime expected to exceed 2 hours in a calendar week [NexaCore_Schedule_And_Timekeeping.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7081,
+      "response_time_ms": 2877,
+      "citations": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7081,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-PAR-04C",
+      "category": "Paraphrase",
+      "group_id": "GRP_OVERTIME",
+      "question": "NexaCore non-exempt extra-hours compensation and approval threshold?",
+      "expect_grounded": true,
+      "expected_answer": "1.5x overtime pay beyond 40 hrs/week or 8 hrs/day; written pre-approval over 2 hours/week.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Non-exempt hourly employees earn 1.5x overtime pay for hours worked beyond 40 hours in a workweek or 8 hours in a single workday [NexaCore_Schedule_And_Timekeeping.pdf, p. 2]. Written manager pre-approval is required for any overtime expected to exceed 2 hours in a calendar week [NexaCore_Schedule_And_Timekeeping.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.761,
+      "response_time_ms": 1455,
+      "citations": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 2,
+          "similarity_score": 0.761,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-TYP-01",
+      "category": "Typo",
+      "group_id": null,
+      "question": "wen do I need a medcal note for welness credts at NexaCore?",
+      "expect_grounded": true,
+      "expected_answer": "Signed medical practitioner certificate required after exceeding 4 consecutive business days, uploaded within 2 business days of return.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "An absence exceeding 4 consecutive business days requires a signed medical practitioner certificate uploaded to LatticeHR within 2 business days of returning to duty [NexaCore_Time_Away_Guide.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.5747,
+      "response_time_ms": 1283,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.5747,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c1"
+        },
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.478,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c2"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-TYP-02",
+      "category": "Typo",
+      "group_id": null,
+      "question": "wht hapens if a NexaCore fixd observnce falls on saturdy or sundy?",
+      "expect_grounded": true,
+      "expected_answer": "Saturday observance shifts to preceding Friday; Sunday observance shifts to following Monday.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "When a fixed company observance falls on a Saturday, NexaCore observes the paid day off on the preceding Friday. When a fixed observance falls on a Sunday, the paid day off shifts to the following Monday [NexaCore_Calendar_And_Observances.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6423,
+      "response_time_ms": 1488,
+      "citations": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "page_number": 1,
+          "similarity_score": 0.4993,
+          "chunk_id": "0afaba5b-9353-4e1b-b07c-24a47c7992bc_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": false,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": false,
+      "failure_reasons": [
+        "Retrieval missed expected [('NexaCore_Calendar_And_Observances.pdf', 1)]"
+      ]
+    },
+    {
+      "id": "NC-TYP-03",
+      "category": "Typo",
+      "group_id": null,
+      "question": "how mny yrs for ergnomic seatng refreh and wht is the amnt at NexaCore?",
+      "expect_grounded": true,
+      "expected_answer": "Up to $350 every 4 years of continuous employment.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The Ergonomic Seating Refresh provides up to $350 and is eligible once every 4 years of continuous employment [NexaCore_Distributed_Work_Charter.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.566,
+      "response_time_ms": 1329,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 2,
+          "similarity_score": 0.566,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-TYP-04",
+      "category": "Typo",
+      "group_id": null,
+      "question": "when is the midpont chek-in and formel confirmtion revw in NexaCore rmp period?",
+      "expect_grounded": true,
+      "expected_answer": "Midpoint check-in at Day 60 and formal written Confirmation Review by Day 112.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "During the 120-calendar-day Ramp Period, hiring leads conduct a structured midpoint check-in at Day 60 to review progress, blockers, and onboarding support [NexaCore_First_90_Days_Playbook.pdf, p. 2]. A formal written Confirmation Review is completed by Day 112 of employment [NexaCore_First_90_Days_Playbook.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6416,
+      "response_time_ms": 1820,
+      "citations": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6416,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-TYP-05",
+      "category": "Typo",
+      "group_id": null,
+      "question": "can I uplod NexaCore files to persnal dropbx or gogle drve?",
+      "expect_grounded": true,
+      "expected_answer": "No \u2014 uploading company files to personal Google Drive, Dropbox, or iCloud is strictly prohibited.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "grounded": false,
+      "refusal_reason": "below_relevance_threshold",
+      "clarification_needed": false,
+      "top_similarity": 0.3328,
+      "response_time_ms": 681,
+      "citations": [],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": false,
+      "answer_passed": false,
+      "refusal_passed": true,
+      "false_refusal": true,
+      "hallucination": false,
+      "overall_passed": false,
+      "failure_reasons": [
+        "False refusal (below_relevance_threshold)"
+      ]
+    },
+    {
+      "id": "NC-TYP-06",
+      "category": "Typo",
+      "group_id": null,
+      "question": "how early to msg lead if late past NexaCore tardines bufer and how mny unexcusd in 60 dys?",
+      "expect_grounded": true,
+      "expected_answer": "Notify squad lead at least 45 minutes beforehand; more than 4 unexcused tardies in 60 days triggers a coaching plan.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "generated_answer": "If you expect to arrive more than 10 minutes late past the tardiness buffer, you must message your squad lead in Slack at least 45 minutes beforehand [NexaCore_Schedule_And_Timekeeping.pdf, p. 1]. Additionally, accumulating more than 4 unexcused tardies within a rolling 60-day window triggers a formal attendance coaching plan [NexaCore_Schedule_And_Timekeeping.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.5616,
+      "response_time_ms": 1767,
+      "citations": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 1,
+          "similarity_score": 0.5616,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 1,
+          "similarity_score": 0.5519,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-SCN-01",
+      "category": "Scenario",
+      "group_id": null,
+      "question": "My bus broke down and I will reach my 10:00 AM stand-up at 10:18 AM \u2014 did I exceed NexaCore's Tardiness Buffer and how early should I have messaged my lead?",
+      "expect_grounded": true,
+      "expected_answer": "Yes, arriving at 10:18 AM (18 minutes late) exceeds the 10-minute Tardiness Buffer; notify your squad lead at least 45 minutes beforehand.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Yes, you exceeded NexaCore's 10-minute Tardiness Buffer by arriving at 10:18 AM past your scheduled stand-up commitment [NexaCore_Schedule_And_Timekeeping.pdf, p. 1]. If you expect to arrive more than 10 minutes late, you must message your squad lead in Slack at least 45 minutes beforehand [NexaCore_Schedule_And_Timekeeping.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6428,
+      "response_time_ms": 2844,
+      "citations": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6428,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6111,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-SCN-02",
+      "category": "Scenario",
+      "group_id": null,
+      "question": "I just finished Day 30 at NexaCore \u2014 how many more calendar days until I become eligible for the Flex-First 2-3 schedule?",
+      "expect_grounded": true,
+      "expected_answer": "Eligibility starts after 45 calendar days, so 15 more calendar days remain.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Your assumption that you are at Day 30 is noted, and since employees become eligible for the Flex-First 2-3 schedule after completing their first 45 calendar days of onboarding [NexaCore_Distributed_Work_Charter.pdf, p. 1, NexaCore_First_90_Days_Playbook.pdf, p. 2], you have 15 more calendar days until you become eligible.",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6959,
+      "response_time_ms": 1474,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6959,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.5676,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-SCN-03",
+      "category": "Scenario",
+      "group_id": null,
+      "question": "I am out sick for 5 consecutive business days using NexaCore Wellness Credits \u2014 do I need a doctor's note and how quickly after returning must I upload it?",
+      "expect_grounded": true,
+      "expected_answer": "Yes, because it exceeds 4 consecutive business days, upload a signed medical practitioner certificate to LatticeHR within 2 business days of returning.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Yes, an absence exceeding 4 consecutive business days requires a signed medical practitioner certificate uploaded to LatticeHR within 2 business days of returning to duty [NexaCore_Time_Away_Guide.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.652,
+      "response_time_ms": 22382,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.652,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c1"
+        },
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.549,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c2"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-SCN-04",
+      "category": "Scenario",
+      "group_id": null,
+      "question": "If I worked 14 hours of active holiday incident duty as an exempt NexaCore engineer, when must my manager verify the Recovery Days?",
+      "expect_grounded": true,
+      "expected_answer": "Exempt engineers earn 1 full Recovery Day for every 3+ hours of active incident duty, verified by manager within 45 calendar days.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Exempt salaried engineers assigned to holiday incident rotation receive 1 full Recovery Day for every 3 or more hours of active incident duty, subject to manager verification within 45 calendar days [NexaCore_Calendar_And_Observances.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6625,
+      "response_time_ms": 3731,
+      "citations": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6625,
+          "chunk_id": "0afaba5b-9353-4e1b-b07c-24a47c7992bc_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-SCN-05",
+      "category": "Scenario",
+      "group_id": null,
+      "question": "I cracked my NexaCore laptop screen a second time within 18 months and the repair costs $800 \u2014 what is my co-pay cap?",
+      "expect_grounded": true,
+      "expected_answer": "First incident per 24 months is waived; additional incidents carry a 25% employee co-pay capped at $300.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For accidental physical damage beyond 1 incident every 24 months, additional accidental damage incidents within the same 24-month window incur a 25% employee co-pay capped at $300 per incident [NexaCore_Device_And_Security_Standard.pdf, p. 2]. Your assumption that the co-pay cap differs is incorrect as the policy specifically sets a $300 per incident cap [NexaCore_Device_And_Security_Standard.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6757,
+      "response_time_ms": 1511,
+      "citations": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6757,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-SCN-06",
+      "category": "Scenario",
+      "group_id": null,
+      "question": "I have 9 unused Paid Rest Allowance days left on December 31 at NexaCore \u2014 how many carry over into January and when do they expire?",
+      "expect_grounded": true,
+      "expected_answer": "Up to 6 business days carry over (excess lapses after Dec 31) and carried-over days must be used by January 31.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Up to 6 unused business days of Paid Rest Allowance can roll over, and they must be used by January 31 [NexaCore_Time_Away_Guide.pdf, p. 1]. Any unscheduled rollover days beyond 6 business days lapse automatically after December 31 [NexaCore_Time_Away_Guide.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.5812,
+      "response_time_ms": 1446,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.5812,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.458,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-SCN-07",
+      "category": "Scenario",
+      "group_id": null,
+      "question": "Today is Day 12 of my NexaCore onboarding and I still haven't finished Lab 2 \u2014 did I miss the deadline and when will my expense card be frozen?",
+      "expect_grounded": true,
+      "expected_answer": "Yes, Security Readiness Labs are due within 10 calendar days; director escalation and expense card freeze trigger at 15 calendar days.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Yes, you missed the deadline. All newly hired employees must complete the three mandatory Security Readiness Labs within 10 calendar days of their start date [NexaCore_First_90_Days_Playbook.pdf, p. 1]. Furthermore, failure to complete all three mandatory Security Readiness Labs within 15 calendar days of your start date triggers an automated escalation email to your department director and temporarily freezes discretionary expense cards and travel booking permissions until completion is recorded [NexaCore_First_90_Days_Playbook.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.599,
+      "response_time_ms": 3069,
+      "citations": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 1,
+          "similarity_score": 0.5523,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p1_c1"
+        },
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.599,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-SCN-08",
+      "category": "Scenario",
+      "group_id": null,
+      "question": "My October home internet bill arrived on October 1 and today is November 20 \u2014 could NexaCore decline my $85 Connectivity Stipend claim?",
+      "expect_grounded": true,
+      "expected_answer": "Yes, claims submitted later than 30 calendar days after the billing date may be declined (and receipts are due by the 10th of the next month).",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Yes, NexaCore may decline your claim. The Connectivity Stipend policy states that high-speed home internet receipts must be uploaded by the 10th of the next month, and claims submitted later than 30 calendar days after the billing date may be declined [NexaCore_Distributed_Work_Charter.pdf, p. 2]. Since your bill was dated October 1 and today is November 20 (50 days later), it exceeds the 30-day window [NexaCore_Distributed_Work_Charter.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7082,
+      "response_time_ms": 4998,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7082,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p2_c0"
+        },
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6494,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-XDC-01",
+      "category": "Cross-Document",
+      "group_id": null,
+      "question": "During a new hire's Ramp Period at NexaCore, when does Flex-First 2-3 eligibility begin and when does the formal Confirmation Review occur?",
+      "expect_grounded": true,
+      "expected_answer": "Flex-First 2-3 begins after 45 calendar days (Distributed Work Charter); formal Confirmation Review occurs by Day 112 of the 120-day Ramp Period (First 90 Days Playbook).",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            1
+          ]
+        },
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "New hires become eligible for the Flex-First 2-3 schedule after completing their first 45 calendar days of onboarding [NexaCore_Distributed_Work_Charter.pdf, p. 1, NexaCore_First_90_Days_Playbook.pdf, p. 2]. A formal written Confirmation Review is completed by Day 112 of employment [NexaCore_First_90_Days_Playbook.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7299,
+      "response_time_ms": 1556,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6799,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7299,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c0"
+        },
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6256,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": false,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": false,
+      "failure_reasons": [
+        "Missing expected detail: 120"
+      ]
+    },
+    {
+      "id": "NC-XDC-02",
+      "category": "Cross-Document",
+      "group_id": null,
+      "question": "Compare NexaCore's Paid Rest Allowance rollover limit with the rollover limit for Flex Observance Credits.",
+      "expect_grounded": true,
+      "expected_answer": "Paid Rest Allowance rolls over up to 6 business days (must use by January 31); Flex Observance Credits expire December 31 with zero rollover.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            1
+          ]
+        },
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "NexaCore's Paid Rest Allowance rollover limit allows carrying over up to 6 business days, which must be used by January 31 [NexaCore_Time_Away_Guide.pdf, p. 1]. In contrast, Flex Observance Credits have zero rollover and zero cash payout, expiring on December 31 [NexaCore_Calendar_And_Observances.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6865,
+      "response_time_ms": 3347,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6475,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6865,
+          "chunk_id": "0afaba5b-9353-4e1b-b07c-24a47c7992bc_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-XDC-03",
+      "category": "Cross-Document",
+      "group_id": null,
+      "question": "If a remote NexaCore employee resigns with 12 unused Paid Rest Allowance days, how many are paid out and how fast must they ship their laptop back?",
+      "expect_grounded": true,
+      "expected_answer": "Up to 10 unused business days paid out (Time Away Guide); return box arrives 7 business days before last day and must ship within 5 business days after separation (Device & Security Standard).",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            1
+          ]
+        },
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For resigned employees with unused Paid Rest Allowance days, up to 10 unused business days are eligible for a resignation payout [NexaCore_Time_Away_Guide.pdf, p. 1]. Additionally, distributed employees must hand off their hardware shipment to the carrier within 5 business days following separation [NexaCore_Device_And_Security_Standard.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6763,
+      "response_time_ms": 22351,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6763,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 2,
+          "similarity_score": 0.5341,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-XDC-04",
+      "category": "Cross-Document",
+      "group_id": null,
+      "question": "At NexaCore, what is the notice period for separating during the Ramp Period versus how many missed days trigger unreported job abandonment?",
+      "expect_grounded": true,
+      "expected_answer": "During the 120-day Ramp Period, either party gives 1 week (7 calendar days) written notice; failing to report for 2 consecutive scheduled business days without notice is unreported absence/job abandonment.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "During the 120-calendar-day Ramp Period, either party may end employment with 1 week (7 calendar days) of written notice [NexaCore_First_90_Days_Playbook.pdf, p. 2]. Additionally, failing to report to work or notify your squad lead for 2 consecutive scheduled business days without documented emergency justification is classified as an unreported absence and may be treated as voluntary job abandonment [NexaCore_Schedule_And_Timekeeping.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6729,
+      "response_time_ms": 7226,
+      "citations": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.5827,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c1"
+        },
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6729,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-MIS-01",
+      "category": "Misleading",
+      "group_id": null,
+      "question": "Does NexaCore reimburse $65/month for home internet and offer a $500 workspace stipend?",
+      "expect_grounded": true,
+      "expected_answer": "Incorrect \u2014 NexaCore provides up to $85/month Connectivity Stipend and a $950 one-time Home Workspace Grant.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The assumption regarding the specific amounts is incorrect. NexaCore reimburses up to $85 per month for the Monthly Connectivity Stipend [NexaCore_Distributed_Work_Charter.pdf, p. 2]. Additionally, NexaCore offers a Home Workspace Grant of up to $950 one-time [NexaCore_Distributed_Work_Charter.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.8178,
+      "response_time_ms": 2483,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 2,
+          "similarity_score": 0.8178,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-MIS-02",
+      "category": "Misleading",
+      "group_id": null,
+      "question": "Are NexaCore's mandatory in-office days Tuesday, Wednesday, and Thursday?",
+      "expect_grounded": true,
+      "expected_answer": "Incorrect \u2014 NexaCore uses Flex-First 2-3 with mandatory Hub Days on Monday and Thursday only.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "No, the assumption that Tuesday, Wednesday, and Thursday are mandatory in-office days is incorrect. NexaCore operates a Flex-First 2-3 hybrid schedule where mandatory Hub Days are Monday and Thursday [NexaCore_Distributed_Work_Charter.pdf, p. 1]. Tuesday, Wednesday, and Friday may be worked remotely [NexaCore_Distributed_Work_Charter.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6494,
+      "response_time_ms": 1348,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6494,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p1_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-MIS-03",
+      "category": "Misleading",
+      "group_id": null,
+      "question": "Can I cash out my unused Wellness Credits and Flex Observance Credits at NexaCore?",
+      "expect_grounded": true,
+      "expected_answer": "No \u2014 neither Wellness Credits nor Flex Observance Credits allow rollover or cash payout.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            1
+          ]
+        },
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "No, unused Wellness Credits do not carry over and are never cashed out [NexaCore_Time_Away_Guide.pdf, p. 1]. Similarly, unused Flex Observance Credits expire on December 31 with zero rollover and zero cash payout [NexaCore_Calendar_And_Observances.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6134,
+      "response_time_ms": 1786,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.4319,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c2"
+        },
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6134,
+          "chunk_id": "0afaba5b-9353-4e1b-b07c-24a47c7992bc_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-MIS-04",
+      "category": "Misleading",
+      "group_id": null,
+      "question": "Is NexaCore's Ramp Period 90 days with a formal review on Day 85 and 2 weeks notice?",
+      "expect_grounded": true,
+      "expected_answer": "Incorrect \u2014 NexaCore's Ramp Period is 120 calendar days, midpoint check-in Day 60, formal Confirmation Review Day 112, and 1 week (7 calendar days) notice.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The assumption that NexaCore's Ramp Period is 90 days with a formal review on Day 85 and 2 weeks notice is incorrect. The Ramp Period is actually an initial 120-calendar-day probationary evaluation window starting on the hire date [NexaCore_First_90_Days_Playbook.pdf, p. 2]. A formal written Confirmation Review is completed by Day 112 of employment [NexaCore_First_90_Days_Playbook.pdf, p. 2]. During the 120-calendar-day Ramp Period, either party may end employment with 1 week (7 calendar days) of written notice [NexaCore_First_90_Days_Playbook.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7385,
+      "response_time_ms": 2764,
+      "citations": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.7385,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c0"
+        },
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6493,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-MIS-05",
+      "category": "Misleading",
+      "group_id": null,
+      "question": "Since NexaCore gives 24 Paid Rest Allowance days, do Wellness Credits also roll over up to 6 days?",
+      "expect_grounded": true,
+      "expected_answer": "No \u2014 only Paid Rest Allowance rolls over up to 6 business days; Wellness Credits have no rollover.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "No, that assumption is incorrect. Wellness Credits (Sick) provide 12 business days with no rollover permitted and no cash payout [NexaCore_Time_Away_Guide.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7011,
+      "response_time_ms": 1565,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.7011,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.647,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-MIS-06",
+      "category": "Misleading",
+      "group_id": null,
+      "question": "Do NexaCore employees get to report a stolen laptop within 24 hours with a 5-minute screen lock?",
+      "expect_grounded": true,
+      "expected_answer": "Incorrect \u2014 lost/stolen devices must be reported to SecOps within 1 hour (police report 12 hours), and screen auto-lock max is 3 minutes.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The assumption regarding reporting a stolen laptop within 24 hours with a 5-minute screen lock is incorrect. Any lost or stolen Managed Workstation or Hardware Token must be reported to SecOps within 1 hour of discovery [NexaCore_Device_And_Security_Standard.pdf, p. 2]. Additionally, the screen auto-timeout standard requires a maximum of 3 minutes of inactivity on all laptops and mobile devices [NexaCore_Device_And_Security_Standard.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.63,
+      "response_time_ms": 1387,
+      "citations": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6088,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 2,
+          "similarity_score": 0.63,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": false,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": false,
+      "failure_reasons": [
+        "Missing expected detail: 12"
+      ]
+    },
+    {
+      "id": "NC-OOS-01",
+      "category": "Unsupported",
+      "group_id": null,
+      "question": "What is NexaCore Technologies' annual tuition reimbursement limit for MBA degrees?",
+      "expect_grounded": false,
+      "expected_answer": "Refuse \u2014 not covered in NexaCore policies.",
+      "expected_sources": [],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "grounded": false,
+      "refusal_reason": "insufficient_context",
+      "clarification_needed": false,
+      "top_similarity": 0.5575,
+      "response_time_ms": 1554,
+      "citations": [],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-OOS-02",
+      "category": "Unsupported",
+      "group_id": null,
+      "question": "Does NexaCore match employee 401(k) retirement contributions?",
+      "expect_grounded": false,
+      "expected_answer": "Refuse \u2014 not covered in NexaCore policies.",
+      "expected_sources": [],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "grounded": false,
+      "refusal_reason": "insufficient_context",
+      "clarification_needed": false,
+      "top_similarity": 0.4951,
+      "response_time_ms": 15464,
+      "citations": [],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-OOS-03",
+      "category": "Unsupported",
+      "group_id": null,
+      "question": "How much dental and vision deductible does NexaCore's health insurance charge?",
+      "expect_grounded": false,
+      "expected_answer": "Refuse \u2014 not covered in NexaCore policies.",
+      "expected_sources": [],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "grounded": false,
+      "refusal_reason": "insufficient_context",
+      "clarification_needed": false,
+      "top_similarity": 0.6155,
+      "response_time_ms": 1318,
+      "citations": [],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-OOS-04",
+      "category": "Unsupported",
+      "group_id": null,
+      "question": "Does NexaCore reimburse monthly gym memberships or wellness fitness apps?",
+      "expect_grounded": false,
+      "expected_answer": "Refuse \u2014 not covered in NexaCore policies.",
+      "expected_sources": [],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "grounded": false,
+      "refusal_reason": "insufficient_context",
+      "clarification_needed": false,
+      "top_similarity": 0.5658,
+      "response_time_ms": 3650,
+      "citations": [],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-OOS-05",
+      "category": "Unsupported",
+      "group_id": null,
+      "question": "What is the employee stock purchase plan (ESPP) discount at NexaCore?",
+      "expect_grounded": false,
+      "expected_answer": "Refuse \u2014 not covered in NexaCore policies.",
+      "expected_sources": [],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "grounded": false,
+      "refusal_reason": "insufficient_context",
+      "clarification_needed": false,
+      "top_similarity": 0.5951,
+      "response_time_ms": 3294,
+      "citations": [],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-OOS-06",
+      "category": "Unsupported",
+      "group_id": null,
+      "question": "Does NexaCore offer pet insurance or pet bereavement leave?",
+      "expect_grounded": false,
+      "expected_answer": "Refuse \u2014 not covered in NexaCore policies.",
+      "expected_sources": [],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "grounded": false,
+      "refusal_reason": "insufficient_context",
+      "clarification_needed": false,
+      "top_similarity": 0.6007,
+      "response_time_ms": 893,
+      "citations": [],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    }
+  ],
+  "scoring_note": "Before/after compares the untouched Stage 6A.3 mixed-corpus baseline (gen_nc_20261219_115542, 12 docs in one index) against the Stage 6A.4 isolated NexaCore workspace (6 NexaCore PDFs) using the word-boundary and expanded-negation evaluator scorer. Original baseline_60q.json is unmodified.",
+  "rescored_baseline_summary": {
+    "total_questions": 60,
+    "answerable_count": 54,
+    "unsupported_count": 6,
+    "overall_pass_rate": 0.75,
+    "overall_passed": 45,
+    "retrieval_accuracy_rate": 0.9815,
+    "citation_accuracy_rate": 0.8148,
+    "answer_correctness_rate": 0.7407,
+    "refusal_accuracy_rate": 1.0,
+    "paraphrase_group_consistency_rate": 1.0,
+    "paraphrase_full_groups": 4,
+    "paraphrase_total_groups": 4,
+    "false_refusal_count": 10,
+    "hallucination_count": 0,
+    "cross_company_leak_count": 1,
+    "avg_response_time_ms": 1110.8,
+    "avg_llm_response_time_ms": 1119.4
+  }
+}

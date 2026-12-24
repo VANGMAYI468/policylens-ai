@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-12-19T11:52:07.202065+00:00",
+  "after_restart_health": {
+    "documents": 12,
+    "chunks": 54,
+    "vectors": 54
+  },
+  "all_6_nexacore_persisted": true,
+  "post_restart_query_grounded": true,
+  "post_restart_query_citations": [
+    "NexaCore_Time_Away_Guide.pdf"
+  ],
+  "post_restart_query_answer": "Regular full-time employees who complete 5 continuous years of service become eligible for a 4-week paid Sabbatical Leave [NexaCore_Time_Away_Guide.pdf, p. 2].",
+  "unauth_delete_status": 401,
+  "deleted_target_doc": "NexaCore_Time_Away_Guide.pdf",
+  "after_single_delete_health": {
+    "documents": 11,
+    "chunks": 49,
+    "vectors": 49
+  },
+  "deleted_doc_still_in_search": false,
+  "post_delete_chat_grounded": false,
+  "post_delete_chat_refusal_reason": "insufficient_context",
+  "post_delete_chat_citations": [],
+  "post_delete_chat_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+  "deleted_doc_appeared_in_chat": false,
+  "deleted_documents": [
+    "NexaCore_Time_Away_Guide.pdf",
+    "NexaCore_Calendar_And_Observances.pdf",
+    "NexaCore_Device_And_Security_Standard.pdf",
+    "NexaCore_Distributed_Work_Charter.pdf",
+    "NexaCore_First_90_Days_Playbook.pdf",
+    "NexaCore_Schedule_And_Timekeeping.pdf"
+  ],
+  "restored_final_health": {
+    "documents": 6,
+    "chunks": 29,
+    "vectors": 29
+  },
+  "technova_6_restored_cleanly": true,
+  "remaining_documents": [
+    "TechNova_Attendance_Policy.pdf",
+    "TechNova_Holiday_Policy.pdf",
+    "TechNova_IT_Equipment_Policy.pdf",
+    "TechNova_Leave_Policy.pdf",
+    "TechNova_Onboarding_Policy.pdf",
+    "TechNova_Work_From_Home_Policy.pdf"
+  ],
+  "stray_uploaded_nexacore_files": [],
+  "completed_at": "2026-12-19T11:59:22.523653+00:00"
+}

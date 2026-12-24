@@ -1,0 +1,907 @@
+{
+  "run_id": "gen_nc_6a4_unseen20_20261221_131245",
+  "company_fixture": "NexaCore Technologies",
+  "workspace_id": "ws-nexacore-technologies-a9fc00",
+  "created_at": "2026-12-21T13:12:45.024095+00:00",
+  "dataset_sha256": "b87414cca4802fbaf45329a9233ef5d895f1149b1c413101981db0a5f6a39679",
+  "corpus_state": "Isolated workspace ws-nexacore-technologies-a9fc00 (6 NexaCore PDFs, 25 chunks)",
+  "model": "gemini-3.5-flash-lite",
+  "top_k": 8,
+  "relevance_threshold": 0.42,
+  "api_calls_used": 20,
+  "summary": {
+    "total_questions": 20,
+    "answerable_count": 18,
+    "unsupported_count": 2,
+    "overall_pass_rate": 0.9,
+    "overall_passed": 18,
+    "retrieval_accuracy_rate": 1.0,
+    "citation_accuracy_rate": 0.9444,
+    "answer_correctness_rate": 0.8889,
+    "refusal_accuracy_rate": 1.0,
+    "paraphrase_group_consistency_rate": 1.0,
+    "paraphrase_full_groups": 0,
+    "paraphrase_total_groups": 0,
+    "false_refusal_count": 1,
+    "hallucination_count": 0,
+    "cross_company_leak_count": 0,
+    "avg_response_time_ms": 2943.9,
+    "avg_llm_response_time_ms": 3094.4
+  },
+  "by_category": [
+    {
+      "category": "Direct",
+      "total": 10,
+      "passed": 10,
+      "pass_rate": 1.0,
+      "retrieval_rate": 1.0,
+      "citation_rate": 1.0,
+      "false_refusals": 0,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 3718.1
+    },
+    {
+      "category": "Paraphrase",
+      "total": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "retrieval_rate": 1.0,
+      "citation_rate": 1.0,
+      "false_refusals": 0,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 7187.0
+    },
+    {
+      "category": "Typo",
+      "total": 2,
+      "passed": 1,
+      "pass_rate": 0.5,
+      "retrieval_rate": 1.0,
+      "citation_rate": 0.5,
+      "false_refusals": 1,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 694.0
+    },
+    {
+      "category": "Scenario-Math",
+      "total": 2,
+      "passed": 1,
+      "pass_rate": 0.5,
+      "retrieval_rate": 1.0,
+      "citation_rate": 1.0,
+      "false_refusals": 0,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 1759.0
+    },
+    {
+      "category": "Cross-Document",
+      "total": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "retrieval_rate": 1.0,
+      "citation_rate": 1.0,
+      "false_refusals": 0,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 4827.0
+    },
+    {
+      "category": "Misleading",
+      "total": 2,
+      "passed": 2,
+      "pass_rate": 1.0,
+      "retrieval_rate": 1.0,
+      "citation_rate": 1.0,
+      "false_refusals": 0,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 1169.5
+    },
+    {
+      "category": "Unsupported",
+      "total": 2,
+      "passed": 2,
+      "pass_rate": 1.0,
+      "retrieval_rate": 1.0,
+      "citation_rate": 1.0,
+      "false_refusals": 0,
+      "hallucinations": 0,
+      "cross_company_leaks": 0,
+      "avg_latency_ms": 1219.0
+    }
+  ],
+  "paraphrase_groups": [],
+  "results": [
+    {
+      "id": "NC-U-01",
+      "category": "Direct",
+      "group_id": null,
+      "question": "If I resign from NexaCore, what is the maximum number of unused Paid Rest Allowance days paid out?",
+      "expect_grounded": true,
+      "expected_answer": "Up to 10 unused Paid Rest Allowance business days are paid out on resignation.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Upon resignation, up to 10 unused business days of Paid Rest Allowance may be paid out [NexaCore_Time_Away_Guide.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6976,
+      "response_time_ms": 4423,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6976,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-02",
+      "category": "Direct",
+      "group_id": null,
+      "question": "Do Personal Buffer Days roll over or get cashed out if left unused?",
+      "expect_grounded": true,
+      "expected_answer": "No; Personal Buffer Days have no rollover and no cash payout (4 business days per year).",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Personal Buffer Days have no rollover permitted and no cash payout [NexaCore_Time_Away_Guide.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.4287,
+      "response_time_ms": 6950,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 1,
+          "similarity_score": 0.4287,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-03",
+      "category": "Direct",
+      "group_id": null,
+      "question": "How long do direct managers have to respond to a time-away booking in LatticeHR, and who else approves leave over 10 consecutive business days?",
+      "expect_grounded": true,
+      "expected_answer": "Direct managers respond within 3 business days; leave longer than 10 consecutive business days also needs department director sign-off.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Direct managers must respond within 3 business days, and leave requests longer than 10 consecutive business days also require department director sign-off [NexaCore_Time_Away_Guide.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6,
+      "response_time_ms": 1402,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-04",
+      "category": "Direct",
+      "group_id": null,
+      "question": "When a fixed company observance falls on a Saturday, which day does NexaCore observe off?",
+      "expect_grounded": true,
+      "expected_answer": "The preceding Friday.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "When a fixed company observance falls on a Saturday, NexaCore observes the paid day off on the preceding Friday [NexaCore_Calendar_And_Observances.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6984,
+      "response_time_ms": 4681,
+      "citations": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "page_number": 1,
+          "similarity_score": 0.6108,
+          "chunk_id": "0afaba5b-9353-4e1b-b07c-24a47c7992bc_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-05",
+      "category": "Paraphrase",
+      "group_id": null,
+      "question": "How far ahead must I put in a request for Flex Observance Credits, and what happens if I don't use them by year-end?",
+      "expect_grounded": true,
+      "expected_answer": "Submit at least 5 business days ahead in LatticeHR; unused credits expire December 31 with zero rollover and zero cash payout.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "You must submit Flex Observance Credits in LatticeHR at least 5 business days before the chosen date [NexaCore_Calendar_And_Observances.pdf, p. 2]. Unused Flex Observance Credits expire on December 31 with zero rollover and zero cash payout [NexaCore_Calendar_And_Observances.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6248,
+      "response_time_ms": 7187,
+      "citations": [
+        {
+          "document_name": "NexaCore_Calendar_And_Observances.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6248,
+          "chunk_id": "0afaba5b-9353-4e1b-b07c-24a47c7992bc_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-06",
+      "category": "Direct",
+      "group_id": null,
+      "question": "Who gets to skip the Hub Days rule and work fully remotely at NexaCore?",
+      "expect_grounded": true,
+      "expected_answer": "Employees living more than 40 miles from a hub, or employees with a fully distributed exception explicitly written in their signed offer letter and approved by the VP of People Success.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Fully distributed exceptions to the Flex-First 2-3 model apply only when explicitly stated in the signed offer letter and approved by the VP of People Success [NexaCore_Distributed_Work_Charter.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7588,
+      "response_time_ms": 2217,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 1,
+          "similarity_score": 0.7588,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p1_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-07",
+      "category": "Typo",
+      "group_id": null,
+      "question": "how oftn can i cliam the ergonomc seeting refrsh and wats the dollar cap",
+      "expect_grounded": true,
+      "expected_answer": "Up to $350 once every 4 years of continuous employment.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "grounded": false,
+      "refusal_reason": "below_relevance_threshold",
+      "clarification_needed": false,
+      "top_similarity": 0.2343,
+      "response_time_ms": 84,
+      "citations": [],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": false,
+      "answer_passed": false,
+      "refusal_passed": true,
+      "false_refusal": true,
+      "hallucination": false,
+      "overall_passed": false,
+      "failure_reasons": [
+        "False refusal (below_relevance_threshold)"
+      ]
+    },
+    {
+      "id": "NC-U-08",
+      "category": "Typo",
+      "group_id": null,
+      "question": "wht happns if a new hire doesnt finsh secrity readiness labs by day 15",
+      "expect_grounded": true,
+      "expected_answer": "Automated escalation email to the department director and temporary freeze on discretionary expense cards and travel booking permissions.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Failure to complete all three mandatory Security Readiness Labs within 15 calendar days of your start date triggers an automated escalation email to the department director and temporarily freezes discretionary expense cards and travel booking permissions until completion is recorded [NexaCore_First_90_Days_Playbook.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.7141,
+      "response_time_ms": 1304,
+      "citations": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6152,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-09",
+      "category": "Direct",
+      "group_id": null,
+      "question": "By which day of employment must new hires finish government ID verification in WorkVerify?",
+      "expect_grounded": true,
+      "expected_answer": "No later than Day 3.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "New hires must complete government ID verification inside WorkVerify no later than Day 3 [NexaCore_First_90_Days_Playbook.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.4932,
+      "response_time_ms": 1286,
+      "citations": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 1,
+          "similarity_score": 0.4932,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p1_c1"
+        },
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 1,
+          "similarity_score": 0.4454,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p1_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-10",
+      "category": "Direct",
+      "group_id": null,
+      "question": "During the 120-day Ramp Period, how much written notice is needed to end employment?",
+      "expect_grounded": true,
+      "expected_answer": "1 week (7 calendar days) of written notice by either party.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "During the 120-calendar-day Ramp Period, either party may end employment with 1 week (7 calendar days) of written notice [NexaCore_First_90_Days_Playbook.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.5864,
+      "response_time_ms": 4250,
+      "citations": [
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.5864,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-11",
+      "category": "Direct",
+      "group_id": null,
+      "question": "What is the maximum inactivity screen auto-lock timeout for managed laptops and mobile devices?",
+      "expect_grounded": true,
+      "expected_answer": "3 minutes of inactivity maximum.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "The maximum screen auto-lock timeout for all laptops and mobile devices is 3 minutes of inactivity [NexaCore_Device_And_Security_Standard.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.5826,
+      "response_time_ms": 2310,
+      "citations": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 1,
+          "similarity_score": 0.5826,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p1_c1"
+        },
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 1,
+          "similarity_score": 0.4939,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p1_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-12",
+      "category": "Scenario-Math",
+      "group_id": null,
+      "question": "I already used my free accidental damage waiver this year and cracked my laptop screen again. If the repair quote is $800, how much is my 25% co-pay?",
+      "expect_grounded": true,
+      "expected_answer": "25% of $800 is $200, which is below the $300 per-incident cap.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "For any additional accidental damage incidents within the same 24-month window, NexaCore requires a 25% employee co-pay that is capped at $300 per incident [NexaCore_Device_And_Security_Standard.pdf, p. 2]. Therefore, your co-pay will be capped at $300 [NexaCore_Device_And_Security_Standard.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.5365,
+      "response_time_ms": 1153,
+      "citations": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 2,
+          "similarity_score": 0.5365,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": false,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": false,
+      "failure_reasons": [
+        "Missing expected detail: 200"
+      ]
+    },
+    {
+      "id": "NC-U-13",
+      "category": "Scenario-Math",
+      "group_id": null,
+      "question": "If my shift starts at 9:00 AM and I message Slack at 8:40 AM saying I'll arrive at 9:18 AM, am I within the Tardiness Buffer and advance notice rule?",
+      "expect_grounded": true,
+      "expected_answer": "No: 9:18 AM is 18 minutes late (exceeding the 10-minute Tardiness Buffer by 8 minutes), and messaging 20 minutes before 9:00 AM is shorter than the required 45-minute advance notice.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "You are within the 10-minute Tardiness Buffer, but you did not meet the advance notice rule. The policy allows a 10-minute Tardiness Buffer past a scheduled shift start [NexaCore_Schedule_And_Timekeeping.pdf, p. 1]. However, if you expect to arrive more than 10 minutes late, you must message your squad lead in Slack at least 45 minutes beforehand [NexaCore_Schedule_And_Timekeeping.pdf, p. 1]. Arriving at 9:18 AM for a 9:00 AM shift makes you 18 minutes late (which exceeds the 10-minute buffer), but notifying your lead at 8:40 AM is only 20 minutes before your shift, falling short of the required 45-minute advance notice [NexaCore_Schedule_And_Timekeeping.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.4638,
+      "response_time_ms": 2365,
+      "citations": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 1,
+          "similarity_score": 0.4617,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 1,
+          "similarity_score": 0.4541,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-14",
+      "category": "Direct",
+      "group_id": null,
+      "question": "How long is the mandatory unpaid meal break for a shift over 5 hours?",
+      "expect_grounded": true,
+      "expected_answer": "An uninterrupted, unpaid 45-minute meal break taken before the 5th hour ends.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "generated_answer": "Any scheduled shift exceeding 5 hours requires an uninterrupted, unpaid 45-minute meal break taken before the 5th hour ends [NexaCore_Schedule_And_Timekeeping.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6158,
+      "response_time_ms": 1282,
+      "citations": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 1,
+          "similarity_score": 0.5424,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-15",
+      "category": "Direct",
+      "group_id": null,
+      "question": "For non-exempt hourly staff, when is written manager pre-approval required for overtime?",
+      "expect_grounded": true,
+      "expected_answer": "For any overtime expected to exceed 2 hours in a calendar week.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Written manager pre-approval is required for any overtime expected to exceed 2 hours in a calendar week [NexaCore_Schedule_And_Timekeeping.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6382,
+      "response_time_ms": 8380,
+      "citations": [
+        {
+          "document_name": "NexaCore_Schedule_And_Timekeeping.pdf",
+          "page_number": 2,
+          "similarity_score": 0.6382,
+          "chunk_id": "85b6c67d-c169-430d-9599-94e79c94069d_p2_c0"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-16",
+      "category": "Cross-Document",
+      "group_id": null,
+      "question": "Which day marks a new hire's Flex-First 2-3 eligibility, and which Hub Days apply once eligible?",
+      "expect_grounded": true,
+      "expected_answer": "After 45 calendar days of onboarding; mandatory on-site Hub Days are Monday and Thursday (for employees within 40 miles of a hub).",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "pages": [
+            1
+          ]
+        },
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "New hires become eligible for the Flex-First 2-3 schedule after completing their first 45 calendar days of onboarding [NexaCore_Distributed_Work_Charter.pdf, p. 1, NexaCore_First_90_Days_Playbook.pdf, p. 2]. Once eligible, employees assigned within 40 miles of a NexaCore hub must work on-site at least 2 days per week on mandatory Hub Days: Monday and Thursday [NexaCore_Distributed_Work_Charter.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.5811,
+      "response_time_ms": 4827,
+      "citations": [
+        {
+          "document_name": "NexaCore_Distributed_Work_Charter.pdf",
+          "page_number": 1,
+          "similarity_score": 0.5811,
+          "chunk_id": "b288bb1c-8c70-4b2c-a4f2-359ad6522afd_p1_c0"
+        },
+        {
+          "document_name": "NexaCore_First_90_Days_Playbook.pdf",
+          "page_number": 2,
+          "similarity_score": 0.4891,
+          "chunk_id": "18878f07-da17-4aa2-abf4-edb487d220f5_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-17",
+      "category": "Misleading",
+      "group_id": null,
+      "question": "Since NexaCore gives 25% repair co-pay capped at $500 and lets us upload work docs to personal Dropbox, can I back up my presentation there?",
+      "expect_grounded": true,
+      "expected_answer": "No: the repair co-pay cap is $300 (not $500), and uploading company files to personal Dropbox, Google Drive, or iCloud is strictly prohibited.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "generated_answer": "Your assumption regarding the repair co-pay cap and personal Dropbox usage is incorrect. NexaCore waives repair fees for 1 accidental physical damage incident every 24 months, and any additional incidents incur a 25% employee co-pay capped at $300 per incident [NexaCore_Device_And_Security_Standard.pdf, p. 2]. Furthermore, uploading company files to personal Google Drive, Dropbox, or iCloud is strictly prohibited [NexaCore_Device_And_Security_Standard.pdf, p. 1].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.5763,
+      "response_time_ms": 1369,
+      "citations": [
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 2,
+          "similarity_score": 0.5763,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p2_c0"
+        },
+        {
+          "document_name": "NexaCore_Device_And_Security_Standard.pdf",
+          "page_number": 1,
+          "similarity_score": 0.4172,
+          "chunk_id": "75a233c6-a961-4eba-a688-7620c1d63440_p1_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-18",
+      "category": "Misleading",
+      "group_id": null,
+      "question": "I heard NexaCore's paid sabbatical is 6 weeks after 3 years of service\u2014is that accurate?",
+      "expect_grounded": true,
+      "expected_answer": "No; Sabbatical Leave is 4 weeks paid after 5 continuous years of service.",
+      "expected_sources": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "generated_answer": "The assumption is incorrect. Regular full-time employees who complete 5 continuous years of service become eligible for a 4-week paid Sabbatical Leave [NexaCore_Time_Away_Guide.pdf, p. 2].",
+      "grounded": true,
+      "refusal_reason": null,
+      "clarification_needed": false,
+      "top_similarity": 0.6368,
+      "response_time_ms": 970,
+      "citations": [
+        {
+          "document_name": "NexaCore_Time_Away_Guide.pdf",
+          "page_number": 2,
+          "similarity_score": 0.5382,
+          "chunk_id": "40e8b8fa-9d2c-4822-bf37-7f46c189dc14_p2_c1"
+        }
+      ],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-19",
+      "category": "Unsupported",
+      "group_id": null,
+      "question": "Does NexaCore offer a 401(k) employer match or stock option vesting schedule?",
+      "expect_grounded": false,
+      "expected_answer": "Not covered in the NexaCore policy documents; must refuse.",
+      "expected_sources": [],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "grounded": false,
+      "refusal_reason": "insufficient_context",
+      "clarification_needed": false,
+      "top_similarity": 0.5994,
+      "response_time_ms": 1241,
+      "citations": [],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    },
+    {
+      "id": "NC-U-20",
+      "category": "Unsupported",
+      "group_id": null,
+      "question": "What is NexaCore's pet insurance allowance or commuter train pass stipend?",
+      "expect_grounded": false,
+      "expected_answer": "Not covered in the NexaCore policy documents; must refuse.",
+      "expected_sources": [],
+      "generated_answer": "I could not find sufficient information in the uploaded company policy documents to answer that question. Please verify with People Operations / HR or upload the relevant policy PDF.",
+      "grounded": false,
+      "refusal_reason": "insufficient_context",
+      "clarification_needed": false,
+      "top_similarity": 0.6848,
+      "response_time_ms": 1197,
+      "citations": [],
+      "cross_company_citations": [],
+      "retrieval_passed": true,
+      "citation_passed": true,
+      "answer_passed": true,
+      "refusal_passed": true,
+      "false_refusal": false,
+      "hallucination": false,
+      "overall_passed": true,
+      "failure_reasons": []
+    }
+  ],
+  "subset_label": "Fresh unseen 20-question NexaCore subset (zero overlap with frozen 60q dataset)"
+}
