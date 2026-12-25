@@ -19,6 +19,10 @@
 | ![Settings Light](docs/screenshots/settings-light.png) | ![Settings Dark](docs/screenshots/settings-dark.png) |
 
 ---
+## Project Demo Video
+
+Watch PolicyLens AI in action.
+video link: https://drive.google.com/file/d/1T3oWV1jnmVdph_xbPVl4mj8qdA3sRIQK/view?usp=drivesdk
 
 ## Key Features
 
