@@ -1,5 +1,8 @@
 # PolicyLens AI — Enterprise Company Policy RAG Assistant
 
+# live deployment link
+https://policylens-ai.malaysiawest.cloudapp.azure.com
+
 **PolicyLens AI** is a full-stack Retrieval-Augmented Generation (RAG) workspace for searching internal company policy PDFs and answering employee questions with grounded, plain-language explanations, verifiable page-level source citations, clarifying follow-ups for broad queries, and multi-layer anti-hallucination and security controls.
 
 ---
