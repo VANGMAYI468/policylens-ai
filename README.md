@@ -150,7 +150,7 @@ On a fresh installation, PolicyLens AI automatically seeds **two isolated fictio
 
 ## Local Installation (Windows PowerShell, macOS & Linux)
 
-PolicyLens AI runs 100% locally with no cloud platform dependencies.
+PolicyLens AI runs locally for document processing, embeddings and vector search, while answer generation uses the Google Gemini cloud API.
 
 ### Prerequisites
 - **Node.js `20.19+` or `22.12+`** (required by Vite `8.4.4`; declared in `package.json` `engines`) and **npm**
@@ -195,7 +195,7 @@ cd ..
    ```powershell
    npm run dev
    ```
-   Starts `server.ts` on **`http://localhost:3000`**, automatically launches FastAPI on `127.0.0.1:8000` using `backend/.venv`, initializes ChromaDB with the 6 TechNova PDFs, and proxies `/api/*` requests.
+   Starts `server.ts` on **`http://localhost:3000`**, automatically launches FastAPI on `127.0.0.1:8000` using `backend/.venv`, initializes ChromaDB with 12 fictional policy PDFs across TechNova and NexaCore workspaces, and proxies `/api/*` requests.
 
 2. **VS Code Tasks & Debugger (`.vscode/`):**
    - **Run Tasks (`Ctrl+Shift+P` -> `Tasks: Run Task`)**: Run `PolicyLens: Start Full Stack (App on :3000)` or run backend (`:8000`) and frontend (`:3000`) tasks individually.
